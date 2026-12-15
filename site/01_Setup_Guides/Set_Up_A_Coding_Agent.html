@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set Up a Coding Agent | AI as Your RA</title>
+<meta name="description" content="A coding agent can read your whole project, edit many files, and run code. That makes it powerful for data work and replication, and it is why it needs...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="index.html">Setup guides</a></li><li><a href="Choose_Your_Tools.html">Choose your tools</a></li><li><a href="Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="Set_Up_A_Coding_Agent.html" aria-current="page">Set up a coding agent</a></li><li><a href="Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Setup guides</p>
+        <h1>Set Up a Coding Agent</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#step-1-organize-the-project-folder">Step 1: Organize the project folder</a></li><li><a href="#step-2-put-it-under-git">Step 2: Put it under Git</a></li><li><a href="#step-3-write-agentsmd">Step 3: Write AGENTS.md</a></li><li><a href="#step-4-use-a-branch-for-every-task">Step 4: Use a branch for every task</a></li><li><a href="#step-5-give-one-small-task-with-a-clear-done">Step 5: Give one small task with a clear "done"</a></li><li><a href="#step-6-review-every-change-before-you-accept-it">Step 6: Review every change before you accept it</a></li><li><a href="#permissions-start-strict">Permissions: start strict</a></li><li><a href="#local-or-cloud">Local or cloud?</a></li></ol></nav>
+      <div class="content">
+<p>A coding agent can read your whole project, edit many files, and run code. That makes it powerful for data work and replication, and it is why it needs guardrails. The setup below takes about 30 minutes and makes every later task safer.</p>
+<p><strong>Before you start:</strong> you should be comfortable opening a folder in an editor and running a script. If not, start with <a href="https://github.com/ningzhanglab/Python-for-Beginners" rel="noopener">Python for Beginners</a>. For branches and pull requests without the command line, see <a href="https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md" rel="noopener">GitHub for Beginners, Lesson 7: Work with an AI assistant</a>.</p>
+<h2 id="step-1-organize-the-project-folder">Step 1: Organize the project folder</h2>
+<p>A predictable layout tells the agent where things are and what it may touch:</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>min-wage-project/
+├── AGENTS.md            ← rules for AI agents (Step 3)
+├── README.md            ← what the project is, for humans
+├── data/
+│   ├── raw/             ← original downloads. Never edited.
+│   └── clean/           ← produced by code only
+├── code/
+│   ├── 01_clean.R
+│   ├── 02_analysis.R
+│   └── 03_figures.R
+├── output/
+│   ├── tables/
+│   └── figures/
+└── paper/
+    ├── main.tex
+    └── references.bib
+</code></pre></div>
+<p>The most important rule: <strong>raw data is read-only.</strong> Every cleaned file is produced by a script you can rerun.</p>
+<h2 id="step-2-put-it-under-git">Step 2: Put it under Git</h2>
+<p>Git lets you see every change the agent makes and undo any of them. Commit your current state before the agent's first task, so you always have a clean point to return to.</p>
+<p>Keep <strong>restricted or licensed data out of Git</strong> and out of any online repository. List those folders in <code>.gitignore</code>.</p>
+<h2 id="step-3-write-agentsmd">Step 3: Write AGENTS.md</h2>
+<p><a href="https://agents.md/" rel="noopener">AGENTS.md</a> is an open format: a Markdown file at the top of your project that coding agents read before they work. OpenAI Codex, GitHub Copilot's coding agent and Cursor read it. Recent versions of Claude Code read it too when the project has no <code>CLAUDE.md</code>; if you also keep a <code>CLAUDE.md</code>, put the line <code>@AGENTS.md</code> in it so Claude Code includes the same rules (<a href="https://code.claude.com/docs/en/memory" rel="noopener">Claude Code docs</a>).</p>
+<p>Copy the <a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a> and fill it in. The essentials:</p>
+<div class="code markdown"><div class="code-bar"><span>Markdown</span><button type="button" class="copy" aria-label="Copy markdown">Copy</button></div><pre><code>## Rules
+- Never edit or delete anything in data/raw/.
+- Never commit data files, passwords or API keys.
+- Work on a new branch. Do not merge, push to main, or force push.
+- After any change to data code, report row counts before and after each step.
+- Do not change a regression specification unless the task says to.
+</code></pre></div>
+<h2 id="step-4-use-a-branch-for-every-task">Step 4: Use a branch for every task</h2>
+<p>Ask the agent to create a branch such as <code>agent/clean-qcew</code> before it edits. Your <code>main</code> branch stays untouched until you review and merge. If the agent goes wrong, delete the branch and nothing is lost.</p>
+<h2 id="step-5-give-one-small-task-with-a-clear-done">Step 5: Give one small task with a clear "done"</h2>
+<p>Use the <a href="../03_Templates/Task_Brief.html">Task brief</a>:</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Task: Write code/01_clean.R to build data/clean/county_panel.csv from the
+three raw files in data/raw/.
+Done when: the script runs from a fresh R session, the output has one row per
+county-year, and you report row counts after each merge.
+Don't: edit raw files, change folder layout, or start the analysis.
+</code></pre></div>
+<h2 id="step-6-review-every-change-before-you-accept-it">Step 6: Review every change before you accept it</h2>
+<ul>
+<li class="task"><label><input type="checkbox"> Only the files the task needed were changed</label></li>
+<li class="task"><label><input type="checkbox"> Nothing in <code>data/raw/</code> changed</label></li>
+<li class="task"><label><input type="checkbox"> The code runs for you, from a fresh session</label></li>
+<li class="task"><label><input type="checkbox"> Row counts and summary statistics make sense</label></li>
+<li class="task"><label><input type="checkbox"> No numbers were typed in by hand where they should be computed</label></li>
+<li class="task"><label><input type="checkbox"> No hard-coded paths to the agent's own machine</label></li>
+</ul>
+<p>Then merge the branch, ideally through a pull request so the record stays on GitHub.</p>
+<h2 id="permissions-start-strict">Permissions: start strict</h2>
+<p>Most agents ask before running commands or editing files, and let you allow more as you gain trust. Start with approval required for edits and commands. Never give an agent passwords, API keys or tokens in chat; if code needs a key, keep it in an environment variable or a file listed in <code>.gitignore</code>.</p>
+<h2 id="local-or-cloud">Local or cloud?</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Agent on your computer</th>
+<th>Agent in the cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sees</td>
+<td>Your local folder, including files not in Git</td>
+<td>Only the repository you connect</td>
+</tr>
+<tr>
+<td>Good for</td>
+<td>Data you can't upload; quick iteration</td>
+<td>Tasks you hand off and review later as a pull request</td>
+</tr>
+<tr>
+<td>Watch out</td>
+<td>It can reach any file in the folder you open</td>
+<td>Restricted data must never be in that repository</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next: <a href="Privacy_And_Data.html">Privacy and data</a>.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Set_Up_A_Chat_Project.html"><span>Previous</span>Set up a chat project</a><a class="next" href="Privacy_And_Data.html"><span>Next</span>Privacy and data</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

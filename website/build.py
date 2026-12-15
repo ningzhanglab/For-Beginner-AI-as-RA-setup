@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """Build the AI as Your RA website.
 
-Reads Markdown pages from website/pages/ and writes plain HTML to site/.
-The output in site/ is committed, so hosting needs no build step.
+The site shows this repository's own guide: README.md and the pages in
+00_Start_Here, 01_Setup_Guides, 02_RA_Workflows and 03_Templates, in the
+order of GUIDE below. Links between guide pages become links between web
+pages. The longer step-by-step walkthroughs in website/pages/ are built into
+site/walkthroughs/. The output in site/ is committed, so hosting needs no
+build step.
 
     python3 -m pip install markdown   # once
     python3 website/build.py
 
-Page order, titles and the sidebar come from PAGES below. Custom blocks:
+Order and menu titles come from GUIDE and PAGES below. Custom blocks
+(walkthrough pages only):
 
     ::: step Title          a numbered step card
     ::: see                 "What you should see" (inside a step)
@@ -18,6 +23,7 @@ Page order, titles and the sidebar come from PAGES below. Custom blocks:
 Fenced code blocks marked ```prompt get a "Prompt" label and a Copy button.
 """
 import html
+import os
 import re
 import shutil
 from pathlib import Path
@@ -25,13 +31,53 @@ from pathlib import Path
 import markdown
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT.parent / "site"
+REPO = ROOT.parent
+OUT = REPO / "site"
 SITE_NAME = "AI as Your RA"
 LAST_CHECKED = "15 December 2026"
 
-# (section, [(slug, short title)])
+# The guide: (section, [(Markdown file in the repo, menu title)])
+GUIDE = [
+    ("", [("README.md", "Home")]),
+    ("Start here", [
+        ("00_Start_Here/README.md", "Start here"),
+        ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What an AI RA can and can't do"),
+        ("00_Start_Here/Ground_Rules.md", "Ground rules"),
+        ("00_Start_Here/First_Task_In_15_Minutes.md", "Your first task in 15 minutes"),
+        ("00_Start_Here/Troubleshooting.md", "Troubleshooting"),
+        ("00_Start_Here/Glossary.md", "Glossary"),
+    ]),
+    ("Setup guides", [
+        ("01_Setup_Guides/README.md", "Setup guides"),
+        ("01_Setup_Guides/Choose_Your_Tools.md", "Choose your tools"),
+        ("01_Setup_Guides/Set_Up_A_Chat_Project.md", "Set up a chat project"),
+        ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Set up a coding agent"),
+        ("01_Setup_Guides/Privacy_And_Data.md", "Privacy and data"),
+    ]),
+    ("RA workflows", [
+        ("02_RA_Workflows/README.md", "RA workflows"),
+        ("02_RA_Workflows/01_Literature_Review.md", "Literature review"),
+        ("02_RA_Workflows/02_Data_Cleaning.md", "Data cleaning"),
+        ("02_RA_Workflows/03_Replication.md", "Replication"),
+        ("02_RA_Workflows/04_Coding_Stata_R_Python.md", "Coding in Stata, R and Python"),
+        ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Writing and LaTeX"),
+    ]),
+    ("Templates", [
+        ("03_Templates/README.md", "Templates"),
+        ("03_Templates/RA_Project_Instructions.md", "RA project instructions"),
+        ("03_Templates/AGENTS_Template.md", "AGENTS.md template"),
+        ("03_Templates/Task_Brief.md", "Task brief"),
+        ("03_Templates/Prompt_Library.md", "Prompt library"),
+        ("03_Templates/Verification_Checklist.md", "Verification checklist"),
+        ("03_Templates/AI_Use_Log.md", "AI use log"),
+    ]),
+]
+WALK_SECTION = "Step-by-step walkthroughs"
+WALK_DIR = "walkthroughs"
+
+# Walkthroughs: (section, [(slug, menu title)]), built into site/walkthroughs/
 PAGES = [
-    ("", [("index", "Home")]),
+    ("", [("index", "Walkthroughs home")]),
     ("Start here", [
         ("start", "How to use this site"),
         ("what-ai-can-do", "What AI can and can't do"),
@@ -182,26 +228,56 @@ def read_page(slug):
     return meta, body
 
 
-def flat_pages():
+def out_path(src):
+    """Repo Markdown path -> site path: README.md files become index.html."""
+    path = Path(src)
+    if path.name == "README.md":
+        return (path.parent / "index.html").as_posix().lstrip("./") or "index.html"
+    return path.with_suffix(".html").as_posix()
+
+
+def walk_path(slug):
+    return f"{WALK_DIR}/{'index' if slug == 'index' else slug}.html"
+
+
+def rel(target, current):
+    """Relative link from site page `current` to site page `target`."""
+    return os.path.relpath(target, os.path.dirname(current) or ".").replace(os.sep, "/")
+
+
+def root_of(current):
+    depth = current.count("/")
+    return "../" * depth
+
+
+def guide_pages():
+    return [(sec, src, short) for sec, items in GUIDE for src, short in items]
+
+
+def walk_pages():
     return [(sec, slug, short) for sec, items in PAGES for slug, short in items]
 
 
 def sidebar(current):
+    """One menu for the whole site; the walkthrough list opens on its pages."""
+    def link(target, short):
+        cur = ' aria-current="page"' if target == current else ""
+        return f'<li><a href="{rel(target, current)}"{cur}>{short}</a></li>'
     parts = ['<nav class="sidebar-nav" aria-label="All pages">']
-    for sec, items in PAGES:
+    for sec, items in GUIDE:
         if sec:
             parts.append(f'<p class="nav-section">{sec}</p>')
-        parts.append("<ul>")
-        for slug, short in items:
-            cur = ' aria-current="page"' if slug == current else ""
-            parts.append(f'<li><a href="{href(slug)}"{cur}>{short}</a></li>')
-        parts.append("</ul>")
+        parts.append("<ul>" + "".join(link(out_path(src), short) for src, short in items) + "</ul>")
+    parts.append(f'<p class="nav-section">{WALK_SECTION}</p>')
+    if current.startswith(WALK_DIR + "/"):
+        for sec, items in PAGES:
+            if sec:
+                parts.append(f'<p class="nav-subsection">{sec}</p>')
+            parts.append("<ul>" + "".join(link(walk_path(slug), short) for slug, short in items) + "</ul>")
+    else:
+        parts.append("<ul>" + link(walk_path("index"), "Open the walkthroughs") + "</ul>")
     parts.append("</nav>")
     return "\n".join(parts)
-
-
-def href(slug):
-    return "index.html" if slug == "index" else f"{slug}.html"
 
 
 def toc(body):
@@ -213,6 +289,72 @@ def toc(body):
 
 
 TEMPLATE = (ROOT / "template.html").read_text(encoding="utf-8")
+LINK_RE = re.compile(r'<a href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
+
+
+def fix_guide_links(body, src, current, known):
+    """Point links to other guide pages at their web pages.
+
+    Links to repo files that aren't web pages (AGENTS.md, LICENSE, folders
+    like site/) keep their text and lose the link."""
+    def sub(m):
+        href, attrs, text = m.groups()
+        if re.match(r"(https?:|mailto:|#)", href):
+            return m.group(0)
+        path, _, frag = href.partition("#")
+        target = os.path.normpath(os.path.join(os.path.dirname(src), path)).replace(os.sep, "/")
+        if path.endswith("/") or (REPO / target).is_dir():
+            target = f"{target}/README.md"
+        if target.startswith("site/") and target.endswith(".html"):
+            return f'<a href="{rel(target[5:], current)}"{attrs}>{text}</a>'
+        if target in known:
+            new = rel(out_path(target), current) + (f"#{frag}" if frag else "")
+            return f'<a href="{new}"{attrs}>{text}</a>'
+        return text
+    return LINK_RE.sub(sub, body)
+
+
+def first_paragraph(body):
+    m = re.search(r"<p>(.*?)</p>", body, re.S)
+    text = re.sub(r"<[^>]+>", "", m.group(1)) if m else ""
+    text = html.unescape(" ".join(text.split()))
+    return text if len(text) <= 160 else text[:157].rsplit(" ", 1)[0] + "..."
+
+
+def fill(current, title, doc_title, description, kicker, lede, page_class, body, prev_link, next_link):
+    root = root_of(current)
+    return (TEMPLATE
+            .replace("{{root}}", root)
+            .replace("{{title}}", title)
+            .replace("{{doc_title}}", html.escape(doc_title))
+            .replace("{{description}}", html.escape(description))
+            .replace("{{kicker}}", kicker)
+            .replace("{{lede}}", lede)
+            .replace("{{lede_class}}", "lede" if lede else "lede empty")
+            .replace("{{page_class}}", page_class)
+            .replace("{{sidebar}}", sidebar(current))
+            .replace("{{toc}}", toc(body))
+            .replace("{{prev}}", prev_link)
+            .replace("{{next}}", next_link)
+            .replace("{{last_checked}}", LAST_CHECKED)
+            .replace("{{body}}", body))
+
+
+def pager(pages, n, current, to_path):
+    prev_link = next_link = ""
+    if n > 0:
+        p = pages[n - 1]
+        prev_link = f'<a class="prev" href="{rel(to_path(p[1]), current)}"><span>Previous</span>{p[2]}</a>'
+    if n < len(pages) - 1:
+        q = pages[n + 1]
+        next_link = f'<a class="next" href="{rel(to_path(q[1]), current)}"><span>Next</span>{q[2]}</a>'
+    return prev_link, next_link
+
+
+def write(current, page):
+    dest = OUT / current
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(page, encoding="utf-8")
 
 
 def build():
@@ -221,46 +363,48 @@ def build():
     (OUT / "assets").mkdir(parents=True)
     for f in (ROOT / "assets").iterdir():
         shutil.copy(f, OUT / "assets" / f.name)
-    pages = flat_pages()
-    for n, (sec, slug, short) in enumerate(pages):
+
+    # 1. The guide itself, from the repo's own Markdown files
+    gpages = guide_pages()
+    known = {src for _, src, _ in gpages}
+    for n, (sec, src, short) in enumerate(gpages):
+        current = out_path(src)
+        text = (REPO / src).read_text(encoding="utf-8")
+        m = re.match(r"\s*#\s+(.+)\n", text)
+        title = m.group(1).strip() if m else short
+        if m:
+            text = text[m.end():]
+        body = fix_guide_links(postprocess(render(text)), src, current, known)
+        prev_link, next_link = pager(gpages, n, current, out_path)
+        if n == len(gpages) - 1:
+            next_link = (f'<a class="next" href="{rel(walk_path("index"), current)}">'
+                         f'<span>Next</span>{WALK_SECTION}</a>')
+        write(current, fill(current, inline(title), title if src == "README.md" else f"{title} | {SITE_NAME}",
+                            first_paragraph(body), sec or "Guide", "",
+                            "home guide" if src == "README.md" else "doc guide", body, prev_link, next_link))
+
+    # 2. The step-by-step walkthroughs, from website/pages/
+    wpages = walk_pages()
+    for n, (sec, slug, short) in enumerate(wpages):
+        current = walk_path(slug)
         meta, src = read_page(slug)
         body = postprocess(render(src))
-        prev_link = next_link = ""
-        if n > 0:
-            p = pages[n - 1]
-            prev_link = f'<a class="prev" href="{href(p[1])}"><span>Previous</span>{p[2]}</a>'
-        if n < len(pages) - 1:
-            q = pages[n + 1]
-            next_link = f'<a class="next" href="{href(q[1])}"><span>Next</span>{q[2]}</a>'
-        minutes = meta.get("minutes")
-        info = []
-        if sec:
-            info.append(sec)
-        if minutes:
-            info.append(f"About {minutes} minutes")
+        prev_link, next_link = pager(wpages, n, current, walk_path)
+        info = [WALK_SECTION] + ([sec] if sec else [])
+        if meta.get("minutes"):
+            info.append(f"About {meta['minutes']} minutes")
         info.append(f"Last checked {LAST_CHECKED}")
-        page = (TEMPLATE
-                .replace("{{title}}", html.escape(meta["title"]))
-                .replace("{{doc_title}}", html.escape(meta["title"] if slug == "index" else f'{meta["title"]} | {SITE_NAME}'))
-                .replace("{{description}}", html.escape(meta.get("description", "")))
-                .replace("{{kicker}}", " · ".join(info))
-                .replace("{{lede}}", inline(meta.get("lede", "")))
-                .replace("{{page_class}}", "home" if slug == "index" else "doc")
-                .replace("{{sidebar}}", sidebar(slug))
-                .replace("{{toc}}", toc(body))
-                .replace("{{prev}}", prev_link)
-                .replace("{{next}}", next_link)
-                .replace("{{last_checked}}", LAST_CHECKED)
-                .replace("{{body}}", body))
-        (OUT / ("index.html" if slug == "index" else f"{slug}.html")).write_text(page, encoding="utf-8")
-    (OUT / "404.html").write_text(TEMPLATE
-        .replace("{{title}}", "Page not found").replace("{{doc_title}}", f"Page not found | {SITE_NAME}")
-        .replace("{{description}}", "").replace("{{kicker}}", "").replace("{{page_class}}", "doc")
-        .replace("{{lede}}", "That page doesn't exist. Try the menu, or go back to the home page.")
-        .replace("{{sidebar}}", sidebar("")).replace("{{toc}}", "").replace("{{prev}}", "")
-        .replace("{{next}}", '<a class="next" href="index.html"><span>Go to</span>Home</a>')
-        .replace("{{last_checked}}", LAST_CHECKED).replace("{{body}}", ""), encoding="utf-8")
-    print(f"Built {len(pages)} pages into {OUT}")
+        write(current, fill(current, html.escape(meta["title"]), f'{meta["title"]} | {SITE_NAME}',
+                            meta.get("description", ""), " · ".join(info), inline(meta.get("lede", "")),
+                            "home" if slug == "index" else "doc", body, prev_link, next_link))
+
+    # 3. Not-found page, served at any depth, so it uses root-relative links
+    page = fill("404.html", "Page not found", f"Page not found | {SITE_NAME}", "", "",
+                "That page doesn't exist. Try the menu, or go back to the home page.", "doc", "", "",
+                '<a class="next" href="/index.html"><span>Go to</span>Home</a>')
+    page = re.sub(r'(href|src)="(?!https?:|/|#)([^"]+)"', r'\1="/\2"', page)
+    write("404.html", page)
+    print(f"Built {len(gpages)} guide pages and {len(wpages)} walkthrough pages into {OUT}")
 
 
 if __name__ == "__main__":

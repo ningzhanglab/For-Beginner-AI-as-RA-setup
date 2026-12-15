@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task Brief (template) | AI as Your RA</title>
+<meta name="description" content="A good brief is what you would give a human RA: what to do, with what, what &quot;done&quot; looks like, and what not to touch. Copy the box, fill it in, and paste it...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="index.html">Templates</a></li><li><a href="RA_Project_Instructions.html">RA project instructions</a></li><li><a href="AGENTS_Template.html">AGENTS.md template</a></li><li><a href="Task_Brief.html" aria-current="page">Task brief</a></li><li><a href="Prompt_Library.html">Prompt library</a></li><li><a href="Verification_Checklist.html">Verification checklist</a></li><li><a href="AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Templates</p>
+        <h1>Task Brief (template)</h1>
+        <p class="lede empty"></p>
+      </header>
+      
+      <div class="content">
+<p>A good brief is what you would give a human RA: what to do, with what, what "done" looks like, and what not to touch. Copy the box, fill it in, and paste it at the start of a chat or an agent task.</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Task: [one sentence, starting with a verb]
+
+Context: [why this matters, in 1-2 sentences; link to decisions.md if relevant]
+
+Inputs: [files, with names and where they are]
+
+Output: [file name and format, or the shape of the answer]
+
+Done when:
+- [a check you can verify, e.g. &quot;script runs from a fresh session&quot;]
+- [e.g. &quot;one row per county-year&quot;]
+- [e.g. &quot;every claim has a page number&quot;]
+
+Don't:
+- [e.g. edit raw data / change the specification / add references]
+
+When finished, report: what you did, what you checked, and anything uncertain.
+</code></pre></div>
+<h2 id="example">Example</h2>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Task: Write a data dictionary for data/clean/county_panel.csv.
+
+Context: My advisor wants to see exactly how each variable is built.
+
+Inputs: data/clean/county_panel.csv, code/01_clean.R, docs/qcew_codebook.pdf
+
+Output: data/clean/README.md as a Markdown table:
+variable | type | unit | source file | how it is built
+
+Done when:
+- every column in the CSV appears exactly once
+- each &quot;how it is built&quot; matches a line in 01_clean.R
+
+Don't:
+- guess definitions; write &quot;check codebook&quot; where unsure
+- change the script or the data
+
+When finished, report: what you did, what you checked, and anything uncertain.
+</code></pre></div>
+<h2 id="is-the-task-the-right-size">Is the task the right size?</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Too big</th>
+<th>Right size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Do my literature review"</td>
+<td>"Group these 40 papers by identification strategy"</td>
+</tr>
+<tr>
+<td>"Clean the data"</td>
+<td>"Merge these two files on county and year and report unmatched rows"</td>
+</tr>
+<tr>
+<td>"Write the paper"</td>
+<td>"Tighten this paragraph without changing numbers or citations"</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you can't write the "Done when" lines, split the task.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="AGENTS_Template.html"><span>Previous</span>AGENTS.md template</a><a class="next" href="Prompt_Library.html"><span>Next</span>Prompt library</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

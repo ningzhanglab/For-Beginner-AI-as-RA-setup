@@ -4,8 +4,8 @@ This repository teaches beginners how to set up and use an AI assistant as a res
 
 ## Scope and style
 
-- The guide itself is plain Markdown. The maintainer asked for a website: its sources are in `website/` and its built HTML in `site/` (see [website/README.md](website/README.md)). Add no other build step or scripts unless the maintainer asks.
-- After changing anything in `website/`, run `python3 website/build.py` and commit `website/` and `site/` together. Don't edit `site/` by hand.
+- The guide itself is plain Markdown. The maintainer asked for a website that shows this guide: `website/build.py` turns the guide's pages, plus the walkthroughs in `website/pages/`, into HTML in `site/` (see [website/README.md](website/README.md)). Add no other build step or scripts unless the maintainer asks.
+- After changing any guide page or anything in `website/`, run `python3 website/build.py` and commit the rebuilt `site/` in the same pull request. Don't edit `site/` by hand. A new guide page also needs a line in `GUIDE` in `website/build.py`.
 - Don't turn on hosting, add a custom domain or change `wrangler.jsonc` unless the maintainer asks.
 - Write for beginners: plain English, short sentences, terms defined in [00_Start_Here/Glossary.md](00_Start_Here/Glossary.md).
 - Keep the folder pattern: `00_Start_Here`, `01_Setup_Guides`, `02_RA_Workflows`, `03_Templates`, each with a `README.md` index.

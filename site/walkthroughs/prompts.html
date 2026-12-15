@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt library | AI as Your RA</title>
+<meta name="description" content="Copy-ready prompts for every research-assistant task on this site, for economics and other social sciences.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="index.html">Walkthroughs home</a></li></ul>
+<p class="nav-subsection">Start here</p>
+<ul><li><a href="start.html">How to use this site</a></li><li><a href="what-ai-can-do.html">What AI can and can't do</a></li><li><a href="ground-rules.html">Three ground rules</a></li><li><a href="first-hour.html">Your first hour</a></li></ul>
+<p class="nav-subsection">Set up</p>
+<ul><li><a href="choose-tools.html">Choose your tools</a></li><li><a href="chat-project.html">Set up a research project</a></li><li><a href="asking-well.html">How to ask well</a></li><li><a href="privacy.html">Privacy, IRB and data</a></li><li><a href="coding-agent.html">Coding agents (optional)</a></li></ul>
+<p class="nav-subsection">Research tasks</p>
+<ul><li><a href="reading-papers.html">Read and understand a paper</a></li><li><a href="literature-review.html">Literature review</a></li><li><a href="research-ideas.html">Ideas and identification</a></li><li><a href="data-and-code.html">Data and code, for non-coders</a></li><li><a href="replication.html">Replicate a published table</a></li><li><a href="qualitative.html">Interviews, text and surveys</a></li><li><a href="writing.html">Writing, LaTeX and slides</a></li><li><a href="teaching.html">Teaching and TA work</a></li></ul>
+<p class="nav-subsection">Check and disclose</p>
+<ul><li><a href="checking.html">Check AI output</a></li><li><a href="disclosure.html">Disclosure and ethics</a></li><li><a href="mistakes.html">What not to do</a></li></ul>
+<p class="nav-subsection">Toolkit</p>
+<ul><li><a href="worked-example.html">A full week, worked example</a></li><li><a href="prompts.html" aria-current="page">Prompt library</a></li><li><a href="templates.html">Templates</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="sources.html">Sources and dates</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Step-by-step walkthroughs · Toolkit · About 5 minutes · Last checked 15 December 2026</p>
+        <h1>Prompt library</h1>
+        <p class="lede">Copy, paste, and replace anything in [square brackets]. Each prompt is written so the answer is checkable. Edit freely, and save the ones that work for you.</p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#understanding-a-concept">Understanding a concept</a></li><li><a href="#reading-a-paper">Reading a paper</a></li><li><a href="#literature">Literature</a></li><li><a href="#ideas-and-design">Ideas and design</a></li><li><a href="#data-and-code">Data and code</a></li><li><a href="#replication">Replication</a></li><li><a href="#qualitative-and-survey-work">Qualitative and survey work</a></li><li><a href="#writing">Writing</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#wrapping-up-a-chat">Wrapping up a chat</a></li><li><a href="#prompt-habits-that-help">Prompt habits that help</a></li></ol></nav>
+      <div class="content">
+<aside class="callout tip"><p class="callout-label">Use them inside a project</p><p>These prompts assume your <a href="chat-project.html">project instructions</a> already say who you are, what your project is, and the rules (no invented references, page numbers, "not stated"). If you're in a plain chat, paste the key rules at the top.</p></aside>
+<h2 id="understanding-a-concept">Understanding a concept</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Explain [concept, e.g. the parallel trends assumption] to a
+[first-year economics PhD student]. Use one concrete example from
+[my setting: minimum wages and teen employment]. Then give one common
+misunderstanding and why it's wrong. Under 300 words.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>I think [concept] means [my understanding]. Is that right? Point out
+anything wrong or incomplete. Don't just agree with me.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Give me a five-question quiz on [concept], one question at a time.
+Wait for my answer each time, then explain what I got right or wrong.
+</code></pre></div>
+<h2 id="reading-a-paper">Reading a paper</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>From the attached paper only, fill in this table with a page number for
+every cell (&quot;not stated&quot; if absent): research question | setting, data,
+years, unit | sample size | treatment definition | outcome | identification
+strategy in the authors' terms | key assumption | main estimate (preferred
+spec, exactly as printed, with SE, table, column) | stated limitations.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>On page [P], equation ([N]): explain each symbol, then what the equation
+says in plain English, then which coefficient in Table [T] corresponds to
+which term.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Table [T] on page [P]: write one sentence per coefficient in column [C],
+with units and whether it's significant at 5%. Don't round differently
+from the table.
+</code></pre></div>
+<h2 id="literature">Literature</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>My question: [question]. Suggest search terms, synonyms and JEL codes, and
+three search strings for Google Scholar. Do not list any papers.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Attached is my list of papers exported from Zotero. Using ONLY this list,
+group them by [research design / data / finding], order by year within
+groups, and flag any that seem off-topic. Do not add any paper.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Using only the comparison table for these [N] papers, draft a one-page
+literature map: agreements, disagreements, which design choices explain
+them, and where my question fits. Cite only these papers. Mark your
+inferences with [INFERENCE].
+</code></pre></div>
+<h2 id="ideas-and-design">Ideas and design</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Act as a skeptical referee at a top [field] journal. Here's my design:
+[2-4 sentences]. List the 5 strongest threats to identification, with a
+concrete story for each in my setting, the direction of bias, and a test
+or design change. Be blunt.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Imagine this project failed two years from now. Give the 5 most likely
+reasons and, for each, what I could check this month.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Ask me the 8 hardest questions faculty would ask about this idea in a
+10-minute workshop slot, one at a time. After each of my answers, show
+me how to make it shorter and clearer.
+</code></pre></div>
+<h2 id="data-and-code">Data and code</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Before writing code: here are the first 20 rows and columns of [files] and
+the codebook. Describe each file's unit of observation, the merge keys,
+format problems, and anything ambiguous. Ask me questions.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Write a [Stata do-file / R script] that [task]. I'm a beginner: comment
+every line in plain English. Print row counts after every step and list
+unmatched keys after every merge. Don't fill in missing values; flag them.
+Read raw files from data/raw/ and never change them.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Running the script stops with this output: [paste the last lines and the
+whole error]. Explain the error in plain English and give the smallest fix.
+Don't change anything else.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>After [step], rows went from [A] to [B]. Which rows were lost and why?
+Write code that lists them, without changing [the step].
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Add checks that stop the script with a clear message if: [no duplicate
+unit-years; values within range; missing share below X%]. Explain each.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Write code that simulates data where the true effect of [X] on [Y] is
+[value], then runs my estimation code on it and shows whether it
+recovers that value.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Translate this [Stata] code into [R with tidyverse and fixest], same steps
+and comments. Then list where the languages behave differently (missing
+values, strings, sorting) and how you handled it.
+</code></pre></div>
+<h2 id="replication">Replication</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Read the README and every script in this replication package. Don't run
+anything. Make a table: output | script | input data | software needed.
+Then list what will likely break today.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Compare each coefficient and SE in Table [T] of the paper with our output.
+Show both and the difference; flag differences larger than rounding.
+Don't explain them yet.
+</code></pre></div>
+<h2 id="qualitative-and-survey-work">Qualitative and survey work</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>My research question: [question]. Here are [N] made-up example excerpts in
+the style of my interviews. Draft a codebook of 8-12 codes: name,
+definition, when to use, when not to use, example. Flag overlaps.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Using ONLY the attached codebook, code each response below. Output:
+response_id | codes | exact words that justify each code. NONE if no code
+fits. Don't create new codes.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>For each draft survey item below, say whether it's double-barreled,
+leading, ambiguous, uses jargon, or has unbalanced options, and suggest
+a neutral rewording measuring the same construct.
+</code></pre></div>
+<h2 id="writing">Writing</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Edit for clarity and concision. Don't change numbers, variable names,
+citations, equations or technical terms. Keep my voice. Show the edit,
+then list every change and why.
+[paste]
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Read this as a busy referee. Don't rewrite. In one sentence each: the
+question, the answer, the contribution as you understand them. Then quote
+where you got lost, and list claims that need evidence.
+[paste]
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Turn this regression output into a LaTeX table with booktabs: coefficients,
+SEs in parentheses, stars at 10/5/1%, N and controls rows. Don't change
+any number.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Here's the referee report. Make a table: comment (quoted exactly) | my
+planned response (leave blank) | where in the paper. Group related comments.
+</code></pre></div>
+<h2 id="teaching">Teaching</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Write [N] practice problems in the style of the attached problem set on
+[topic], with different numbers and contexts, and full solutions. Mark the
+step where students usually go wrong.
+</code></pre></div>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Draft a rubric for this assignment: [N] criteria, full/partial/no credit
+descriptions, points summing to [total], and an example answer at each
+level for one criterion.
+</code></pre></div>
+<h2 id="wrapping-up-a-chat">Wrapping up a chat</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Summarize this chat in five bullets I can paste into a new chat: the task,
+decisions made, open questions, files used, next step.
+</code></pre></div>
+<h2 id="prompt-habits-that-help">Prompt habits that help</h2>
+<ul>
+<li><strong>Name the files</strong> to use, and say "only these".</li>
+<li><strong>Ask for checkable output:</strong> page numbers, table cells, runnable code, exact quotes.</li>
+<li><strong>Say what to do when information is missing:</strong> "not stated", "UNSURE", "ask me".</li>
+<li><strong>Say what must not change</strong> when editing.</li>
+<li><strong>Give the audience and length.</strong></li>
+<li><strong>Tell it how you'll check:</strong> "I'll compare three rows to the PDF."</li>
+</ul>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="worked-example.html"><span>Previous</span>A full week, worked example</a><a class="next" href="templates.html"><span>Next</span>Templates</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

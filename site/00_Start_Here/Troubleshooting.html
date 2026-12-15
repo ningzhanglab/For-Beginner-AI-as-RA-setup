@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting | AI as Your RA</title>
+<meta name="description" content="This is the most common and most dangerous failure. Don&#x27;t ask it to &quot;double-check&quot;; it may confirm its own invention.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="index.html">Start here</a></li><li><a href="What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="Ground_Rules.html">Ground rules</a></li><li><a href="First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="Troubleshooting.html" aria-current="page">Troubleshooting</a></li><li><a href="Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Start here</p>
+        <h1>Troubleshooting</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#it-gave-me-a-reference-that-doesnt-exist">"It gave me a reference that doesn't exist"</a></li><li><a href="#the-number-is-wrong-or-the-number-changed-between-answers">"The number is wrong" or "The number changed between answers"</a></li><li><a href="#it-forgot-what-we-agreed-earlier">"It forgot what we agreed earlier"</a></li><li><a href="#it-changed-things-i-didnt-ask-it-to-change">"It changed things I didn't ask it to change"</a></li><li><a href="#the-code-runs-but-the-result-looks-off">"The code runs but the result looks off"</a></li><li><a href="#it-refuses-or-the-answer-is-vague">"It refuses, or the answer is vague"</a></li><li><a href="#it-agrees-with-everything-i-say">"It agrees with everything I say"</a></li><li><a href="#i-cant-find-the-feature-the-guide-mentions">"I can't find the feature the guide mentions"</a></li></ol></nav>
+      <div class="content">
+<h2 id="it-gave-me-a-reference-that-doesnt-exist">"It gave me a reference that doesn't exist"</h2>
+<p>This is the most common and most dangerous failure. Don't ask it to "double-check"; it may confirm its own invention.</p>
+<ul>
+<li>Search the title in Google Scholar, Semantic Scholar, OpenAlex or RePEc yourself.</li>
+<li>From now on, find references in a database first and give the AI the real list to sort or summarize (<a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a>).</li>
+<li>Add to your instructions: <em>"Never list a reference from memory. Mark anything you have not seen in my files or a search result as UNVERIFIED."</em></li>
+</ul>
+<h2 id="the-number-is-wrong-or-the-number-changed-between-answers">"The number is wrong" or "The number changed between answers"</h2>
+<p>The AI wrote a plausible number instead of computing it.</p>
+<ul>
+<li>Ask for code that computes it, and run the code yourself.</li>
+<li>If it read the number from a PDF, ask for the table and page, and look.</li>
+</ul>
+<h2 id="it-forgot-what-we-agreed-earlier">"It forgot what we agreed earlier"</h2>
+<p>Long chats push early details out of view, and a new chat starts empty.</p>
+<ul>
+<li>Put lasting facts and rules in the <strong>project instructions</strong>, not in a chat message.</li>
+<li>Start a fresh chat for each new task; paste a short summary of decisions so far.</li>
+<li>Keep a <code>decisions.md</code> file in your project and upload the latest version.</li>
+</ul>
+<h2 id="it-changed-things-i-didnt-ask-it-to-change">"It changed things I didn't ask it to change"</h2>
+<p>Common when editing writing or code.</p>
+<ul>
+<li>Say what must not change: <em>"Do not change numbers, variable names, citations or equations."</em></li>
+<li>Ask it to show changes only, or to list every change it made.</li>
+<li>For code, have the agent work on a <strong>branch</strong> and review the changes before accepting (<a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a>).</li>
+</ul>
+<h2 id="the-code-runs-but-the-result-looks-off">"The code runs but the result looks off"</h2>
+<ul>
+<li>Check the row count before and after every merge, filter and reshape.</li>
+<li>Run it on a tiny example where you know the answer.</li>
+<li>Ask: <em>"List every assumption this code makes about the data."</em> Then check each one.</li>
+</ul>
+<h2 id="it-refuses-or-the-answer-is-vague">"It refuses, or the answer is vague"</h2>
+<ul>
+<li>Give it the context and files it needs; vague answers often mean it is guessing.</li>
+<li>Break the task into a smaller first step.</li>
+<li>Say who the answer is for: <em>"Explain to a first-year PhD student."</em></li>
+</ul>
+<h2 id="it-agrees-with-everything-i-say">"It agrees with everything I say"</h2>
+<p>Assistants tend to agree with the person they are talking to.</p>
+<ul>
+<li>Ask for the opposite case: <em>"Argue that my identification strategy fails. Give the three strongest objections."</em></li>
+<li>Don't reveal which answer you hope for when you ask a factual question.</li>
+</ul>
+<h2 id="i-cant-find-the-feature-the-guide-mentions">"I can't find the feature the guide mentions"</h2>
+<p>AI apps rename and move features often. Search the app's official help for the feature's purpose (for example "project instructions" or "upload files") rather than the exact name used here.</p>
+<p>Still stuck? Write down what you asked, what you got and what you expected, then try a fresh chat with a smaller task.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="First_Task_In_15_Minutes.html"><span>Previous</span>Your first task in 15 minutes</a><a class="next" href="Glossary.html"><span>Next</span>Glossary</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What an AI RA Can and Can&#x27;t Do | AI as Your RA</title>
+<meta name="description" content="Think of the AI as a new RA on their first week: very fast, widely read, never tired, happy to do boring work, but new to your project and willing to guess...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="index.html">Start here</a></li><li><a href="What_An_AI_RA_Can_Do.html" aria-current="page">What an AI RA can and can't do</a></li><li><a href="Ground_Rules.html">Ground rules</a></li><li><a href="First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="Troubleshooting.html">Troubleshooting</a></li><li><a href="Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Start here</p>
+        <h1>What an AI RA Can and Can't Do</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#good-tasks-to-hand-over">Good tasks to hand over</a></li><li><a href="#tasks-to-keep-for-yourself-or-check-twice">Tasks to keep for yourself, or check twice</a></li><li><a href="#why-it-sometimes-gets-things-wrong">Why it sometimes gets things wrong</a></li><li><a href="#the-supervisors-loop">The supervisor's loop</a></li></ol></nav>
+      <div class="content">
+<p>Think of the AI as a <strong>new RA on their first week</strong>: very fast, widely read, never tired, happy to do boring work, but new to your project and willing to guess when unsure. You are the supervisor. You decide the question, hand out the tasks, and check the work.</p>
+<h2 id="good-tasks-to-hand-over">Good tasks to hand over</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Why it works well</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Summarize a paper you give it</td>
+<td>It reads quickly and you can check against the PDF</td>
+<td>"Summarize the identification strategy in this PDF in 5 bullets."</td>
+</tr>
+<tr>
+<td>Explain a method or derivation</td>
+<td>It explains patiently and at your level</td>
+<td>"Explain why staggered difference-in-differences with two-way fixed effects can be biased."</td>
+</tr>
+<tr>
+<td>Draft code for a clear, small job</td>
+<td>Code can be run and tested</td>
+<td>"Write R code that merges these two CSVs on <code>county_fips</code> and <code>year</code>, and reports unmatched rows."</td>
+</tr>
+<tr>
+<td>Clean and document data</td>
+<td>Rules can be written down and checked</td>
+<td>"Write a data dictionary for <code>panel.csv</code> from its columns and this codebook."</td>
+</tr>
+<tr>
+<td>Translate between languages</td>
+<td>Stata to R, R to Python, notes to LaTeX</td>
+<td>"Translate this Stata do-file into Python with pandas and statsmodels."</td>
+</tr>
+<tr>
+<td>Edit your writing</td>
+<td>You can see every change</td>
+<td>"Tighten this paragraph. Don't change numbers, terms or citations."</td>
+</tr>
+<tr>
+<td>Brainstorm and critique</td>
+<td>Ideas are cheap to throw away</td>
+<td>"What are three threats to identification in this design?"</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="tasks-to-keep-for-yourself-or-check-twice">Tasks to keep for yourself, or check twice</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>The risk</th>
+<th>What to do instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Listing references from memory</td>
+<td>It can invent papers that look real</td>
+<td>Search a scholarly database; have the AI sort and summarize real results (<a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a>)</td>
+</tr>
+<tr>
+<td>Reporting a number it did not compute</td>
+<td>It can state a plausible but wrong figure</td>
+<td>Have it write code that computes the number, then run the code</td>
+</tr>
+<tr>
+<td>Deciding your research question or identification strategy</td>
+<td>It is your judgment, and your name on the paper</td>
+<td>Use it to stress-test your ideas, not to choose them</td>
+</tr>
+<tr>
+<td>Anything with confidential or licensed data</td>
+<td>The data may leave your control</td>
+<td>Check your data agreement and IRB first (<a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a>)</td>
+</tr>
+<tr>
+<td>Final wording of anything you submit</td>
+<td>Integrity rules and your own voice</td>
+<td>Write it yourself; use the AI as an editor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-it-sometimes-gets-things-wrong">Why it sometimes gets things wrong</h2>
+<p>An AI assistant writes the most likely next words given what it has read and what you gave it. That makes it fluent, but fluency is not accuracy:</p>
+<ul>
+<li><strong>It fills gaps by guessing.</strong> If you don't give it the file, it guesses what the file says.</li>
+<li><strong>It sounds equally sure when right and wrong.</strong> Confidence tells you nothing.</li>
+<li><strong>It forgets what is not in front of it.</strong> Long chats push early details out; a new chat starts from zero unless you use a project or instructions file.</li>
+<li><strong>It wants to finish.</strong> "Done" from an AI is a claim, not proof.</li>
+</ul>
+<p>None of this is a reason to avoid it. It is the reason for the habits in this guide: written instructions, the right files, small tasks, and checking.</p>
+<h2 id="the-supervisors-loop">The supervisor's loop</h2>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>1. Brief    →  what to do, with which files, and what &quot;done&quot; looks like
+2. Work     →  the AI does it
+3. Check    →  run it, read it, compare to the source
+4. Accept   →  keep what passed, log what you used
+5. Improve  →  if it went wrong twice, add a rule to your instructions
+</code></pre></div>
+<p>Next: <a href="Ground_Rules.html">Ground rules</a>.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="index.html"><span>Previous</span>Start here</a><a class="next" href="Ground_Rules.html"><span>Next</span>Ground rules</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

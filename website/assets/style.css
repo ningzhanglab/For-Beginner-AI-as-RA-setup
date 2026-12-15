@@ -163,3 +163,5 @@ body.home .kicker { display: none; }
   body { background: #fff; color: #000; font-size: 12pt; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+.lede.empty { display: none; }
+.nav-subsection { margin: 10px 0 2px 2px; font-size: 13px; font-weight: 600; color: var(--muted); }
