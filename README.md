@@ -46,6 +46,10 @@ A good RA is fast, tireless and eager to help, but new to your project and somet
 
 Most people need only the first row at the start. Add the others when a task calls for them.
 
+## Website version
+
+The [`site/`](site/) folder holds a website version of this guide, written for social science PhD students who don't code. It walks through every step in more detail: what to click, what you'll see, what to do when something goes wrong, and worked examples from economics, political science, sociology, psychology and public health. Its sources are in [`website/`](website/README.md). It is not published yet.
+
 ## The five habits that matter most
 
 1. **Write the instructions down once.** Put your project's context and rules in a project instructions file instead of retyping them in every chat.
@@ -76,6 +80,6 @@ Copyright (c) 2026 Ning Zhang. Everything in this repository is licensed under t
 
 ## Source and maintenance
 
-Folders are numbered 00 to 03 in reading order. Everything is plain Markdown, so it reads on GitHub with nothing to install. Rules for AI assistants that edit this repository are in [AGENTS.md](AGENTS.md).
+Folders are numbered 00 to 03 in reading order. The guide is plain Markdown, so it reads on GitHub with nothing to install. The website's sources and build steps are in [website/README.md](website/README.md). Rules for AI assistants that edit this repository are in [AGENTS.md](AGENTS.md).
 
 Keep personal, confidential or licensed research data out of AI tools you have not cleared, and out of public repositories.
