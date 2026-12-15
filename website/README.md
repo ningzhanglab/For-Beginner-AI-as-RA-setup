@@ -1,15 +1,22 @@
 # Website sources
 
-The website is a longer, step-by-step version of this guide for social science PhD students who don't code. It lives in two folders:
+The website shows this guide. Every page in `README.md`, `00_Start_Here`, `01_Setup_Guides`, `02_RA_Workflows` and `03_Templates` becomes a web page at the same path, with `.html` in place of `.md` and `index.html` in place of `README.md`. Links between guide pages keep working. Links to repo files that aren't web pages, such as `AGENTS.md` and `LICENSE`, show as plain text.
+
+The site also has a **Step-by-step walkthroughs** section at `walkthroughs/`: longer, click-by-click pages for social science PhD students who don't code.
 
 | Folder | What it holds | Edit it? |
 |---|---|---|
-| `website/` | Page sources (`pages/*.md`), the HTML template, CSS, JavaScript and the build script | Yes |
+| The guide's folders | The guide pages the site shows | Yes, as usual |
+| `website/` | The walkthrough pages (`pages/*.md`), the HTML template, CSS, JavaScript and the build script | Yes |
 | `site/` | The finished HTML that hosting serves | No: rebuild it |
 
-## Edit a page
+## Edit a guide page
 
-1. Open the page in `website/pages/`. The file name is the page address: `checking.md` becomes `checking.html`.
+Edit the Markdown file as usual, then rebuild (below). To add a guide page, also add a line to `GUIDE` in `website/build.py`, which sets the order and menu titles.
+
+## Edit a walkthrough page
+
+1. Open the page in `website/pages/`. The file name is the page address: `checking.md` becomes `walkthroughs/checking.html`.
 2. The lines above `---` are the page's title, description, lede (the sentence under the title) and reading time.
 3. Below `---` is ordinary Markdown, plus a few boxes:
 
@@ -24,7 +31,7 @@ The website is a longer, step-by-step version of this guide for social science P
 | a ```` ```prompt ```` block | A prompt with a Copy button |
 | `- [ ] item` | A checkbox that remembers its state in the reader's browser |
 
-To add a page, add its file and a line in the `PAGES` list in `website/build.py`. When you re-check product facts, update `LAST_CHECKED` in `build.py` and the table in `pages/sources.md`.
+To add a walkthrough page, add its file and a line in the `PAGES` list in `website/build.py`. When you re-check product facts, update `LAST_CHECKED` in `build.py` and the table in `pages/sources.md`.
 
 ## Build
 
@@ -35,7 +42,7 @@ python3 -m pip install markdown
 python3 website/build.py
 ```
 
-This rewrites `site/`. Open `site/index.html` in a browser to look at it. Commit `website/` and `site/` together, so hosting needs no build step.
+This rewrites `site/`. Open `site/index.html` in a browser to look at it. Commit the rebuilt `site/` with your change, so hosting needs no build step.
 
 ## Hosting (not turned on)
 

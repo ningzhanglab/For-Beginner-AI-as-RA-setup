@@ -46,9 +46,9 @@ A good RA is fast, tireless and eager to help, but new to your project and somet
 
 Most people need only the first row at the start. Add the others when a task calls for them.
 
-## Website version
+## Website and step-by-step walkthroughs
 
-The [`site/`](site/) folder holds a website version of this guide, written for social science PhD students who don't code. It walks through every step in more detail: what to click, what you'll see, what to do when something goes wrong, and worked examples from economics, political science, sociology, psychology and public health. Its sources are in [`website/`](website/README.md). It is not published yet.
+Every page of this guide is also a web page, so you can read it without GitHub. The website adds [step-by-step walkthroughs](site/walkthroughs/index.html) for readers who don't code: what to click, what you'll see, what to do when something goes wrong, and examples from economics and other social sciences. How the site is built: [website/README.md](website/README.md).
 
 ## The five habits that matter most
 

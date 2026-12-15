@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set Up a Chat Project | AI as Your RA</title>
+<meta name="description" content="A project is the AI&#x27;s desk for one piece of research: standing instructions, the key files, and every chat about it. Set up one project per research...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="index.html">Setup guides</a></li><li><a href="Choose_Your_Tools.html">Choose your tools</a></li><li><a href="Set_Up_A_Chat_Project.html" aria-current="page">Set up a chat project</a></li><li><a href="Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Setup guides</p>
+        <h1>Set Up a Chat Project</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#step-1-name-it-after-the-question">Step 1: Name it after the question</a></li><li><a href="#step-2-write-the-instructions">Step 2: Write the instructions</a></li><li><a href="#step-3-add-only-the-files-that-matter">Step 3: Add only the files that matter</a></li><li><a href="#step-4-keep-a-decisions-file">Step 4: Keep a decisions file</a></li><li><a href="#step-5-one-chat-per-task">Step 5: One chat per task</a></li><li><a href="#step-6-improve-the-instructions-every-week">Step 6: Improve the instructions every week</a></li><li><a href="#memory-features">Memory features</a></li><li><a href="#checklist">Checklist</a></li></ol></nav>
+      <div class="content">
+<p>A project is the AI's desk for one piece of research: standing instructions, the key files, and every chat about it. Set up one project per research question, not one for everything.</p>
+<p>Menu names differ by app (<em>project</em>, <em>workspace</em>, <em>skill</em>). See <a href="Choose_Your_Tools.html">Choose your tools</a> for each app's help page.</p>
+<h2 id="step-1-name-it-after-the-question">Step 1: Name it after the question</h2>
+<p>Good: <code>Min wage and teen employment</code>. Too broad: <code>Research</code>. A narrow project keeps the instructions and files relevant, so answers stay focused.</p>
+<h2 id="step-2-write-the-instructions">Step 2: Write the instructions</h2>
+<p>Copy <a href="../03_Templates/RA_Project_Instructions.html">RA Project Instructions</a>, fill in the brackets, and paste it into the project's instructions box. It has four parts:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What goes in it</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Who you are and the project</strong></td>
+<td>Your level, field, the research question</td>
+<td>"Second-year econ PhD. Question: effect of state minimum wage increases on teen employment, county panel 2010 to 2019."</td>
+</tr>
+<tr>
+<td><strong>How to work</strong></td>
+<td>Tools, languages, conventions</td>
+<td>"Code in R with <code>fixest</code>. Variable names in snake_case. Cluster standard errors by state."</td>
+</tr>
+<tr>
+<td><strong>Rules</strong></td>
+<td>What it must never do</td>
+<td>"Never invent references or numbers. Say 'not in the files' when it isn't."</td>
+</tr>
+<tr>
+<td><strong>How to answer</strong></td>
+<td>Format and length</td>
+<td>"Short answers first, then detail. Give page numbers for claims from PDFs."</td>
+</tr>
+</tbody>
+</table></div>
+<p>Keep it under one page. Long instructions get followed less reliably than short ones.</p>
+<h2 id="step-3-add-only-the-files-that-matter">Step 3: Add only the files that matter</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Add</th>
+<th>Don't add</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The 3 to 10 papers closest to your question</td>
+<td>Every PDF you have ever downloaded</td>
+</tr>
+<tr>
+<td>Your current draft or research proposal</td>
+<td>Old drafts that contradict the current one</td>
+</tr>
+<tr>
+<td>A codebook or data dictionary</td>
+<td>Restricted or licensed data (see <a href="Privacy_And_Data.html">Privacy and data</a>)</td>
+</tr>
+<tr>
+<td>A <code>decisions.md</code> file: choices you have made and why</td>
+<td>Files you can't share with this company</td>
+</tr>
+</tbody>
+</table></div>
+<p>Name files clearly: <code>Card_Krueger_1994_AER.pdf</code>, not <code>download (3).pdf</code>. The AI uses file names to find things.</p>
+<h2 id="step-4-keep-a-decisions-file">Step 4: Keep a decisions file</h2>
+<p>Create a short Markdown file and update it when you decide something:</p>
+<div class="code markdown"><div class="code-bar"><span>Markdown</span><button type="button" class="copy" aria-label="Copy markdown">Copy</button></div><pre><code># Decisions: min wage project
+
+- 2026-11-02: Sample is counties with population over 20,000 (small counties have noisy teen counts).
+- 2026-11-09: Treatment = first year a state raises its minimum above the federal level.
+- 2026-11-20: Use Callaway-Sant'Anna estimator as the main spec; TWFE as a comparison.
+</code></pre></div>
+<p>Re-upload it when it changes. This is the single best fix for "it forgot what we agreed".</p>
+<h2 id="step-5-one-chat-per-task">Step 5: One chat per task</h2>
+<p>Start a new chat in the project for each task ("summarize Neumark-Wascher", "draft data cleaning code"). Short, focused chats stay accurate. When a chat produces a decision, copy it into <code>decisions.md</code>.</p>
+<h2 id="step-6-improve-the-instructions-every-week">Step 6: Improve the instructions every week</h2>
+<p>When the AI makes the same mistake twice, add one rule. When a rule is never needed, delete it. Five minutes a week keeps the project sharp.</p>
+<h2 id="memory-features">Memory features</h2>
+<p>Some apps can remember facts about you across all chats. That is convenient, but check what it stored (usually under the app's settings) and turn it off for anything sensitive. Project instructions are more predictable: you wrote them and can see them.</p>
+<h2 id="checklist">Checklist</h2>
+<ul>
+<li class="task"><label><input type="checkbox"> One project per research question</label></li>
+<li class="task"><label><input type="checkbox"> Instructions filled in from the template, under one page</label></li>
+<li class="task"><label><input type="checkbox"> 3 to 10 key files, clearly named, nothing restricted</label></li>
+<li class="task"><label><input type="checkbox"> A <code>decisions.md</code> file</label></li>
+<li class="task"><label><input type="checkbox"> Model training and memory settings checked (<a href="Privacy_And_Data.html">Privacy and data</a>)</label></li>
+</ul>
+<p>Next: <a href="Set_Up_A_Coding_Agent.html">Set up a coding agent</a>, or go straight to the <a href="../02_RA_Workflows/index.html">RA workflows</a>.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Choose_Your_Tools.html"><span>Previous</span>Choose your tools</a><a class="next" href="Set_Up_A_Coding_Agent.html"><span>Next</span>Set up a coding agent</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

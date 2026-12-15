@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Library | AI as Your RA</title>
+<meta name="description" content="Ready prompts for common RA jobs. Copy, replace the [brackets], and attach the files mentioned. Each prompt asks for something you can check.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="index.html">Templates</a></li><li><a href="RA_Project_Instructions.html">RA project instructions</a></li><li><a href="AGENTS_Template.html">AGENTS.md template</a></li><li><a href="Task_Brief.html">Task brief</a></li><li><a href="Prompt_Library.html" aria-current="page">Prompt library</a></li><li><a href="Verification_Checklist.html">Verification checklist</a></li><li><a href="AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Templates</p>
+        <h1>Prompt Library</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#understanding">Understanding</a></li><li><a href="#reading-papers">Reading papers</a></li><li><a href="#literature">Literature</a></li><li><a href="#data-and-code">Data and code</a></li><li><a href="#writing">Writing</a></li><li><a href="#thinking">Thinking</a></li><li><a href="#prompt-habits-that-help">Prompt habits that help</a></li></ol></nav>
+      <div class="content">
+<p>Ready prompts for common RA jobs. Copy, replace the <code>[brackets]</code>, and attach the files mentioned. Each prompt asks for something you can check.</p>
+<h2 id="understanding">Understanding</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explain a concept</td>
+<td><code>Explain [concept] to a first-year economics PhD student: intuition first, then the formal statement, then a simple example.</code></td>
+</tr>
+<tr>
+<td>Explain an equation in a paper</td>
+<td><code>Explain equation [n] on page [p] of the attached paper in the paper's own notation. What does each term mean, and where does it come from?</code></td>
+</tr>
+<tr>
+<td>Check my understanding</td>
+<td><code>Here is my explanation of [concept]. Point out anything wrong or imprecise. Don't rewrite it.</code></td>
+</tr>
+<tr>
+<td>Quiz me</td>
+<td><code>Ask me 5 questions, one at a time, to test whether I understand [topic]. Wait for my answer before the next.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="reading-papers">Reading papers</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Structured summary</td>
+<td><code>Summarize the attached paper: question, data, identification, main estimate (as printed, with table and page), limitations. Page number for each item. Write "not stated" if missing.</code></td>
+</tr>
+<tr>
+<td>Compare papers</td>
+<td><code>Using only the attached papers, make a table comparing their data, treatment definition, design and main estimate. Cite page numbers.</code></td>
+</tr>
+<tr>
+<td>Find the weak spot</td>
+<td><code>What is the most important threat to identification in the attached paper, and how do the authors address it? Quote the relevant passage with its page.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="literature">Literature</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search terms</td>
+<td><code>Suggest search terms, synonyms and JEL codes for the question: [question]. Do not list any papers.</code></td>
+</tr>
+<tr>
+<td>Sort a real list</td>
+<td><code>Using ONLY the attached list of papers, group them by [method / data / finding]. Do not add papers.</code></td>
+</tr>
+<tr>
+<td>Literature map</td>
+<td><code>From the attached paper summaries, draft a one-page map of where findings agree and disagree, and why. Cite only these papers. Mark your own inferences.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="data-and-code">Data and code</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Understand a dataset</td>
+<td><code>Here are the column names, 20 sample rows and the codebook. Describe the unit of observation, merge keys and anything inconsistent. Ask me about anything ambiguous before writing code.</code></td>
+</tr>
+<tr>
+<td>Write a cleaning script</td>
+<td><code>Write [language] code that [steps]. Read raw files without modifying them. Print row counts after every step. Comment each step.</code></td>
+</tr>
+<tr>
+<td>Add checks</td>
+<td><code>Add assertions that stop the script if [duplicates / impossible values / too many missing].</code></td>
+</tr>
+<tr>
+<td>Translate</td>
+<td><code>Translate this [Stata] code to [R]. List every default that differs between the two.</code></td>
+</tr>
+<tr>
+<td>Debug</td>
+<td><code>Explain the cause of this error in one sentence, then give the smallest fix. Change nothing else.</code></td>
+</tr>
+<tr>
+<td>Test on fake data</td>
+<td><code>Simulate data where the true effect is [value], run my code on it, and check it recovers that value.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="writing">Writing</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edit safely</td>
+<td><code>Edit for clarity. Don't change numbers, citations, equations, variable names or technical terms. List every change.</code></td>
+</tr>
+<tr>
+<td>Referee-style review</td>
+<td><code>Review this [section] as a skeptical referee. List the 5 biggest problems. Don't rewrite.</code></td>
+</tr>
+<tr>
+<td>LaTeX table</td>
+<td><code>Turn this output into a booktabs LaTeX table. Copy numbers exactly.</code></td>
+</tr>
+<tr>
+<td>Fix LaTeX</td>
+<td><code>This fails to compile with the log below. Explain the cause and give the smallest fix.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="thinking">Thinking</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Prompt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Devil's advocate</td>
+<td><code>Argue that my design fails. Give the three strongest objections and what evidence would answer each.</code></td>
+</tr>
+<tr>
+<td>Research ideas</td>
+<td><code>Given these facts about [setting], suggest 5 research questions I could answer with [data]. For each, name the identifying variation.</code></td>
+</tr>
+<tr>
+<td>Plan a project</td>
+<td><code>Break [goal] into tasks of under one day each, in order, with what "done" means for each.</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prompt-habits-that-help">Prompt habits that help</h2>
+<ul>
+<li><strong>Give the file.</strong> "The attached" beats "the paper by X".</li>
+<li><strong>Say what not to do.</strong> "Don't add references" prevents the most common problem.</li>
+<li><strong>Ask for checkable output.</strong> Page numbers, row counts, code, lists of changes.</li>
+<li><strong>Ask it to ask you.</strong> "Ask me questions before starting" saves a wrong first draft.</li>
+<li><strong>One task per chat.</strong> Start fresh when the topic changes.</li>
+</ul>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Task_Brief.html"><span>Previous</span>Task brief</a><a class="next" href="Verification_Checklist.html"><span>Next</span>Verification checklist</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

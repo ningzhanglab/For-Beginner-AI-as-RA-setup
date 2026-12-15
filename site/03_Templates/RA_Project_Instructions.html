@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RA Project Instructions (template) | AI as Your RA</title>
+<meta name="description" content="Copy everything inside the box into your chat app&#x27;s project instructions. Replace each [bracket]. Delete lines that don&#x27;t apply. Keep it under one page.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="index.html">Templates</a></li><li><a href="RA_Project_Instructions.html" aria-current="page">RA project instructions</a></li><li><a href="AGENTS_Template.html">AGENTS.md template</a></li><li><a href="Task_Brief.html">Task brief</a></li><li><a href="Prompt_Library.html">Prompt library</a></li><li><a href="Verification_Checklist.html">Verification checklist</a></li><li><a href="AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Templates</p>
+        <h1>RA Project Instructions (template)</h1>
+        <p class="lede empty"></p>
+      </header>
+      
+      <div class="content">
+<p>Copy everything inside the box into your chat app's project instructions. Replace each <code>[bracket]</code>. Delete lines that don't apply. Keep it under one page.</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>## Who I am and the project
+I am a [year]-year [field] PhD student. This project asks: [research question
+in one sentence]. Data: [source, years, unit of observation]. Design:
+[identification strategy, or &quot;not decided yet&quot;].
+
+## How to work
+- Languages and tools: [e.g. R with fixest and tidyverse; LaTeX with BibTeX].
+- Conventions: [e.g. snake_case variable names; standard errors clustered by
+  state; dollars in 2019 terms].
+- Explain at the level of a [first-year PhD student / advanced undergraduate].
+- If a task is ambiguous, ask me one question before starting.
+
+## Rules
+- Never invent references, data, numbers or quotes. If it isn't in my files or
+  a source you can show me, say &quot;not in the files&quot; or mark it UNVERIFIED.
+- When you use a PDF, give the page or table number for each claim.
+- Report numbers exactly as printed, with units.
+- When editing my writing, never change numbers, citations, equations,
+  variable names or technical terms. List every change you make.
+- When writing code, never hard-code results; compute them. Print row counts
+  after each merge, filter or reshape.
+- Mark your own inferences clearly as inferences.
+
+## How to answer
+- Lead with the answer in 1-3 sentences, then details.
+- Use short bullet points and tables where they help.
+- End with anything I should check myself.
+
+## Files in this project
+- decisions.md: choices made so far, newest last. Follow them.
+- [list the key papers, codebook, draft]
+</code></pre></div>
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Add one rule each time the AI repeats a mistake; remove rules it never needs.</li>
+<li>Keep facts that change (sample, specification) in <code>decisions.md</code>, not here.</li>
+<li>Write in the language you want the answers in.</li>
+</ul>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="index.html"><span>Previous</span>Templates</a><a class="next" href="AGENTS_Template.html"><span>Next</span>AGENTS.md template</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

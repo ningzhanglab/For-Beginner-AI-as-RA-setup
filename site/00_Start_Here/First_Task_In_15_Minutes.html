@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your First Task in 15 Minutes | AI as Your RA</title>
+<meta name="description" content="Goal: set up a small project in a chat assistant, give it one paper, and check its summary against the PDF. You learn the whole supervisor loop (brief,...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="index.html">Start here</a></li><li><a href="What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="Ground_Rules.html">Ground rules</a></li><li><a href="First_Task_In_15_Minutes.html" aria-current="page">Your first task in 15 minutes</a></li><li><a href="Troubleshooting.html">Troubleshooting</a></li><li><a href="Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Start here</p>
+        <h1>Your First Task in 15 Minutes</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#step-1-create-a-project-3-minutes">Step 1: Create a project (3 minutes)</a></li><li><a href="#step-2-add-the-paper-1-minute">Step 2: Add the paper (1 minute)</a></li><li><a href="#step-3-brief-the-task-1-minute">Step 3: Brief the task (1 minute)</a></li><li><a href="#step-4-check-it-8-minutes">Step 4: Check it (8 minutes)</a></li><li><a href="#step-5-improve-one-thing-2-minutes">Step 5: Improve one thing (2 minutes)</a></li><li><a href="#what-you-just-learned">What you just learned</a></li></ol></nav>
+      <div class="content">
+<p><strong>Goal:</strong> set up a small project in a chat assistant, give it one paper, and check its summary against the PDF. You learn the whole supervisor loop (brief, work, check) on something you can verify yourself.</p>
+<p><strong>You need:</strong> an account with a chat assistant that has projects or a similar workspace (for example ChatGPT or Claude; see <a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a>), and the PDF of <strong>one paper you already know well</strong>. Use a published paper, not anything confidential.</p>
+<h2 id="step-1-create-a-project-3-minutes">Step 1: Create a project (3 minutes)</h2>
+<p>Create a new project (it may be called a <em>project</em>, <em>workspace</em> or <em>notebook</em> in your app) named after your research topic, for example <code>Minimum wage RA</code>.</p>
+<p>Paste this into the project's instructions box:</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>You are my research assistant for an economics PhD project.
+- Answer only from the files I give you. If something is not in them, say &quot;not in the files&quot;.
+- When you summarize a paper, give page numbers for each claim.
+- Never invent references, numbers or quotes. If unsure, say so.
+- Keep answers short. Use plain English.
+</code></pre></div>
+<h2 id="step-2-add-the-paper-1-minute">Step 2: Add the paper (1 minute)</h2>
+<p>Upload the PDF to the project's files, or attach it to the first chat.</p>
+<h2 id="step-3-brief-the-task-1-minute">Step 3: Brief the task (1 minute)</h2>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Summarize the attached paper for me in this format:
+1. Research question (one sentence)
+2. Data (source, years, unit of observation)
+3. Identification strategy (2-3 sentences)
+4. Main result, with the key number and its table or page
+5. One limitation the authors mention
+Give a page number for every item.
+</code></pre></div>
+<h2 id="step-4-check-it-8-minutes">Step 4: Check it (8 minutes)</h2>
+<p>Open the PDF beside the answer and check each item:</p>
+<ul>
+<li class="task"><label><input type="checkbox"> Is each page number right?</label></li>
+<li class="task"><label><input type="checkbox"> Is the key number exactly what the table says, with the right units and sign?</label></li>
+<li class="task"><label><input type="checkbox"> Did it describe the identification strategy the way the authors do, or a generic version?</label></li>
+<li class="task"><label><input type="checkbox"> Is the limitation one the authors actually mention?</label></li>
+</ul>
+<p>Count how many of the five items were fully right. That number is your first measure of how much to trust this tool for summaries.</p>
+<h2 id="step-5-improve-one-thing-2-minutes">Step 5: Improve one thing (2 minutes)</h2>
+<p>If anything was off, ask about it directly:</p>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Item 4 says the effect is 3.2%. Table 2 shows 0.032 log points.
+Which is it, and where exactly did you read it?
+</code></pre></div>
+<p>Then add one line to the project instructions that would have prevented the mistake, for example <em>"Report coefficients exactly as printed, with their units."</em> This is how a project gets better over time.</p>
+<h2 id="what-you-just-learned">What you just learned</h2>
+<ul>
+<li>Instructions you write once apply to every chat in the project.</li>
+<li>The AI is most reliable when it answers from files you gave it, with page numbers you can check.</li>
+<li>Checking takes longer than asking. That is normal, and it gets faster as you learn where this tool slips.</li>
+</ul>
+<p>Next: set up properly with the <a href="../01_Setup_Guides/index.html">Setup Guides</a>, or keep <a href="Troubleshooting.html">Troubleshooting</a> handy.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Ground_Rules.html"><span>Previous</span>Ground rules</a><a class="next" href="Troubleshooting.html"><span>Next</span>Troubleshooting</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05 Writing and LaTeX | AI as Your RA</title>
+<meta name="description" content="Mia&#x27;s goal: turn her notes and results into a clear 3-page research proposal in LaTeX, in her own voice, with every number and citation correct.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="index.html">RA workflows</a></li><li><a href="01_Literature_Review.html">Literature review</a></li><li><a href="02_Data_Cleaning.html">Data cleaning</a></li><li><a href="03_Replication.html">Replication</a></li><li><a href="04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="05_Writing_And_LaTeX.html" aria-current="page">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">RA workflows</p>
+        <h1>05 Writing and LaTeX</h1>
+        <p class="lede empty"></p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#hand-over-keep">Hand over / keep</a></li><li><a href="#prompts">Prompts</a></li><li><a href="#applications-and-personal-statements">Applications and personal statements</a></li><li><a href="#check">Check</a></li><li><a href="#watch-out">Watch out</a></li></ol></nav>
+      <div class="content">
+<p><strong>Mia's goal:</strong> turn her notes and results into a clear 3-page research proposal in LaTeX, in her own voice, with every number and citation correct.</p>
+<p>The AI is an excellent editor and LaTeX helper. It is a risky author: it can smooth away your meaning, change a number, or add a claim you didn't make. Keep the ideas and the words yours; let the AI help with clarity and formatting.</p>
+<h2 id="hand-over-keep">Hand over / keep</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Hand over to the AI</th>
+<th>Keep for yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tightening and clarifying your draft</td>
+<td>The argument, the claims and the contribution</td>
+</tr>
+<tr>
+<td>Pointing out unclear sentences and gaps in logic</td>
+<td>Deciding what to change</td>
+</tr>
+<tr>
+<td>LaTeX formatting: tables, equations, figures, Beamer slides</td>
+<td>Checking numbers in tables against your output</td>
+</tr>
+<tr>
+<td>Converting regression output to a LaTeX table</td>
+<td>Citations: from Zotero, not from the AI</td>
+</tr>
+<tr>
+<td>Feedback as a skeptical reader or referee</td>
+<td>Final wording of anything submitted under your name</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="prompts">Prompts</h2>
+<h3 id="edit-without-changing-meaning">Edit without changing meaning</h3>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Edit this paragraph for clarity and concision. Rules:
+- Do not change any number, variable name, citation, equation or technical term.
+- Keep my voice; don't add claims.
+- Show the edited version, then list each change and why.
+</code></pre></div>
+<h3 id="review-without-rewriting">Review without rewriting</h3>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Read my introduction as a skeptical economics referee. List the 5 biggest
+problems (unclear question, weak motivation, missing identification
+discussion, overclaiming). Don't rewrite it.
+</code></pre></div>
+<h3 id="latex-help">LaTeX help</h3>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Turn this regression output into a LaTeX table with booktabs: coefficients
+with standard errors in parentheses, stars at 10/5/1%, a note row for fixed
+effects and clustering. Copy the numbers exactly; don't round them further.
+</code></pre></div>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>This LaTeX document fails to compile with the log below. Explain the cause
+and give the smallest fix.
+</code></pre></div>
+<h3 id="slides">Slides</h3>
+<div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>Make a 10-slide Beamer outline for a 15-minute talk on this proposal:
+question, why it matters, data, design, preliminary result, next steps.
+One idea per slide. Use only facts from the attached proposal.
+</code></pre></div>
+<h2 id="applications-and-personal-statements">Applications and personal statements</h2>
+<p>Statements of purpose and personal statements should be your own story in your own words; many programs say so explicitly. Using AI as a reviewer ("which paragraph is weakest?") is usually fine; letting it write your experiences is not. Read each program's policy.</p>
+<h2 id="check">Check</h2>
+<ul>
+<li class="task"><label><input type="checkbox"> Every number in the text and tables matches your output files</label></li>
+<li class="task"><label><input type="checkbox"> Every citation key is in your Zotero-exported <code>.bib</code></label></li>
+<li class="task"><label><input type="checkbox"> No claim appears that you didn't make</label></li>
+<li class="task"><label><input type="checkbox"> The document compiles cleanly</label></li>
+<li class="task"><label><input type="checkbox"> AI use is noted in your <a href="../03_Templates/AI_Use_Log.html">AI use log</a> and disclosed where required</label></li>
+</ul>
+<h2 id="watch-out">Watch out</h2>
+<ul>
+<li><strong>Number drift.</strong> Editing can change "0.032" to "3.2%" or round it. Compare tables cell by cell.</li>
+<li><strong>Citation creep.</strong> An AI may add "(Smith, 2019)" to support a sentence. Delete any citation you didn't put there.</li>
+<li><strong>Voice loss.</strong> Text that sounds generic usually is. Read it aloud; if it doesn't sound like you, revise.</li>
+</ul>
+<p>For LaTeX basics and templates, see <a href="https://github.com/ningzhanglab/LaTeX-for-Beginners" rel="noopener">LaTeX for Beginners</a>. For an editing assistant that never changes your terms, symbols, numbers or citations, see the <code>econ-write</code> skill in <a href="https://github.com/ningzhanglab/Econ-Agent-Skills" rel="noopener">Econ Agent Skills</a>.</p>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="04_Coding_Stata_R_Python.html"><span>Previous</span>Coding in Stata, R and Python</a><a class="next" href="../03_Templates/index.html"><span>Next</span>Templates</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

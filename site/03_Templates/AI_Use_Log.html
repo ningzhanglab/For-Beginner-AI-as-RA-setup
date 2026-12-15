@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Use Log (template) | AI as Your RA</title>
+<meta name="description" content="Keep one log per project. One line per task takes 30 seconds, and turns disclosure into copy and paste. It also helps you reproduce your work and notice...">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img src="../assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="../00_Start_Here/index.html">Start here</a>
+      <a href="../01_Setup_Guides/index.html">Setup</a>
+      <a href="../02_RA_Workflows/index.html">Workflows</a>
+      <a href="../03_Templates/index.html">Templates</a>
+      <a href="../walkthroughs/index.html">Walkthroughs</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul><li><a href="../index.html">Home</a></li></ul>
+<p class="nav-section">Start here</p>
+<ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
+<p class="nav-section">Setup guides</p>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<p class="nav-section">RA workflows</p>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<p class="nav-section">Templates</p>
+<ul><li><a href="index.html">Templates</a></li><li><a href="RA_Project_Instructions.html">RA project instructions</a></li><li><a href="AGENTS_Template.html">AGENTS.md template</a></li><li><a href="Task_Brief.html">Task brief</a></li><li><a href="Prompt_Library.html">Prompt library</a></li><li><a href="Verification_Checklist.html">Verification checklist</a></li><li><a href="AI_Use_Log.html" aria-current="page">AI use log</a></li></ul>
+<p class="nav-section">Step-by-step walkthroughs</p>
+<ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Templates</p>
+        <h1>AI Use Log (template)</h1>
+        <p class="lede empty"></p>
+      </header>
+      
+      <div class="content">
+<p>Keep one log per project. One line per task takes 30 seconds, and turns disclosure into copy and paste. It also helps you reproduce your work and notice which uses actually save time.</p>
+<p>Copy the table below into <code>ai_use_log.md</code> in your project folder.</p>
+<div class="code markdown"><div class="code-bar"><span>Markdown</span><button type="button" class="copy" aria-label="Copy markdown">Copy</button></div><pre><code># AI use log: [project name]
+
+| Date | Tool | Task | What I used | How I checked it |
+|---|---|---|---|---|
+| 2026-11-03 | [Chat assistant] | Summarized 8 core papers | Notes only; not in the paper | Spot-checked 3 claims each against PDFs |
+| 2026-11-10 | [Coding agent] | Drafted code/01_clean.R | Script, after my edits | Ran it; row counts; hand-checked 3 county-years |
+| 2026-11-24 | [Chat assistant] | Edited introduction for clarity | About half of the suggested edits | Compared side by side; numbers and citations unchanged |
+</code></pre></div>
+<h2 id="writing-a-disclosure-from-the-log">Writing a disclosure from the log</h2>
+<p>Group the rows by kind of use. For example:</p>
+<blockquote>
+<p>I used [tool(s)] to summarize papers during the literature review, to draft data cleaning code that I reviewed, tested and revised, and to suggest edits for clarity. I verified all references, numbers and code myself and am responsible for the content.</p>
+</blockquote>
+<p>Adjust to the wording your course, journal or program asks for, and leave out nothing material.</p>
+<h2 id="what-counts-as-worth-logging">What counts as worth logging</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Log it</th>
+<th>Usually no need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Code, text, tables or figures that went into your work</td>
+<td>A quick definition you looked up</td>
+</tr>
+<tr>
+<td>Summaries you relied on</td>
+<td>Spell-checking</td>
+</tr>
+<tr>
+<td>Ideas or framings you adopted</td>
+<td>Chats you threw away entirely</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Verification_Checklist.html"><span>Previous</span>Verification checklist</a><a class="next" href="../walkthroughs/index.html"><span>Next</span>Step-by-step walkthroughs</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

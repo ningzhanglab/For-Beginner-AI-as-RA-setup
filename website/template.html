@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{doc_title}}</title>
 <meta name="description" content="{{description}}">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/site.js" defer></script>
+<link rel="icon" href="{{root}}assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{root}}assets/style.css">
+<script src="{{root}}assets/site.js" defer></script>
 </head>
 <body class="{{page_class}}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <a class="brand" href="{{root}}index.html"><img src="{{root}}assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
     <nav class="top-nav" aria-label="Sections">
-      <a href="start.html">Start here</a>
-      <a href="choose-tools.html">Set up</a>
-      <a href="reading-papers.html">Research tasks</a>
-      <a href="checking.html">Check and disclose</a>
-      <a href="prompts.html">Prompts</a>
+      <a href="{{root}}00_Start_Here/index.html">Start here</a>
+      <a href="{{root}}01_Setup_Guides/index.html">Setup</a>
+      <a href="{{root}}02_RA_Workflows/index.html">Workflows</a>
+      <a href="{{root}}03_Templates/index.html">Templates</a>
+      <a href="{{root}}walkthroughs/index.html">Walkthroughs</a>
     </nav>
   </div>
 </header>
@@ -35,7 +35,7 @@
       <header class="page-head">
         <p class="kicker">{{kicker}}</p>
         <h1>{{title}}</h1>
-        <p class="lede">{{lede}}</p>
+        <p class="{{lede_class}}">{{lede}}</p>
       </header>
       {{toc}}
       <div class="content">
