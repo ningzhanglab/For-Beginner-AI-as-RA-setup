@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="index.html" aria-current="page">RA workflows</a></li><li><a href="01_Literature_Review.html">Literature review</a></li><li><a href="02_Data_Cleaning.html">Data cleaning</a></li><li><a href="03_Replication.html">Replication</a></li><li><a href="04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="index.html" aria-current="page">RA workflows</a></li><li><a href="01_Literature_Review.html">Literature review</a></li><li><a href="02_Data_Cleaning.html">Data cleaning</a></li><li><a href="03_Replication.html">Replication (uses code)</a></li><li><a href="04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
 </nav>
@@ -52,7 +52,7 @@
       
       <div class="content">
 <p>Step-by-step recipes for the jobs an RA usually does. Each one follows Mia's made-up minimum wage project and has the same shape:</p>
-<p><strong>Hand over</strong> what the AI does well → <strong>Keep</strong> what you must do yourself → <strong>Prompts</strong> to copy → <strong>Check</strong> before you use the result.</p>
+<p><strong>Hand over</strong> what the AI does well → <strong>Keep</strong> what you must do yourself → <strong><a class="term" href="../00_Start_Here/Glossary.html#prompt" data-tip="What you type to the AI">Prompts</a></strong> to copy → <strong>Check</strong> before you use the result.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -70,11 +70,11 @@
 <tr>
 <td><a href="02_Data_Cleaning.html">02 Data cleaning</a></td>
 <td>You have raw files to merge, clean and document</td>
-<td>Chat project or coding agent</td>
+<td>Chat project or <a class="term" href="../00_Start_Here/Glossary.html#coding-agent" data-tip="An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot&#x27;s coding agent, Cursor">coding agent</a></td>
 </tr>
 <tr>
 <td><a href="03_Replication.html">03 Replication</a></td>
-<td>You want to reproduce a paper's results from its replication package</td>
+<td>You want to reproduce a paper's results from its <a class="term" href="../00_Start_Here/Glossary.html#replication-package" data-tip="The data, code and instructions that let others reproduce a paper&#x27;s results">replication package</a></td>
 <td>Coding agent</td>
 </tr>
 <tr>
@@ -93,7 +93,7 @@
 <ol>
 <li><strong>Brief</strong>: fill in a <a href="../03_Templates/Task_Brief.html">Task brief</a>. If you can't say what "done" looks like, the task is too big.</li>
 <li><strong>Give the files</strong>: the real data, codebook, paper or draft.</li>
-<li><strong>Let it work</strong>: one task per chat or per branch.</li>
+<li><strong>Let it work</strong>: one task per chat or per <a class="term" href="../00_Start_Here/Glossary.html#branch" data-tip="A separate line of changes in Git, so an AI&#x27;s edits don&#x27;t touch your main version until you accept them">branch</a>.</li>
 <li><strong>Check</strong>: use the <a href="../03_Templates/Verification_Checklist.html">Verification checklist</a>.</li>
 <li><strong>Log</strong>: one line in your <a href="../03_Templates/AI_Use_Log.html">AI use log</a>.</li>
 </ol>

@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication (uses code)</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="index.html">Walkthroughs home</a></li></ul>
 <p class="nav-subsection">Start here</p>
@@ -75,11 +75,11 @@
 <td><strong>Not yet.</strong> Ask a chat assistant for code and run it yourself (<a href="data-and-code.html">Data and code, for non-coders</a>).</td>
 </tr>
 <tr>
-<td>Have a project folder with several scripts that depend on each other</td>
+<td>Have a project folder with several <a class="term" href="../00_Start_Here/Glossary.html#script" data-tip="A file of code (in Stata, R or Python) that does a task from start to finish and can be run again">scripts</a> that depend on each other</td>
 <td><strong>Maybe.</strong> An agent can trace and fix the whole pipeline. Do the setup below first.</td>
 </tr>
 <tr>
-<td>Are replicating a paper from its replication package</td>
+<td>Are replicating a paper from its <a class="term" href="../00_Start_Here/Glossary.html#replication-package" data-tip="The data, code and instructions that let others reproduce a paper&#x27;s results">replication package</a></td>
 <td><strong>Often yes.</strong> Mapping a big package is where agents shine (<a href="replication.html">Replication</a>).</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <th></th>
 <th>Chat assistant</th>
-<th>Coding agent</th>
+<th><a class="term" href="../00_Start_Here/Glossary.html#coding-agent" data-tip="An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot&#x27;s coding agent, Cursor">Coding agent</a></th>
 </tr>
 </thead>
 <tbody>
@@ -121,7 +121,7 @@
 <tr>
 <td>Safety net you need</td>
 <td>Checking</td>
-<td>Checking <strong>plus</strong> version control (Git)</td>
+<td>Checking <strong>plus</strong> version control (<a class="term" href="../00_Start_Here/Glossary.html#git" data-tip="A program that records every change to your files, so you can see what changed and undo it">Git</a>)</td>
 </tr>
 </tbody>
 </table></div>
@@ -143,7 +143,7 @@
 </code></pre></div>
 <p><strong>Raw data is never edited by hand or by an agent.</strong> Everything in <code>clean/</code> and <code>output/</code> can be rebuilt by running the code.</p></div></section>
 <section class="step" id="step-put-it-under-version-control"><h3>Put it under version control</h3><div class="step-body"><p>Version control (Git) records every change, so you can see exactly what an agent did and undo it. Use GitHub Desktop if you don't like the command line. Make a first commit before the agent touches anything.</p>
-<aside class="callout warn"><p class="callout-label">Careful</p><p>Keep raw data out of Git if it's large, licensed or restricted: list <code>data/</code> in a file called <code>.gitignore</code>. Make sure any GitHub repository holding project code is <strong>private</strong> unless you mean to publish it.</p></aside></div></section>
+<aside class="callout warn"><p class="callout-label">Careful</p><p>Keep raw data out of Git if it's large, licensed or restricted: list <code>data/</code> in a file called <code>.gitignore</code>. Make sure any GitHub <a class="term" href="../00_Start_Here/Glossary.html#repository-repo" data-tip="A project folder tracked by Git, often kept on GitHub">repository</a> holding project code is <strong>private</strong> unless you mean to publish it.</p></aside></div></section>
 <section class="step" id="step-write-an-agents-md-file"><h3>Write an AGENTS.md file</h3><div class="step-body"><p><code>AGENTS.md</code> is a plain-text file of rules that many coding agents read when they start in your folder. (Claude Code reads <code>CLAUDE.md</code>, and can read <code>AGENTS.md</code> instead when there's no <code>CLAUDE.md</code>, per its <a href="https://code.claude.com/docs/en/overview" rel="noopener">documentation</a>.) Start from the <a href="templates.html#agents-md">AGENTS.md template</a>. The most important rules:</p>
 <div class="code markdown"><div class="code-bar"><span>Markdown</span><button type="button" class="copy" aria-label="Copy markdown">Copy</button></div><pre><code>## Rules
 - Never edit or delete anything in data/raw/.
@@ -154,7 +154,7 @@
 - Never install software or packages without asking me first.
 - Don't print or copy data rows into the chat; show counts and summaries.
 </code></pre></div></div></section>
-<section class="step" id="step-use-a-branch-for-every-task"><h3>Use a branch for every task</h3><div class="step-body"><p>A <strong>branch</strong> is a separate copy of your project's history where the agent works. Your main version stays untouched until you've reviewed the changes and chosen to merge them. Most agents can create a branch when you ask; GitHub's coding agent always works on one and opens a <strong>pull request</strong> for you to review.</p></div></section>
+<section class="step" id="step-use-a-branch-for-every-task"><h3>Use a branch for every task</h3><div class="step-body"><p>A <strong><a class="term" href="../00_Start_Here/Glossary.html#branch" data-tip="A separate line of changes in Git, so an AI&#x27;s edits don&#x27;t touch your main version until you accept them">branch</a></strong> is a separate copy of your project's history where the agent works. Your main version stays untouched until you've reviewed the changes and chosen to merge them. Most agents can create a branch when you ask; GitHub's coding agent always works on one and opens a <strong><a class="term" href="../00_Start_Here/Glossary.html#pull-request-pr" data-tip="A proposal to merge a branch&#x27;s changes, where you review every change first">pull request</a></strong> for you to review.</p></div></section>
 <section class="step" id="step-give-one-small-task-with-a-clear-done"><h3>Give one small task with a clear "done"</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Task: in code/01_clean.do, the merge with state_minwage.dta drops
 about 400 rows. Find out which rows and why.
 Done means: a short explanation, a list of the unmatched keys saved

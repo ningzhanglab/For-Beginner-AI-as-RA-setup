@@ -51,21 +51,21 @@ GUIDE = [
         ("01_Setup_Guides/README.md", "Setup guides"),
         ("01_Setup_Guides/Choose_Your_Tools.md", "Choose your tools"),
         ("01_Setup_Guides/Set_Up_A_Chat_Project.md", "Set up a chat project"),
-        ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Set up a coding agent"),
+        ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Set up a coding agent (optional)"),
         ("01_Setup_Guides/Privacy_And_Data.md", "Privacy and data"),
     ]),
     ("RA workflows", [
         ("02_RA_Workflows/README.md", "RA workflows"),
         ("02_RA_Workflows/01_Literature_Review.md", "Literature review"),
         ("02_RA_Workflows/02_Data_Cleaning.md", "Data cleaning"),
-        ("02_RA_Workflows/03_Replication.md", "Replication"),
+        ("02_RA_Workflows/03_Replication.md", "Replication (uses code)"),
         ("02_RA_Workflows/04_Coding_Stata_R_Python.md", "Coding in Stata, R and Python"),
         ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Writing and LaTeX"),
     ]),
     ("Templates", [
         ("03_Templates/README.md", "Templates"),
         ("03_Templates/RA_Project_Instructions.md", "RA project instructions"),
-        ("03_Templates/AGENTS_Template.md", "AGENTS.md template"),
+        ("03_Templates/AGENTS_Template.md", "AGENTS.md template (optional)"),
         ("03_Templates/Task_Brief.md", "Task brief"),
         ("03_Templates/Prompt_Library.md", "Prompt library"),
         ("03_Templates/Verification_Checklist.md", "Verification checklist"),
@@ -321,6 +321,94 @@ def first_paragraph(body):
     return text if len(text) <= 160 else text[:157].rsplit(" ", 1)[0] + "..."
 
 
+# Words a reader who doesn't code may not know. The first time one appears on a
+# page it links to the glossary and shows its meaning on hover:
+# (pattern, glossary word in bold in 00_Start_Here/Glossary.md)
+TERMS = [
+    (r"large language models?|LLMs?", "Large language model (LLM)"),
+    (r"context window", "Context window"),
+    (r"hallucinat(?:e|es|ion|ions|ed)", "Hallucination"),
+    (r"coding agents?", "Coding agent"),
+    (r"pull requests?", "Pull request (PR)"),
+    (r"branch(?:es)?", "Branch"),
+    (r"deep research", "Deep research"),
+    (r"repositor(?:y|ies)|repos?", "Repository (repo)"),
+    (r"(?-i:Git)", "Git"),
+    (r"terminal", "Terminal"),
+    (r"Markdown", "Markdown"),
+    (r"scripts?", "Script"),
+    (r"replication packages?", "Replication package"),
+    (r"prompts?", "Prompt"),
+]
+GLOSSARY_SRC = "00_Start_Here/Glossary.md"
+SKIP_TAGS = {"a", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "button", "summary", "label"}
+
+
+def glossary():
+    """{bold word: (row id, meaning)} from the guide's glossary table."""
+    out = {}
+    for line in (REPO / GLOSSARY_SRC).read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\|\s*\*\*(.+?)\*\*.*?\|\s*(.+?)\s*\|\s*$", line)
+        if m:
+            meaning = re.sub(r"[`*]", "", m.group(2))
+            out[m.group(1)] = (slugify(m.group(1)), meaning)
+    return out
+
+
+GLOSSARY = glossary()
+
+
+def add_glossary_ids(body):
+    def sub(m):
+        word = m.group(1)
+        return f'<tr id="{GLOSSARY[word][0]}"><td><strong>{word}</strong>' if word in GLOSSARY else m.group(0)
+    return re.sub(r"<tr>\s*<td><strong>(.+?)</strong>", sub, body)
+
+
+def link_terms(body, current):
+    """Link the first use of each glossary word on the page."""
+    target = rel(out_path(GLOSSARY_SRC), current)
+    pending = [(re.compile(rf"\b(?:{pat})\b", re.I), word) for pat, word in TERMS if word in GLOSSARY]
+    parts = re.split(r"(<[^>]+>)", body)
+    depth, in_bar = 0, False
+    for i, part in enumerate(parts):
+        if part.startswith("<"):
+            if part.startswith('<div class="code-bar"'):
+                in_bar = True          # the label over a code block
+            elif part == "</span>" and in_bar:
+                in_bar = False
+            m = re.match(r"<(/?)([a-z0-9]+)", part)
+            if m and m.group(2) in SKIP_TAGS and not part.endswith("/>"):
+                depth += -1 if m.group(1) else 1
+            continue
+        if depth or in_bar or not part.strip():
+            continue
+        hits = []
+        for pat, word in pending:
+            m = pat.search(part)
+            if m:
+                hits.append((m.start(), m.end(), pat, word))
+        hits.sort()
+        out, pos, last_end = [], 0, -1
+        for start, end, pat, word in hits:
+            if start < last_end:
+                continue           # overlaps a word already linked here
+            rid, meaning = GLOSSARY[word]
+            out.append(part[pos:start])
+            out.append(f'<a class="term" href="{target}#{rid}" data-tip="{html.escape(meaning, quote=True)}">'
+                       f'{part[start:end]}</a>')
+            pos = last_end = end
+            pending.remove((pat, word))
+        out.append(part[pos:])
+        parts[i] = "".join(out)
+    return "".join(parts)
+
+
+def plain_title(title):
+    """'01 Literature Review' -> 'Literature Review' for the web page."""
+    return re.sub(r"^\d+\s+", "", title)
+
+
 def fill(current, title, doc_title, description, kicker, lede, page_class, body, prev_link, next_link):
     root = root_of(current)
     return (TEMPLATE
@@ -375,6 +463,11 @@ def build():
         if m:
             text = text[m.end():]
         body = fix_guide_links(postprocess(render(text)), src, current, known)
+        title = plain_title(title)
+        if src == GLOSSARY_SRC:
+            body = add_glossary_ids(body)
+        else:
+            body = link_terms(body, current)
         prev_link, next_link = pager(gpages, n, current, out_path)
         if n == len(gpages) - 1:
             next_link = (f'<a class="next" href="{rel(walk_path("index"), current)}">'
@@ -388,7 +481,7 @@ def build():
     for n, (sec, slug, short) in enumerate(wpages):
         current = walk_path(slug)
         meta, src = read_page(slug)
-        body = postprocess(render(src))
+        body = link_terms(postprocess(render(src)), current)
         prev_link, next_link = pager(wpages, n, current, walk_path)
         info = [WALK_SECTION] + ([sec] if sec else [])
         if meta.get("minutes"):

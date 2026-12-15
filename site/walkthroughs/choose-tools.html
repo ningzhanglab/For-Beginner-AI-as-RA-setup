@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication (uses code)</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="index.html">Walkthroughs home</a></li></ul>
 <p class="nav-subsection">Start here</p>
@@ -92,7 +92,7 @@
 <td>Coverage differs; economics working papers are best on RePEc and Google Scholar</td>
 </tr>
 <tr>
-<td><strong>4. Coding agent</strong></td>
+<td><strong>4. <a class="term" href="../00_Start_Here/Glossary.html#coding-agent" data-tip="An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot&#x27;s coding agent, Cursor">Coding agent</a></strong></td>
 <td>Reads, edits and runs code in a folder</td>
 <td>Data cleaning, replication, translating Stata, R and Python</td>
 <td>Can change many files at once; needs a safe setup</td>
@@ -196,7 +196,7 @@
 </tbody>
 </table></div>
 <p>Save what you find in a reference manager such as <a href="https://www.zotero.org/" rel="noopener">Zotero</a> and export a <code>.bib</code> file for LaTeX or a citation style for Word.</p>
-<p>Some chat assistants also offer <strong>web search</strong> or a <strong>deep research</strong> mode that writes a cited report after searching for a while. Treat its report as a list of leads: open every citation and confirm it before it enters Zotero.</p>
+<p>Some chat assistants also offer <strong>web search</strong> or a <strong><a class="term" href="../00_Start_Here/Glossary.html#deep-research" data-tip="A mode in some assistants that searches the web for a while and writes a cited report. Check every citation">deep research</a></strong> mode that writes a cited report after searching for a while. Treat its report as a list of leads: open every citation and confirm it before it enters Zotero.</p>
 <h2 id="4-coding-agent">4. Coding agent</h2>
 <p>A coding agent works inside a project folder on your computer or in the cloud: it reads your files, edits code, runs it, and reports back. Common ones in late 2026:</p>
 <div class="table-wrap"><table>
@@ -209,15 +209,15 @@
 <tbody>
 <tr>
 <td><strong>Claude Code</strong> (Anthropic)</td>
-<td>Terminal, VS Code and JetBrains editors, a desktop app, and the web (<a href="https://code.claude.com/docs/en/overview" rel="noopener">overview</a>)</td>
+<td><a class="term" href="../00_Start_Here/Glossary.html#terminal" data-tip="A window where you type commands instead of clicking. Some coding agents run there">Terminal</a>, VS Code and JetBrains editors, a desktop app, and the web (<a href="https://code.claude.com/docs/en/overview" rel="noopener">overview</a>)</td>
 </tr>
 <tr>
 <td><strong>OpenAI Codex</strong></td>
-<td>Terminal, editor or app, or as a cloud task on a repository</td>
+<td>Terminal, editor or app, or as a cloud task on a <a class="term" href="../00_Start_Here/Glossary.html#repository-repo" data-tip="A project folder tracked by Git, often kept on GitHub">repository</a></td>
 </tr>
 <tr>
 <td><strong>GitHub Copilot coding agent</strong></td>
-<td>On GitHub: you assign it an issue and it opens a pull request</td>
+<td>On GitHub: you assign it an issue and it opens a <a class="term" href="../00_Start_Here/Glossary.html#pull-request-pr" data-tip="A proposal to merge a branch&#x27;s changes, where you review every change first">pull request</a></td>
 </tr>
 <tr>
 <td><strong>Cursor</strong></td>
