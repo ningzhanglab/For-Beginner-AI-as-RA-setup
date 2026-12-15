@@ -20,9 +20,15 @@ Plain-English meanings of the AI words used in this guide.
 | **Coding agent** | An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot's coding agent, Cursor |
 | **AGENTS.md** | A Markdown file in a project folder that tells coding agents the project's rules. An open format read by many agents |
 | **CLAUDE.md** | Claude Code's own instructions file. Recent versions of Claude Code also read AGENTS.md when there is no CLAUDE.md |
+| **Markdown** | A simple way to format plain text: `#` starts a heading, `-` starts a list item, `**bold**` makes bold text. The templates in this guide are written in it |
+| **Script** | A file of code (in Stata, R or Python) that does a task from start to finish and can be run again |
+| **Terminal** | A window where you type commands instead of clicking. Some coding agents run there |
+| **Git** | A program that records every change to your files, so you can see what changed and undo it |
+| **Repository (repo)** | A project folder tracked by Git, often kept on GitHub |
 | **Branch** | A separate line of changes in Git, so an AI's edits don't touch your main version until you accept them |
 | **Pull request (PR)** | A proposal to merge a branch's changes, where you review every change first |
+| **Replication package** | The data, code and instructions that let others reproduce a paper's results |
 | **Deep research** | A mode in some assistants that searches the web for a while and writes a cited report. Check every citation |
 | **Model training setting** | A setting that controls whether your chats may be used to improve the company's models |
 
-For Git words, see the [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners) dictionary.
+For more on Git and GitHub, see [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners).

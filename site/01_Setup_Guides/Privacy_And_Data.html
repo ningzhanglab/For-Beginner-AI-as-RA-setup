@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="index.html">Setup guides</a></li><li><a href="Choose_Your_Tools.html">Choose your tools</a></li><li><a href="Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="Privacy_And_Data.html" aria-current="page">Privacy and data</a></li></ul>
+<ul><li><a href="index.html">Setup guides</a></li><li><a href="Choose_Your_Tools.html">Choose your tools</a></li><li><a href="Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="Privacy_And_Data.html" aria-current="page">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication (uses code)</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
 </nav>
@@ -98,16 +98,16 @@
 <p>You can still get AI help without sharing the data itself:</p>
 <ol>
 <li><strong>Share the structure, not the values.</strong> Give the AI the variable names, types and a codebook, and have it write the code. Run the code yourself on the real data.</li>
-<li><strong>Make synthetic data.</strong> Ask the AI to write a script that creates fake data with the same columns and rough patterns. Develop and test code on that.</li>
+<li><strong>Make synthetic data.</strong> Ask the AI to write a <a class="term" href="../00_Start_Here/Glossary.html#script" data-tip="A file of code (in Stata, R or Python) that does a task from start to finish and can be run again">script</a> that creates fake data with the same columns and rough patterns. Develop and test code on that.</li>
 <li><strong>Share only outputs you're allowed to publish.</strong> Aggregated tables that pass your data provider's disclosure rules are usually fine; check the rules.</li>
-<li><strong>Keep agents away from it.</strong> Don't open a coding agent in a folder that contains red data unless your institution approved that setup.</li>
+<li><strong>Keep agents away from it.</strong> Don't open a <a class="term" href="../00_Start_Here/Glossary.html#coding-agent" data-tip="An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot&#x27;s coding agent, Cursor">coding agent</a> in a folder that contains red data unless your institution approved that setup.</li>
 </ol>
 <h2 id="keys-and-passwords">Keys and passwords</h2>
 <p>Never paste passwords, API keys, tokens or login cookies into a chat or an instructions file. If code needs a key, store it in an environment variable or a file listed in <code>.gitignore</code>, and tell the AI only the variable name.</p>
 <h2 id="public-repositories">Public repositories</h2>
-<p>If your project is on GitHub, check it is private before you add anything yellow or red, and keep raw data out of Git entirely. Anything that was ever pushed to a public repository should be treated as public.</p>
+<p>If your project is on GitHub, check it is private before you add anything yellow or red, and keep raw data out of <a class="term" href="../00_Start_Here/Glossary.html#git" data-tip="A program that records every change to your files, so you can see what changed and undo it">Git</a> entirely. Anything that was ever pushed to a public <a class="term" href="../00_Start_Here/Glossary.html#repository-repo" data-tip="A project folder tracked by Git, often kept on GitHub">repository</a> should be treated as public.</p>
       </div>
-      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Set_Up_A_Coding_Agent.html"><span>Previous</span>Set up a coding agent</a><a class="next" href="../02_RA_Workflows/index.html"><span>Next</span>RA workflows</a></nav>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="Set_Up_A_Coding_Agent.html"><span>Previous</span>Set up a coding agent (optional)</a><a class="next" href="../02_RA_Workflows/index.html"><span>Next</span>RA workflows</a></nav>
     </article>
   </main>
 </div>

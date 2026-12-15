@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="../02_RA_Workflows/index.html">RA workflows</a></li><li><a href="../02_RA_Workflows/01_Literature_Review.html">Literature review</a></li><li><a href="../02_RA_Workflows/02_Data_Cleaning.html">Data cleaning</a></li><li><a href="../02_RA_Workflows/03_Replication.html">Replication (uses code)</a></li><li><a href="../02_RA_Workflows/04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="../02_RA_Workflows/05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="index.html">Walkthroughs home</a></li></ul>
 <p class="nav-subsection">Start here</p>
@@ -71,14 +71,14 @@
 <tbody>
 <tr>
 <td><strong>AI assistant / chatbot</strong></td>
-<td>A chat app built on a large language model, such as ChatGPT, Claude or Gemini</td>
+<td>A chat app built on a <a class="term" href="../00_Start_Here/Glossary.html#large-language-model-llm" data-tip="The model inside the assistant. It predicts likely text from what it has read and what you give it">large language model</a>, such as ChatGPT, Claude or Gemini</td>
 </tr>
 <tr>
 <td><strong>Large language model (LLM)</strong></td>
 <td>The program inside the assistant. It writes likely text based on its training and what you give it</td>
 </tr>
 <tr>
-<td><strong>Prompt</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#prompt" data-tip="What you type to the AI">Prompt</a></strong></td>
 <td>What you type to the AI</td>
 </tr>
 <tr>
@@ -106,11 +106,11 @@
 <td>Everything the AI can see right now: instructions, files and the chat so far</td>
 </tr>
 <tr>
-<td><strong>Context window</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#context-window" data-tip="The size limit on context. When a chat gets very long, early parts may drop out of view">Context window</a></strong></td>
 <td>The size limit on context. In a very long chat, early parts may drop out of view</td>
 </tr>
 <tr>
-<td><strong>Hallucination</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#hallucination" data-tip="A confident answer that is false, such as an invented reference or number">Hallucination</a></strong></td>
 <td>A confident answer that is false, such as an invented reference, quote or number</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td>A link that lets the AI read or act in another service, such as Google Drive</td>
 </tr>
 <tr>
-<td><strong>Web search / deep research</strong></td>
+<td><strong>Web search / <a class="term" href="../00_Start_Here/Glossary.html#deep-research" data-tip="A mode in some assistants that searches the web for a while and writes a cited report. Check every citation">deep research</a></strong></td>
 <td>Modes where the AI searches the web, briefly or for a long time, and cites what it found. Check every citation</td>
 </tr>
 <tr>
@@ -146,8 +146,8 @@
 <td>An AI that takes several steps on its own: reads files, runs code, edits, checks</td>
 </tr>
 <tr>
-<td><strong>Coding agent</strong></td>
-<td>An agent that works in a code folder or repository, such as Claude Code, OpenAI Codex, GitHub Copilot's coding agent or Cursor</td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#coding-agent" data-tip="An agent that works in a code folder or repository. Examples: Claude Code, OpenAI Codex, GitHub Copilot&#x27;s coding agent, Cursor">Coding agent</a></strong></td>
+<td>An agent that works in a code folder or <a class="term" href="../00_Start_Here/Glossary.html#repository-repo" data-tip="A project folder tracked by Git, often kept on GitHub">repository</a>, such as Claude Code, OpenAI Codex, GitHub Copilot's coding agent or Cursor</td>
 </tr>
 <tr>
 <td><strong>AGENTS.md</strong></td>
@@ -158,19 +158,19 @@
 <td>Claude Code's own instructions file; Claude Code can also read AGENTS.md</td>
 </tr>
 <tr>
-<td><strong>Script / do-file</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#script" data-tip="A file of code (in Stata, R or Python) that does a task from start to finish and can be run again">Script</a> / do-file</strong></td>
 <td>A file of code that does a task from start to finish and can be rerun</td>
 </tr>
 <tr>
-<td><strong>Version control / Git</strong></td>
+<td><strong>Version control / <a class="term" href="../00_Start_Here/Glossary.html#git" data-tip="A program that records every change to your files, so you can see what changed and undo it">Git</a></strong></td>
 <td>A system that records every change to your files so you can see and undo them</td>
 </tr>
 <tr>
-<td><strong>Branch</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#branch" data-tip="A separate line of changes in Git, so an AI&#x27;s edits don&#x27;t touch your main version until you accept them">Branch</a></strong></td>
 <td>A separate line of changes in Git, so edits don't touch your main version until you accept them</td>
 </tr>
 <tr>
-<td><strong>Pull request (PR)</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#pull-request-pr" data-tip="A proposal to merge a branch&#x27;s changes, where you review every change first">Pull request</a> (PR)</strong></td>
 <td>A proposal to merge a branch's changes, where you review every change first</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <td>A before-and-after view of changed lines</td>
 </tr>
 <tr>
-<td><strong>Replication package</strong></td>
+<td><strong><a class="term" href="../00_Start_Here/Glossary.html#replication-package" data-tip="The data, code and instructions that let others reproduce a paper&#x27;s results">Replication package</a></strong></td>
 <td>The data, code and README that let others reproduce a paper's results</td>
 </tr>
 <tr>

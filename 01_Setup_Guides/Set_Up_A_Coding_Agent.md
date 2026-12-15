@@ -1,5 +1,7 @@
 # Set Up a Coding Agent
 
+> **Optional page.** This is for later, when you're ready to let an AI edit and run code in your project folder. If you don't write code, skip it for now: everything in [Set up a chat project](Set_Up_A_Chat_Project.md) works without it.
+
 A coding agent can read your whole project, edit many files, and run code. That makes it powerful for data work and replication, and it is why it needs guardrails. The setup below takes about 30 minutes and makes every later task safer.
 
 **Before you start:** you should be comfortable opening a folder in an editor and running a script. If not, start with [Python for Beginners](https://github.com/ningzhanglab/Python-for-Beginners). For branches and pull requests without the command line, see [GitHub for Beginners, Lesson 7: Work with an AI assistant](https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md).

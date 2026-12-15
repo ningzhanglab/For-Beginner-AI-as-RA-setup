@@ -14,6 +14,8 @@ The site also has a **Step-by-step walkthroughs** section at `walkthroughs/`: lo
 
 Edit the Markdown file as usual, then rebuild (below). To add a guide page, also add a line to `GUIDE` in `website/build.py`, which sets the order and menu titles.
 
+The first time a technical word appears on a page, such as *branch*, *script* or *repository*, the site underlines it, shows its meaning when you point at it, and links it to the glossary. The meanings come from `00_Start_Here/Glossary.md`, and the list of words is `TERMS` in `website/build.py`. To add a word, add it to both.
+
 ## Edit a walkthrough page
 
 1. Open the page in `website/pages/`. The file name is the page address: `checking.md` becomes `walkthroughs/checking.html`.

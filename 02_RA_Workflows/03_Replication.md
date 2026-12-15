@@ -1,5 +1,7 @@
 # 03 Replication
 
+> **Uses code.** This workflow works best with a coding agent. If you don't write code, read it to see what's possible, and start with the [literature review](01_Literature_Review.md) or [writing](05_Writing_And_LaTeX.md) workflows instead.
+
 **Mia's goal:** reproduce the main table of a published minimum wage paper from its replication package, before extending it to her own data.
 
 Replication is where a coding agent shines: it can read a whole package, trace which script makes which table, and fix broken paths. It is also where it can quietly "fix" a result to match the paper. The rules below prevent that.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Data Cleaning | AI as Your RA</title>
+<title>Data Cleaning | AI as Your RA</title>
 <meta name="description" content="Mia&#x27;s goal: one clean county-year panel (2010 to 2019) built from three raw public files: county employment counts, state minimum wage histories, and county...">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -32,11 +32,11 @@
 <p class="nav-section">Start here</p>
 <ul><li><a href="../00_Start_Here/index.html">Start here</a></li><li><a href="../00_Start_Here/What_An_AI_RA_Can_Do.html">What an AI RA can and can't do</a></li><li><a href="../00_Start_Here/Ground_Rules.html">Ground rules</a></li><li><a href="../00_Start_Here/First_Task_In_15_Minutes.html">Your first task in 15 minutes</a></li><li><a href="../00_Start_Here/Troubleshooting.html">Troubleshooting</a></li><li><a href="../00_Start_Here/Glossary.html">Glossary</a></li></ul>
 <p class="nav-section">Setup guides</p>
-<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
+<ul><li><a href="../01_Setup_Guides/index.html">Setup guides</a></li><li><a href="../01_Setup_Guides/Choose_Your_Tools.html">Choose your tools</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Chat_Project.html">Set up a chat project</a></li><li><a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html">Set up a coding agent (optional)</a></li><li><a href="../01_Setup_Guides/Privacy_And_Data.html">Privacy and data</a></li></ul>
 <p class="nav-section">RA workflows</p>
-<ul><li><a href="index.html">RA workflows</a></li><li><a href="01_Literature_Review.html">Literature review</a></li><li><a href="02_Data_Cleaning.html" aria-current="page">Data cleaning</a></li><li><a href="03_Replication.html">Replication</a></li><li><a href="04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
+<ul><li><a href="index.html">RA workflows</a></li><li><a href="01_Literature_Review.html">Literature review</a></li><li><a href="02_Data_Cleaning.html" aria-current="page">Data cleaning</a></li><li><a href="03_Replication.html">Replication (uses code)</a></li><li><a href="04_Coding_Stata_R_Python.html">Coding in Stata, R and Python</a></li><li><a href="05_Writing_And_LaTeX.html">Writing and LaTeX</a></li></ul>
 <p class="nav-section">Templates</p>
-<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
+<ul><li><a href="../03_Templates/index.html">Templates</a></li><li><a href="../03_Templates/RA_Project_Instructions.html">RA project instructions</a></li><li><a href="../03_Templates/AGENTS_Template.html">AGENTS.md template (optional)</a></li><li><a href="../03_Templates/Task_Brief.html">Task brief</a></li><li><a href="../03_Templates/Prompt_Library.html">Prompt library</a></li><li><a href="../03_Templates/Verification_Checklist.html">Verification checklist</a></li><li><a href="../03_Templates/AI_Use_Log.html">AI use log</a></li></ul>
 <p class="nav-section">Step-by-step walkthroughs</p>
 <ul><li><a href="../walkthroughs/index.html">Open the walkthroughs</a></li></ul>
 </nav>
@@ -46,7 +46,7 @@
     <article>
       <header class="page-head">
         <p class="kicker">RA workflows</p>
-        <h1>02 Data Cleaning</h1>
+        <h1>Data Cleaning</h1>
         <p class="lede empty"></p>
       </header>
       <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#hand-over-keep">Hand over / keep</a></li><li><a href="#step-1-describe-the-data-without-uploading-what-you-shouldnt">Step 1: Describe the data without uploading what you shouldn't</a></li><li><a href="#step-2-ask-for-a-script-not-a-cleaned-file">Step 2: Ask for a script, not a cleaned file</a></li><li><a href="#step-3-run-it-yourself-and-read-the-log">Step 3: Run it yourself and read the log</a></li><li><a href="#step-4-add-checks-that-fail-loudly">Step 4: Add checks that fail loudly</a></li><li><a href="#step-5-document-it">Step 5: Document it</a></li><li><a href="#check">Check</a></li><li><a href="#watch-out">Watch out</a></li></ol></nav>
@@ -102,7 +102,7 @@ missing values). Ask me questions about anything ambiguous.
 6. Writes data/clean/county_panel.csv.
 Comment each step in plain English. Don't impute missing values; flag them.
 </code></pre></div>
-<p>Asking for a script, not a finished file, means every choice is visible and rerunnable.</p>
+<p>Asking for a <a class="term" href="../00_Start_Here/Glossary.html#script" data-tip="A file of code (in Stata, R or Python) that does a task from start to finish and can be run again">script</a>, not a finished file, means every choice is visible and rerunnable.</p>
 <h2 id="step-3-run-it-yourself-and-read-the-log">Step 3: Run it yourself and read the log</h2>
 <p>Run the script from a fresh session. Paste the printed row counts back if something looks off:</p>
 <div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" aria-label="Copy text">Copy</button></div><pre><code>After the merge with state_minwage, rows went from 31,420 to 30,980.
@@ -139,7 +139,7 @@ Use only what the script and codebook say.
 <li><strong>Units.</strong> Thousands vs. units, nominal vs. real dollars. State units in the brief.</li>
 </ul>
       </div>
-      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="01_Literature_Review.html"><span>Previous</span>Literature review</a><a class="next" href="03_Replication.html"><span>Next</span>Replication</a></nav>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="01_Literature_Review.html"><span>Previous</span>Literature review</a><a class="next" href="03_Replication.html"><span>Next</span>Replication (uses code)</a></nav>
     </article>
   </main>
 </div>
