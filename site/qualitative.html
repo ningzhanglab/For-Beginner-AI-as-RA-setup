@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interviews, text and surveys | AI as Your RA</title>
+<meta name="description" content="Use AI carefully for qualitative and survey research: codebooks, coding open-ended responses with human checks, transcripts and IRB, and survey question design.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="start.html">Start here</a>
+      <a href="choose-tools.html">Set up</a>
+      <a href="reading-papers.html">Research tasks</a>
+      <a href="checking.html">Check and disclose</a>
+      <a href="prompts.html">Prompts</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="nav-section">Start here</p>
+<ul>
+<li><a href="start.html">How to use this site</a></li>
+<li><a href="what-ai-can-do.html">What AI can and can't do</a></li>
+<li><a href="ground-rules.html">Three ground rules</a></li>
+<li><a href="first-hour.html">Your first hour</a></li>
+</ul>
+<p class="nav-section">Set up</p>
+<ul>
+<li><a href="choose-tools.html">Choose your tools</a></li>
+<li><a href="chat-project.html">Set up a research project</a></li>
+<li><a href="asking-well.html">How to ask well</a></li>
+<li><a href="privacy.html">Privacy, IRB and data</a></li>
+<li><a href="coding-agent.html">Coding agents (optional)</a></li>
+</ul>
+<p class="nav-section">Research tasks</p>
+<ul>
+<li><a href="reading-papers.html">Read and understand a paper</a></li>
+<li><a href="literature-review.html">Literature review</a></li>
+<li><a href="research-ideas.html">Ideas and identification</a></li>
+<li><a href="data-and-code.html">Data and code, for non-coders</a></li>
+<li><a href="replication.html">Replicate a published table</a></li>
+<li><a href="qualitative.html" aria-current="page">Interviews, text and surveys</a></li>
+<li><a href="writing.html">Writing, LaTeX and slides</a></li>
+<li><a href="teaching.html">Teaching and TA work</a></li>
+</ul>
+<p class="nav-section">Check and disclose</p>
+<ul>
+<li><a href="checking.html">Check AI output</a></li>
+<li><a href="disclosure.html">Disclosure and ethics</a></li>
+<li><a href="mistakes.html">What not to do</a></li>
+</ul>
+<p class="nav-section">Toolkit</p>
+<ul>
+<li><a href="worked-example.html">A full week, worked example</a></li>
+<li><a href="prompts.html">Prompt library</a></li>
+<li><a href="templates.html">Templates</a></li>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+<li><a href="sources.html">Sources and dates</a></li>
+</ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Research tasks · About 20 minutes · Last checked 15 December 2026</p>
+        <h1>Interviews, text and surveys</h1>
+        <p class="lede">AI can speed up qualitative and survey work: drafting codebooks, pre-coding open-ended responses, and finding problems in survey questions. It also raises the hardest privacy questions and the most subtle validity ones. This page covers both.</p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#hand-over-keep">Hand over / keep</a></li><li><a href="#building-a-codebook">Building a codebook</a></li><li><a href="#coding-open-ended-text-with-ai-and-checking-it">Coding open-ended text with AI, and checking it</a></li><li><a href="#finding-passages-and-quotes">Finding passages and quotes</a></li><li><a href="#survey-design">Survey design</a></li><li><a href="#transcription">Transcription</a></li><li><a href="#check">Check</a></li><li><a href="#watch-out">Watch out</a></li></ol></nav>
+      <div class="content">
+<p><strong>Goal:</strong> use AI to make qualitative and survey work faster without giving up confidentiality, transparency or rigor.</p>
+<aside class="callout warn"><p class="callout-label">Start with your IRB and consent forms</p><p>Interview recordings, transcripts and open-ended survey answers often identify people even after names are removed. <strong>Before uploading any of it to an AI tool, check your IRB protocol and consent forms</strong> and ask your IRB if they're silent. See <a href="privacy.html">Privacy, IRB and data</a>. Everything below assumes you're working with data you're allowed to share with the tool, or with made-up examples.</p></aside>
+<h2 id="hand-over-keep">Hand over / keep</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Hand over to the AI</th>
+<th>Keep for yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drafting a codebook from your research question and examples</td>
+<td>Deciding the codes and their definitions</td>
+</tr>
+<tr>
+<td>A first-pass coding of text against your codebook</td>
+<td>Coding a sample yourself and comparing</td>
+</tr>
+<tr>
+<td>Finding candidate passages on a theme, with exact quotes</td>
+<td>Reading the passages in context</td>
+</tr>
+<tr>
+<td>Spotting double-barreled, leading or unclear survey items</td>
+<td>Deciding the final wording</td>
+</tr>
+<tr>
+<td>Translating questionnaires, as a draft</td>
+<td>Professional or back-translation and piloting</td>
+</tr>
+<tr>
+<td>Summarizing themes across many short answers</td>
+<td>Interpreting what they mean</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="building-a-codebook">Building a codebook</h2>
+<section class="step" id="step-draft-codes-from-your-question-and-a-few-example"><h3>Draft codes from your question and a few examples</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>My research question: [how do young workers decide whether to take a
+second job?]. Here are 6 made-up example excerpts in the style of my
+interviews: [paste]. Draft a codebook with 8-12 codes. For each code:
+name, one-sentence definition, when to use it, when NOT to use it, and
+one example from the excerpts. Flag codes that overlap.
+</code></pre></div>
+<p>Using <strong>made-up excerpts</strong> written in the style of your data lets you get help without sharing real transcripts.</p></div></section>
+<section class="step" id="step-refine-it-yourself"><h3>Refine it yourself</h3><div class="step-body"><p>Edit the definitions until they say what <strong>you</strong> mean. Merge overlapping codes. Add codes that come from your theory. The codebook is a research decision; record changes in your decisions file.</p></div></section>
+<h2 id="coding-open-ended-text-with-ai-and-checking-it">Coding open-ended text with AI, and checking it</h2>
+<p>If you're allowed to share the text with the tool (for example, anonymous open-ended survey answers covered by your protocol), AI can do a first pass. Treat it like a new human coder: train, test, measure agreement.</p>
+<section class="step" id="step-code-a-sample-yourself-first"><h3>Code a sample yourself first</h3><div class="step-body"><p>Code 50 to 100 responses yourself, blind to any AI output. This is your reference set.</p></div></section>
+<section class="step" id="step-have-the-ai-code-the-same-sample"><h3>Have the AI code the same sample</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Using ONLY the codebook attached, assign one or more codes to each
+response below. Output a table: response_id | codes | the exact
+words that justify each code. If no code fits, write NONE. Don't
+create new codes.
+[paste responses with IDs]
+</code></pre></div></div></section>
+<section class="step" id="step-measure-agreement"><h3>Measure agreement</h3><div class="step-body"><p>Compare its codes with yours, code by code. Compute agreement (simple percent agreement, and Cohen's kappa if your field expects it; ask the AI for code to compute it and check the result on a small example by hand). Read every disagreement: is the AI wrong, are you, or is the codebook unclear?</p>
+<aside class="callout if"><p class="callout-label">Agreement is low</p><p>Fix the codebook definitions first (that usually helps most), then try again on a <strong>new</strong> sample. Don't keep tuning on the same sample, or you'll overfit to it.</p></aside></div></section>
+<section class="step" id="step-decide-and-report-it"><h3>Decide, and report it</h3><div class="step-body"><p>If agreement is good enough by your field's standards, you might let the AI code the rest and <strong>hand-check a random sample</strong> of its codes. Report the whole procedure in your methods section: tool, date, prompt, codebook, agreement statistics, and how you checked.</p></div></section>
+<h2 id="finding-passages-and-quotes">Finding passages and quotes</h2>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>From the transcripts attached (allowed under my IRB protocol), find
+passages where respondents talk about [scheduling uncertainty].
+Quote each passage EXACTLY, with the file name and line numbers.
+Don't paraphrase, summarize or combine passages.
+</code></pre></div>
+<p>Then <strong>open each transcript and find each quote</strong>. AIs can blend two passages, tidy up spoken grammar or invent a fitting quote. A quote in your paper must be word for word what the person said.</p>
+<h2 id="survey-design">Survey design</h2>
+<section class="step" id="step-critique-your-items"><h3>Critique your items</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Here are my draft survey items for [measuring job search effort among
+unemployed young adults]. For each item, say whether it is
+double-barreled, leading, ambiguous, uses jargon, or has unbalanced
+response options, and suggest a neutral rewording that measures the
+same construct. Don't add new items.
+</code></pre></div></div></section>
+<section class="step" id="step-check-your-treatments-survey-experiments"><h3>Check your treatments (survey experiments)</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>These are my control and treatment vignettes. List every way they
+differ besides the intended manipulation (length, tone, details,
+reading level). Suggest edits so they differ only in [the manipulation].
+</code></pre></div></div></section>
+<section class="step" id="step-then-pilot-with-people"><h3>Then pilot with people</h3><div class="step-body"><p>AI critique is a cheap first pass. It does not replace cognitive interviews and a pilot with real respondents. Use the AI to draft the cognitive interview protocol if you like.</p></div></section>
+<aside class="callout warn"><p class="callout-label">Don't use AI to fake respondents</p><p>Using AI-generated answers in place of real respondents, or to "fill in" missing survey responses, is not data about people. If you study AI-simulated respondents as a research topic, say so explicitly and follow your field's emerging standards.</p></aside>
+<h2 id="transcription">Transcription</h2>
+<p>Automated transcription tools are widely used and can save many hours. Before using one: check that your IRB allows it, where the audio is processed and stored, and whether it's used for training. Always proofread transcripts against the audio for anything you'll quote.</p>
+<h2 id="check">Check</h2>
+<ul>
+<li class="task"><label><input type="checkbox"> IRB and consent forms allow the tool for this data, or I used made-up examples</label></li>
+<li class="task"><label><input type="checkbox"> Codebook definitions are mine, edited and recorded</label></li>
+<li class="task"><label><input type="checkbox"> I coded a sample myself and measured agreement with the AI</label></li>
+<li class="task"><label><input type="checkbox"> Every quote found and checked word for word in the original</label></li>
+<li class="task"><label><input type="checkbox"> AI's role described in my methods section</label></li>
+</ul>
+<h2 id="watch-out">Watch out</h2>
+<ul>
+<li><strong>Smoothing.</strong> AIs tend to make spoken language tidier. That changes your data.</li>
+<li><strong>Majority themes.</strong> Summaries favor what's common and can miss the rare but important case. Read the outliers yourself.</li>
+<li><strong>Leading the analysis.</strong> If you tell it what you expect to find, it will tend to find it. Give it the codebook, not your hypothesis.</li>
+<li><strong>Language and dialect.</strong> Quality drops for less common languages and dialects. Check more heavily.</li>
+</ul>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="replication.html"><span>Previous</span>Replicate a published table</a><a class="next" href="writing.html"><span>Next</span>Writing, LaTeX and slides</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

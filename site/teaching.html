@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching and TA work | AI as Your RA</title>
+<meta name="description" content="Use AI responsibly as a teaching assistant or instructor: explanations, practice problems, solutions you verify, rubrics, feedback drafts, and academic integrity.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="28" height="28"><span>AI as Your RA</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="start.html">Start here</a>
+      <a href="choose-tools.html">Set up</a>
+      <a href="reading-papers.html">Research tasks</a>
+      <a href="checking.html">Check and disclose</a>
+      <a href="prompts.html">Prompts</a>
+    </nav>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <details class="menu">
+      <summary>All pages</summary>
+      <nav class="sidebar-nav" aria-label="All pages">
+<ul>
+<li><a href="index.html">Home</a></li>
+</ul>
+<p class="nav-section">Start here</p>
+<ul>
+<li><a href="start.html">How to use this site</a></li>
+<li><a href="what-ai-can-do.html">What AI can and can't do</a></li>
+<li><a href="ground-rules.html">Three ground rules</a></li>
+<li><a href="first-hour.html">Your first hour</a></li>
+</ul>
+<p class="nav-section">Set up</p>
+<ul>
+<li><a href="choose-tools.html">Choose your tools</a></li>
+<li><a href="chat-project.html">Set up a research project</a></li>
+<li><a href="asking-well.html">How to ask well</a></li>
+<li><a href="privacy.html">Privacy, IRB and data</a></li>
+<li><a href="coding-agent.html">Coding agents (optional)</a></li>
+</ul>
+<p class="nav-section">Research tasks</p>
+<ul>
+<li><a href="reading-papers.html">Read and understand a paper</a></li>
+<li><a href="literature-review.html">Literature review</a></li>
+<li><a href="research-ideas.html">Ideas and identification</a></li>
+<li><a href="data-and-code.html">Data and code, for non-coders</a></li>
+<li><a href="replication.html">Replicate a published table</a></li>
+<li><a href="qualitative.html">Interviews, text and surveys</a></li>
+<li><a href="writing.html">Writing, LaTeX and slides</a></li>
+<li><a href="teaching.html" aria-current="page">Teaching and TA work</a></li>
+</ul>
+<p class="nav-section">Check and disclose</p>
+<ul>
+<li><a href="checking.html">Check AI output</a></li>
+<li><a href="disclosure.html">Disclosure and ethics</a></li>
+<li><a href="mistakes.html">What not to do</a></li>
+</ul>
+<p class="nav-section">Toolkit</p>
+<ul>
+<li><a href="worked-example.html">A full week, worked example</a></li>
+<li><a href="prompts.html">Prompt library</a></li>
+<li><a href="templates.html">Templates</a></li>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+<li><a href="sources.html">Sources and dates</a></li>
+</ul>
+</nav>
+    </details>
+  </aside>
+  <main id="main">
+    <article>
+      <header class="page-head">
+        <p class="kicker">Research tasks · About 12 minutes · Last checked 15 December 2026</p>
+        <h1>Teaching and TA work</h1>
+        <p class="lede">Most PhD students teach. AI can help you prepare clear explanations, practice problems and rubrics in a fraction of the time. Grading, judging students and anything with student records needs much more care.</p>
+      </header>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#hand-over-keep">Hand over / keep</a></li><li><a href="#steps">Steps</a></li><li><a href="#grading">Grading</a></li><li><a href="#academic-integrity">Academic integrity</a></li><li><a href="#check">Check</a></li></ol></nav>
+      <div class="content">
+<p><strong>Goal:</strong> better teaching materials in less time, without errors in solutions and without putting student data or fairness at risk.</p>
+<aside class="callout warn"><p class="callout-label">Check your course and university rules first</p><p>Your instructor of record decides how AI may be used in the course, by students and by TAs. Many universities also have rules about student records (in the US, FERPA). <strong>Don't upload student names, IDs, grades or submissions to an AI tool</strong> unless your university has approved that tool for it.</p></aside>
+<h2 id="hand-over-keep">Hand over / keep</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Hand over to the AI</th>
+<th>Keep for yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alternative explanations of a concept, at different levels</td>
+<td>Deciding which explanation fits your students</td>
+</tr>
+<tr>
+<td>Practice problems in the style of past problem sets</td>
+<td>Solving them yourself before handing them out</td>
+</tr>
+<tr>
+<td>Draft solutions</td>
+<td>Checking every step and number</td>
+</tr>
+<tr>
+<td>Draft rubrics from the assignment and learning goals</td>
+<td>Final rubric, agreed with the instructor</td>
+</tr>
+<tr>
+<td>Common-mistake lists for a topic</td>
+<td>Grading, and every judgment about a student</td>
+</tr>
+<tr>
+<td>Review-session plans and question banks</td>
+<td>What happens in the room</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="steps">Steps</h2>
+<section class="step" id="step-prepare-an-explanation"><h3>Prepare an explanation</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>I'm a TA for intermediate microeconomics. Students struggle with
+why a monopolist's marginal revenue is below price. Give me:
+1. A two-minute verbal explanation with a numerical example.
+2. A simple graph description I can draw on the board.
+3. The three most common student misconceptions, and a question
+   that reveals each.
+</code></pre></div>
+<p>Work through the numerical example yourself before class.</p></div></section>
+<section class="step" id="step-make-practice-problems"><h3>Make practice problems</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Here's last year's problem set 3 (attached). Write 4 new practice
+problems in the same style and difficulty on [Cournot competition],
+with full solutions. Use different numbers and contexts from the
+originals. Mark the step where students usually go wrong.
+</code></pre></div>
+<aside class="callout warn"><p class="callout-label">Solve every problem yourself</p><p>AI solutions contain arithmetic errors, sign errors and wrong steps that look right. Solve each problem independently before you compare with the AI's solution. A wrong solution handed to 60 students costs everyone an evening.</p></aside></div></section>
+<section class="step" id="step-draft-a-rubric"><h3>Draft a rubric</h3><div class="step-body"><div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Here's the assignment and its learning goals. Draft a rubric with
+4 criteria, each with descriptions for full, partial and no credit,
+and point values summing to 20. Include one example answer at each
+level for criterion 2.
+</code></pre></div>
+<p>Share the draft with the instructor and other TAs; agree on it before grading.</p></div></section>
+<section class="step" id="step-write-feedback-yourself-polish-with-ai-if-allowe"><h3>Write feedback yourself, polish with AI if allowed</h3><div class="step-body"><p>If your course allows it, you can write rough feedback notes and ask the AI to make them clearer and kinder, <strong>without</strong> student names or identifying details:</p>
+<div class="code prompt"><div class="code-bar"><span>Prompt</span><button type="button" class="copy" aria-label="Copy prompt">Copy</button></div><pre><code>Make this feedback clearer, more encouraging and more specific, in
+under 80 words. Don't change the points I'm making.
+&quot;[your rough notes, no names]&quot;
+</code></pre></div></div></section>
+<h2 id="grading">Grading</h2>
+<p><strong>Don't let an AI assign grades.</strong> Even where policy allows some AI assistance, grading involves judgment, consistency across students, and accountability to students who may ask why they lost points. Use AI to prepare the rubric and calibrate (for example, "here are three anonymized sample answers; how would each score on this rubric, and why?"), then grade yourself.</p>
+<h2 id="academic-integrity">Academic integrity</h2>
+<ul>
+<li><strong>Know your course's AI policy</strong> and explain it to students the same way the instructor does.</li>
+<li><strong>AI detectors are unreliable.</strong> Don't accuse a student based on a detector score or on "it sounds like AI". Follow your university's academic integrity process and talk to the instructor.</li>
+<li><strong>Design for learning.</strong> Problems that ask students to interpret their own data, explain their reasoning orally, or critique a provided AI answer are harder to outsource and teach more.</li>
+</ul>
+<h2 id="check">Check</h2>
+<ul>
+<li class="task"><label><input type="checkbox"> Course and university rules on AI and student data checked</label></li>
+<li class="task"><label><input type="checkbox"> No student names, IDs, grades or submissions shared with an AI tool</label></li>
+<li class="task"><label><input type="checkbox"> Every practice problem and solution solved independently by me</label></li>
+<li class="task"><label><input type="checkbox"> Rubric agreed with the instructor</label></li>
+<li class="task"><label><input type="checkbox"> Grades assigned by me</label></li>
+</ul>
+<aside class="callout other"><p class="callout-label">In other fields</p><ul>
+<li><strong>Methods courses:</strong> ask for small simulated datasets that illustrate a concept (omitted variable bias, regression to the mean), with code. Run it and check the result shows what you want to teach.</li>
+<li><strong>Writing-intensive courses:</strong> use AI to draft annotated examples of strong and weak paragraphs for students to critique.</li>
+<li><strong>Discussion sections:</strong> ask for discussion questions on an assigned reading, then read the reading yourself; AIs sometimes get details of specific readings wrong.</li>
+</ul></aside>
+      </div>
+      <nav class="pager" aria-label="Previous and next page"><a class="prev" href="writing.html"><span>Previous</span>Writing, LaTeX and slides</a><a class="next" href="checking.html"><span>Next</span>Check AI output</a></nav>
+    </article>
+  </main>
+</div>
+<footer class="foot">
+  <p>AI as Your RA: a hands-on guide for economics and social science PhD students. Product facts last checked 15 December 2026; menus change often, so the official help pages linked on each page are the final word.</p>
+  <p>Mia and her project are made up for teaching. Nothing here is legal advice; your data agreement, IRB, course and journal rules come first.</p>
+  <p>Copyright © 2026 Ning Zhang. MIT License.</p>
+</footer>
+</body>
+</html>

@@ -29,7 +29,7 @@ Pick **one** to start. All three below can hold standing instructions and files 
 
 ## 2. Source-grounded notebook
 
-[NotebookLM](https://support.google.com/notebooklm/answer/16179559) (Google) answers from the sources you add to a notebook and cites the passages it used. It is a good fit for "read these 15 papers and tell me how each defines the treatment" or "answer from this codebook only".
+[Gemini Notebook](https://support.google.com/notebooklm/answer/16179559) (Google; called NotebookLM until it was [renamed on 16 July 2026](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/)) answers from the sources you add to a notebook and cites the passages it used. It is a good fit for "read these 15 papers and tell me how each defines the treatment" or "answer from this codebook only".
 
 You can get much of the same effect in a chat project by uploading the files and instructing it to answer only from them, with page numbers.
 
