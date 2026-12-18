@@ -1,5 +1,7 @@
 # 05 Writing and LaTeX
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 **Mia's goal:** turn her notes and results into a clear 3-page research proposal in LaTeX, in her own voice, with every number and citation correct.
 
 The AI is an excellent editor and LaTeX helper. It is a risky author: it can smooth away your meaning, change a number, or add a claim you didn't make. Keep the ideas and the words yours; let the AI help with clarity and formatting.
@@ -57,6 +59,25 @@ One idea per slide. Use only facts from the attached proposal.
 ## Applications and personal statements
 
 Statements of purpose and personal statements should be your own story in your own words; many programs say so explicitly. Using AI as a reviewer ("which paragraph is weakest?") is usually fine; letting it write your experiences is not. Read each program's policy.
+
+## Check the meaning after an edit
+
+Teaching simulation, separate from Mia. Imagine you have checked the 2007 country chart and its source notes.
+
+> **Original** · Higher GDP per person is associated with longer life expectancy in this sample.
+
+> **Suggestion** · Higher income causes people to live longer.
+
+**Reject** the new causal claim. It also drops the sample restriction and switches from countries to people.
+
+```text
+Keep the year, the country comparison and the association.
+Make the sentence easier to read without adding a causal claim.
+```
+
+**Possible revision** · In this 2007 sample, countries with higher GDP per person tended to have longer life expectancy.
+
+In *LaTeX for Academic Writing*, compare the sentence in the `.tex` source, then reopen the finished PDF. In *GitHub for Research*, review the text difference. Without files, compare the two sentences above. If you only have the original brief, leave the finding open.
 
 ## Check
 

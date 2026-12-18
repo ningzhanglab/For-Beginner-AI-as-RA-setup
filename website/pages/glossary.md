@@ -1,6 +1,6 @@
 title: Glossary
 description: Plain-English definitions of the AI words used on this site.
-lede: Every AI word on this site, in plain English.
+lede: Look up a research term here or use the [quick glossary](../00_Start_Here/Glossary.html).
 minutes: 5
 ---
 
@@ -10,7 +10,7 @@ minutes: 5
 | **Large language model (LLM)** | The program inside the assistant. It writes likely text based on its training and what you give it |
 | **Prompt** | What you type to the AI |
 | **Task brief** | A prompt with a task, materials, "done means", rules and format; what you'd give a human RA |
-| **Instructions** (custom, project or system instructions) | Standing rules the AI reads before every chat, so you don't repeat yourself |
+| **Instructions** (custom, project or system instructions) | Saved guidance for a project or task. Check when it applies |
 | **Project / workspace** | A place in a chat app that groups chats with shared instructions and files |
 | **Skill** | A saved, reusable set of instructions (and sometimes files) for one kind of task. Gemini replaced Gems with skills in 2026; other apps use the word too |
 | **Plugin** | In ChatGPT, the replacement for custom GPTs: a package of skills and connected apps |
@@ -18,7 +18,7 @@ minutes: 5
 | **Context window** | The size limit on context. In a very long chat, early parts may drop out of view |
 | **Hallucination** | A confident answer that is false, such as an invented reference, quote or number |
 | **Grounded answer** | An answer drawn only from sources you provided, usually with citations to them |
-| **Source-grounded notebook** | A tool that answers only from documents you add, such as Gemini Notebook (formerly NotebookLM) |
+| **Source-grounded notebook** | A tool that draws on documents you add, such as Gemini Notebook (formerly NotebookLM) |
 | **Sycophancy** | The tendency to agree with the user, even when the user is wrong |
 | **Memory** | A feature that remembers facts about you across chats. Check what it stores |
 | **Model training setting** | Whether your chats may be used to improve the company's models |
@@ -29,7 +29,7 @@ minutes: 5
 | **AGENTS.md** | A text file in a project folder that tells coding agents the project's rules |
 | **CLAUDE.md** | Claude Code's own instructions file; Claude Code can also read AGENTS.md |
 | **Script / do-file** | A file of code that does a task from start to finish and can be rerun |
-| **Version control / Git** | A system that records every change to your files so you can see and undo them |
+| **Version control / Git** | A system that records saved versions you commit to your files so you can see and undo them |
 | **Branch** | A separate line of changes in Git, so edits don't touch your main version until you accept them |
 | **Pull request (PR)** | A proposal to merge a branch's changes, where you review every change first |
 | **Diff** | A before-and-after view of changed lines |

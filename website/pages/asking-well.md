@@ -4,6 +4,12 @@ lede: Most disappointing AI answers come from vague requests. A short task brief
 minutes: 15
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
+[See a first request and reply](../00_Start_Here/First_Conversation.html) or [open the full task brief](../03_Templates/Task_Brief.html).
+
 ## The five parts of a good request
 
 | Part | Question it answers | Example |

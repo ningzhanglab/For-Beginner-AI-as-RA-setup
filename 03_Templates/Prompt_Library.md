@@ -1,5 +1,7 @@
 # Prompt Library
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 Ready prompts for common RA jobs. Copy, replace the `[brackets]`, and attach the files mentioned. Each prompt asks for something you can check.
 
 ## Understanding
@@ -57,7 +59,7 @@ Ready prompts for common RA jobs. Copy, replace the `[brackets]`, and attach the
 
 ## Prompt habits that help
 
-- **Give the file.** "The attached" beats "the paper by X".
+- **Check the file.** Confirm you may share it and that the tool can read it.
 - **Say what not to do.** "Don't add references" prevents the most common problem.
 - **Ask for checkable output.** Page numbers, row counts, code, lists of changes.
 - **Ask it to ask you.** "Ask me questions before starting" saves a wrong first draft.

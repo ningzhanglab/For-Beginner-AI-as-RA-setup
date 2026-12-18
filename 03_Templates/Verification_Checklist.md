@@ -1,5 +1,7 @@
 # Verification Checklist
 
+For a first read, [check one sentence](../00_Start_Here/Check_One_Answer.md). Before submission, check every claim you use and all relevant items below. A tick records your review of this version only.
+
 Use this before AI-assisted work goes into a paper, problem set, presentation or application. Copy it into your notes and tick as you go.
 
 ## Task: [what the AI helped with]   Date: [YYYY-MM-DD]

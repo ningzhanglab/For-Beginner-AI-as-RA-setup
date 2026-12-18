@@ -2,7 +2,9 @@
 
 **Goal:** set up a small project in a chat assistant, give it one paper, and check its summary against the PDF. You learn the whole supervisor loop (brief, work, check) on something you can verify yourself.
 
-**You need:** an account with a chat assistant that has projects or a similar workspace (for example ChatGPT or Claude; see [Choose your tools](../01_Setup_Guides/Choose_Your_Tools.md)), and the PDF of **one paper you already know well**. Use a published paper, not anything confidential.
+**You need:** an account with a chat assistant that has projects or a similar workspace (for example ChatGPT or Claude; see [Choose your tools](../01_Setup_Guides/Choose_Your_Tools.md)), and the PDF of **one paper you already know well**. Use only a PDF you have permission to share with that service under your account settings. [Check before uploading](../01_Setup_Guides/Privacy_And_Data.md).
+
+**No account, no permission or no PDF?** [Read Mia’s complete example](Check_One_Answer.md) and [keep your brief](First_Conversation.md#keep-your-brief). You can skip this practice.
 
 ## Step 1: Create a project (3 minutes)
 
@@ -43,7 +45,7 @@ Open the PDF beside the answer and check each item:
 - [ ] Did it describe the identification strategy the way the authors do, or a generic version?
 - [ ] Is the limitation one the authors actually mention?
 
-Count how many of the five items were fully right. That number is your first measure of how much to trust this tool for summaries.
+Note which items you corrected and why. This records only what happened in this answer. There is no score to pass.
 
 ## Step 5: Improve one thing (2 minutes)
 
@@ -54,12 +56,14 @@ Item 4 says the effect is 3.2%. Table 2 shows 0.032 log points.
 Which is it, and where exactly did you read it?
 ```
 
-Then add one line to the project instructions that would have prevented the mistake, for example *"Report coefficients exactly as printed, with their units."* This is how a project gets better over time.
+Then add one line to the project instructions that might help you catch the mistake, for example *"Report coefficients exactly as printed, with their units."* This is how a project gets better over time.
 
 ## What you just learned
 
-- Instructions you write once apply to every chat in the project.
-- The AI is most reliable when it answers from files you gave it, with page numbers you can check.
+- Saved instructions can guide later chats. Check what the tool actually used.
+- A page number gives you a place to check. Open the page and compare the claim.
 - Checking takes longer than asking. That is normal, and it gets faster as you learn where this tool slips.
+
+[Keep your work](First_Conversation.md#keep-your-brief) or [log this task](../03_Templates/AI_Use_Log.md).
 
 Next: set up properly with the [Setup Guides](../01_Setup_Guides/), or keep [Troubleshooting](Troubleshooting.md) handy.

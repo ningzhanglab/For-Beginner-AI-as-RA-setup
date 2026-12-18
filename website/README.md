@@ -49,3 +49,9 @@ This rewrites `site/`. Open `site/index.html` in a browser to look at it. Commit
 ## Hosting (not turned on)
 
 `wrangler.jsonc` is ready for a Cloudflare Worker that serves `site/` as static files, the same way ning.im is hosted. Nothing is live until someone connects this repository in Cloudflare (Workers & Pages, then Create application, then connect to GitHub, with deploy command `npx wrangler deploy`) and, if wanted, adds a custom domain.
+
+## Course maintenance · Research Tools 1.0.0
+
+The main README supplies the home conversation blockquote and the Getting Started, Go Deeper and Resources headings. Keep these headings and the first blockquote when editing. The three indexes live in 00, 02 and 03. Setup guides remain in 01. Use ordinary Markdown links for GitHub reading. Guide links into website/pages are mapped to walkthrough pages in the downloaded site.
+
+The checking walkthrough uses `{{mia_check}}` to insert the worked evidence from `00_Start_Here/Check_One_Answer.md` up to “You can stop”. Keep the source fictional. The first conversation owns the four-line handoff. Avoid reordering existing checkbox items because local state uses their positions. Recheck old URLs and heading IDs, the no-script menu, manual copying, keyboard focus, both themes and narrow screens after rebuilding.

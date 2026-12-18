@@ -4,6 +4,8 @@ lede: Six templates. Copy them into your own files, fill in the [brackets], and 
 minutes: 5
 ---
 
+[Open the maintained templates](../03_Templates/index.html). The examples below show shorter variants and a decisions file. Check your project rules before reusing one.
+
 ## Project instructions {#project-instructions}
 
 Paste into your project's instructions box. How to use it: [Set up a research project](chat-project.html).

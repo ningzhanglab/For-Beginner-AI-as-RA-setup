@@ -33,16 +33,18 @@ import markdown
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 OUT = REPO / "site"
-SITE_NAME = "AI as Your RA"
-LAST_CHECKED = "15 December 2026"
+SITE_NAME = "AI as Your Research Assistant"
+LAST_CHECKED = "18 December 2026"
 
 # The guide: (section, [(Markdown file in the repo, menu title)])
 GUIDE = [
     ("", [("README.md", "Home")]),
-    ("Start here", [
-        ("00_Start_Here/README.md", "Start here"),
+    ("Getting Started", [
+        ("00_Start_Here/README.md", "Six short steps"),
+        ("00_Start_Here/First_Conversation.md", "Your first conversation"),
         ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What an AI RA can and can't do"),
         ("00_Start_Here/Ground_Rules.md", "Ground rules"),
+        ("00_Start_Here/Check_One_Answer.md", "Check one answer"),
         ("00_Start_Here/First_Task_In_15_Minutes.md", "Your first task in 15 minutes"),
         ("00_Start_Here/Troubleshooting.md", "Troubleshooting"),
         ("00_Start_Here/Glossary.md", "Glossary"),
@@ -54,16 +56,16 @@ GUIDE = [
         ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Set up a coding agent (optional)"),
         ("01_Setup_Guides/Privacy_And_Data.md", "Privacy and data"),
     ]),
-    ("RA workflows", [
-        ("02_RA_Workflows/README.md", "RA workflows"),
+    ("Go Deeper", [
+        ("02_RA_Workflows/README.md", "Five chapters"),
         ("02_RA_Workflows/01_Literature_Review.md", "Literature review"),
         ("02_RA_Workflows/02_Data_Cleaning.md", "Data cleaning"),
         ("02_RA_Workflows/03_Replication.md", "Replication (uses code)"),
         ("02_RA_Workflows/04_Coding_Stata_R_Python.md", "Coding in Stata, R and Python"),
         ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Writing and LaTeX"),
     ]),
-    ("Templates", [
-        ("03_Templates/README.md", "Templates"),
+    ("Resources", [
+        ("03_Templates/README.md", "Help and templates"),
         ("03_Templates/RA_Project_Instructions.md", "RA project instructions"),
         ("03_Templates/AGENTS_Template.md", "AGENTS.md template (optional)"),
         ("03_Templates/Task_Brief.md", "Task brief"),
@@ -203,7 +205,7 @@ def postprocess(body):
         label = LANG_LABELS.get(lang, lang.capitalize())
         return (f'<div class="code {html.escape(lang)}"><div class="code-bar">'
                 f'<span>{label}</span><button type="button" class="copy" '
-                f'aria-label="Copy {label.lower()}">Copy</button></div>'
+                f'hidden>Copy</button></div>'
                 f'<pre><code>')
     body = re.sub(r'<pre><code(?: class="language-([\w-]+)")?>', code, body)
     body = body.replace("</code></pre>", "</code></pre></div>")
@@ -225,6 +227,10 @@ def read_page(slug):
         if ":" in line:
             k, v = line.split(":", 1)
             meta[k.strip()] = v.strip()
+    if "{{mia_check}}" in body:
+        lesson = (REPO / "00_Start_Here/Check_One_Answer.md").read_text(encoding="utf-8")
+        example = lesson.split("\n\n", 1)[1].split("\n\nYou can stop", 1)[0]
+        body = body.replace("{{mia_check}}", example)
     return meta, body
 
 
@@ -306,7 +312,12 @@ def fix_guide_links(body, src, current, known):
         if path.endswith("/") or (REPO / target).is_dir():
             target = f"{target}/README.md"
         if target.startswith("site/") and target.endswith(".html"):
-            return f'<a href="{rel(target[5:], current)}"{attrs}>{text}</a>'
+            return f'<a href="{rel(target[5:], current)}{"#" + frag if frag else ""}"{attrs}>{text}</a>'
+        if target.startswith("website/pages/") and target.endswith(".md"):
+            slug = Path(target).stem
+            if any(slug == name for _, name, _ in walk_pages()):
+                new = rel(walk_path(slug), current) + (f"#{frag}" if frag else "")
+                return f'<a href="{new}"{attrs}>{text}</a>'
         if target in known:
             new = rel(out_path(target), current) + (f"#{frag}" if frag else "")
             return f'<a href="{new}"{attrs}>{text}</a>'
@@ -339,6 +350,9 @@ TERMS = [
     (r"scripts?", "Script"),
     (r"replication packages?", "Replication package"),
     (r"prompts?", "Prompt"),
+    (r"task briefs?", "Task brief"),
+    (r"commits?", "Commit"),
+    (r"diffs?", "Diff"),
 ]
 GLOSSARY_SRC = "00_Start_Here/Glossary.md"
 SKIP_TAGS = {"a", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "button", "summary", "label"}
@@ -409,9 +423,50 @@ def plain_title(title):
     return re.sub(r"^\d+\s+", "", title)
 
 
+def course_section(current):
+    part = current.split("/")[0]
+    if part == "00_Start_Here":
+        return "Getting Started", "00_Start_Here/index.html"
+    if part == "03_Templates" or current in {
+        walk_path(name) for name in ("sources", "templates", "glossary", "prompts", "troubleshooting")
+    }:
+        return "Resources", "03_Templates/index.html"
+    return "Go Deeper", "02_RA_Workflows/index.html"
+
+
 def fill(current, title, doc_title, description, kicker, lede, page_class, body, prev_link, next_link):
     root = root_of(current)
-    return (TEMPLATE
+    section, parent = course_section(current)
+    crumb = (f'<a href="{rel("index.html", current)}">Course home</a> / '
+             f'<a href="{rel(parent, current)}">{section}</a>')
+    if current in ("index.html", "404.html"):
+        crumb = ""
+    if current == "index.html":
+        # The short sample stays readable as a blockquote on GitHub.
+        intro, sample = body.split("<blockquote>", 1)
+        example, rest = sample.split("</blockquote>", 1)
+        intro = intro.replace('<a href="00_Start_Here/First_Conversation.html"',
+                              '<a class="primary" href="00_Start_Here/First_Conversation.html"')
+        hero = (f'<section class="hero"><div><p class="eyebrow">Ning Zhang Lab</p>'
+                f'<h1>{title}</h1>{intro}</div><blockquote>{example}</blockquote></section>')
+        paths, resources = rest.split('<h2 id="resources">', 1)
+        paths = paths.replace('<h2 id="go-deeper">', '</div><div><h2 id="go-deeper">')
+        body = hero + '<div class="routes"><div>' + paths + '</div></div><h2 id="resources">' + resources
+        prev_link = ""
+        next_link = '<a class="next" href="00_Start_Here/First_Conversation.html"><span>Start</span>See a first conversation</a>'
+    if current == "00_Start_Here/Ground_Rules.html":
+        prev_link = '<a class="prev" href="What_An_AI_RA_Can_Do.html#what-can-ai-actually-see"><span>Previous</span>What AI can see</a>'
+    if current == "00_Start_Here/First_Task_In_15_Minutes.html":
+        next_link = '<a class="next" href="First_Conversation.html#keep-your-brief"><span>Next</span>Keep your work</a>'
+    if current == "00_Start_Here/First_Conversation.html":
+        body = body.replace('<h2 id="read-the-request">', '<details class="explain"><summary>First time seeing the word “prompt”?</summary><p>A prompt is the request you give the assistant. Here, you ask for a chart idea.</p></details><h2 id="read-the-request">')
+    template = TEMPLATE
+    if current == "index.html":
+        template = re.sub(r'<header class="page-head">.*?</header>', '', template, flags=re.S)
+    if kicker == section:
+        kicker = ""
+    return (template
+            .replace("{{crumb}}", crumb)
             .replace("{{root}}", root)
             .replace("{{title}}", title)
             .replace("{{doc_title}}", html.escape(doc_title))
@@ -421,7 +476,7 @@ def fill(current, title, doc_title, description, kicker, lede, page_class, body,
             .replace("{{lede_class}}", "lede" if lede else "lede empty")
             .replace("{{page_class}}", page_class)
             .replace("{{sidebar}}", sidebar(current))
-            .replace("{{toc}}", toc(body))
+            .replace("{{toc}}", "" if current == "index.html" or current.startswith("00_Start_Here/") or current.endswith("/checking.html") or current.endswith("/index.html") else toc(body))
             .replace("{{prev}}", prev_link)
             .replace("{{next}}", next_link)
             .replace("{{last_checked}}", LAST_CHECKED)
@@ -486,7 +541,7 @@ def build():
         info = [WALK_SECTION] + ([sec] if sec else [])
         if meta.get("minutes"):
             info.append(f"About {meta['minutes']} minutes")
-        info.append(f"Last checked {LAST_CHECKED}")
+        
         write(current, fill(current, html.escape(meta["title"]), f'{meta["title"]} | {SITE_NAME}',
                             meta.get("description", ""), " · ".join(info), inline(meta.get("lede", "")),
                             "home" if slug == "index" else "doc", body, prev_link, next_link))

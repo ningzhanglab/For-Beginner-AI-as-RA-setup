@@ -4,6 +4,14 @@ lede: Checking is the skill that makes AI useful for research. It's faster than 
 minutes: 20
 ---
 
+## Check one sentence
+
+::: mia Mia’s fictional paper
+{{mia_check}}
+:::
+
+[Try a paper summary](../00_Start_Here/First_Task_In_15_Minutes.html) with a permitted PDF or [return to your brief](../00_Start_Here/First_Conversation.html#keep-your-brief).
+
 ## The principle
 
 ::: key
@@ -22,7 +30,7 @@ How much to check depends on where the output is going:
 ## Citations
 
 ::: step Search for the exact title
-Copy the title into Google Scholar (in quotation marks) or RePEc. No result, or only results that are similar but not identical: treat it as **invented** until proven otherwise.
+Copy the title into Google Scholar (in quotation marks) or RePEc. No result, or only results that are similar but not identical: treat it as **unverified** until you find the source.
 :::
 
 ::: step Confirm the details
@@ -47,7 +55,7 @@ Add it to Zotero from the database record (not by typing the AI's version), and 
 | A calculation | Redo it with a calculator or one line of code |
 
 ::: warn Numbers that change
-If you ask the same question twice and get different numbers, the AI is generating them, not reading them. Never use such a number without finding it at the source.
+If you ask the same question twice and get different numbers, pause and check the original source and version. Never use such a number without finding it at the source.
 :::
 
 ## Code
@@ -90,18 +98,7 @@ from 02_analysis.do on it and show whether it recovers -0.05.
 
 ## A worked check
 
-::: mia
-Mia asks for a paragraph summarizing three papers she uploaded. One sentence reads: *"Rivera and Holt (2015) find that the minimum wage increase reduced teen employment by 6 percent (p. 14)."* (Rivera and Holt is a made-up paper, like everything in Mia's project.)
-
-Her check, three minutes:
-
-1. **Is the paper in her project and Zotero?** Yes.
-2. **Page 14?** Page 14 of her PDF describes the data, not results. ✗
-3. **The 6 percent?** Table 3 on page 19 reports a coefficient of −0.062 on log teen employment in column 2, and −0.031 in column 4, which the authors call their preferred specification on page 18. The AI took column 2 and rounded it into a percentage. ✗
-4. **She asks:** "Quote the sentence where the paper states 6 percent, with its page." The AI apologizes and says the paper doesn't state it in those words.
-
-Mia writes the sentence herself from Table 3, column 4, in the paper's own units, with the right page. She adds to her project instructions: *"Report the authors' preferred specification, in the units the paper uses, and quote the sentence or name the table cell you took a number from."*
-:::
+[Return to the fictional evidence and corrected note](#check-one-sentence).
 
 ## Red flags
 
@@ -126,4 +123,4 @@ Slow down when you see:
 
 ## Keep score
 
-Keep a tally in your notes of what you checked and what was wrong, by kind of task. After a month you'll know where your tool is reliable (maybe code explanations) and where it isn't (maybe page numbers), and you can spend your checking time where it matters.
+Record the error, evidence and correction if useful. Each check describes that answer only.

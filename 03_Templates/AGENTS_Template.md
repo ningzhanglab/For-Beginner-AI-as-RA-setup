@@ -1,5 +1,7 @@
 # AGENTS.md (template)
 
+These instructions guide behavior. Set access separately, use an approved practice folder and [review each edit](../01_Setup_Guides/Set_Up_A_Coding_Agent.md#where-did-the-edit-go).
+
 > **Optional page.** You only need this if you use a coding agent. If you use a chat app, use the [RA project instructions](RA_Project_Instructions.md) template instead.
 
 Save the part below the line as `AGENTS.md` at the top of your research project folder. Coding agents such as OpenAI Codex, GitHub Copilot's coding agent, Cursor and recent versions of Claude Code read it before they work. If you also keep a `CLAUDE.md`, add the line `@AGENTS.md` to it so Claude Code reads these rules too. See [Set up a coding agent](../01_Setup_Guides/Set_Up_A_Coding_Agent.md).

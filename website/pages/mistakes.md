@@ -101,4 +101,4 @@ minutes: 10
 
 ## And one mistake in the other direction
 
-**Refusing to use AI at all** because of these risks. Most research-assistant work (explaining a method, drafting code for public data, summarizing papers you uploaded, editing your own prose) is low risk with the habits on this site, and the time saved is real. The goal is careful use, not no use.
+**Refusing to use AI at all** because of these risks. Most research-assistant work (explaining a method, drafting code for public data, summarizing papers you uploaded, editing your own prose) is low risk with the habits on this site, when the materials are permitted. Compare your own time including verification. The goal is careful use, not no use.

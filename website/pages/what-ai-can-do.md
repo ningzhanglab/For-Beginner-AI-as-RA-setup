@@ -8,7 +8,7 @@ minutes: 10
 
 Picture an RA on their first week who has read a huge amount of everything, works at superhuman speed, never gets bored, and has no ego about rewrites. Now add three quirks:
 
-1. **They haven't read your files** unless you hand them over in this conversation.
+1. **Check which files were read.** A name alone is no evidence.
 2. **When they don't know, they often guess**, and their guesses sound exactly as confident as their facts.
 3. **They want to please you.** If you hint at the answer you want, they tend to give it to you.
 
@@ -70,7 +70,7 @@ If you write "I think the effect is negative, right?", you'll usually get "Yes, 
 
 ### 4. Forgetting
 
-It only sees what's in the current conversation and your project's instructions and files. In a very long chat, early details can fall out of view. A new chat starts from zero unless you use a project.
+Context depends on what you supply and which tools and settings are enabled. In a very long chat, early details can fall out of view. Check whether saved context carries into a new chat.
 
 **Defense:** put lasting facts in [project instructions](chat-project.html), keep a short decisions file, and start a fresh chat for each task.
 
@@ -82,7 +82,7 @@ It only sees what's in the current conversation and your project's instructions 
 
 ## How good is it, really?
 
-Good enough to save you hours a week on reading, coding, organizing and editing. Not good enough to trust without checking. The exact error rate depends on the task, the tool and how you ask, and it changes as products update. That's why [Your first hour](first-hour.html) has you **measure it yourself** on a paper you know, and why you should keep measuring.
+Try one bounded task and compare the time spent checking with doing it yourself. The exact error rate depends on the task, the tool and how you ask, and it changes as products update. That's why [Your first hour](first-hour.html) shows you how to inspect a single summary.
 
 ::: tip A useful rule of thumb
 The more an answer depends on **what you gave it** (a PDF, a dataset, your draft), the more reliable it is. The more it depends on **what it remembers** (references, statistics, who said what), the more you must check.

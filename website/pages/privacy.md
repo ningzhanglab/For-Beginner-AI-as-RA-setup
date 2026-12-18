@@ -1,8 +1,12 @@
 title: Privacy, IRB and data
 description: What you may and may not upload to an AI tool, settings to check, questions for your university, and how to get AI help with restricted data without uploading it.
-lede: Before you share anything with an AI tool, ask one question: am I allowed to give this to this company, under these settings? Most of the time the answer is an easy yes. This page is for the times it isn't.
+lede: Before you share anything with an AI tool, ask one question: am I allowed to give this to this company, under these settings? If unsure, pause and use an invented example. This page is for the times it isn't.
 minutes: 15
 ---
+
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
 
 ::: warn Not legal advice
 Your data use agreement, IRB protocol, consent forms and university policy come first. When they're silent or unclear, ask the people responsible for them **before** uploading, not after.
@@ -12,7 +16,7 @@ Your data use agreement, IRB protocol, consent forms and university policy come 
 
 | Light | Examples | What to do |
 |---|---|---|
-| **Green: share freely** | Published papers; public data (BLS, Census public tables, FRED, World Bank, public-use survey files where their terms allow); your own code; your own drafts; made-up data | Go ahead |
+| **Green: check terms first** | Published papers; public data (BLS, Census public tables, FRED, World Bank, public-use survey files where their terms allow); your own code; your own drafts; made-up data | Use invented material or confirm permission for this service |
 | **Yellow: check first** | A coauthor's draft; a working paper someone sent you privately; course materials; unpublished results from your lab; public-use data whose license restricts redistribution | Ask the owner, or read the license or policy |
 | **Red: don't, unless approved** | Restricted-use files (e.g. geocoded survey data, Census Research Data Center work); administrative records (tax, school, health, court, employment); anything under a DUA or IRB protocol; interview recordings and transcripts; data with names, addresses, ID numbers or health details; a manuscript or grant proposal you're reviewing | Only in a tool your institution has approved **for that specific data**, if at all |
 
@@ -60,9 +64,9 @@ Open your AI app's **settings** and look for:
 
 You can still get a lot of help. These techniques keep the data on your approved computer.
 
-### Share the structure, not the values
+### Use invented or explicitly permitted structure {#share-the-structure-not-the-values}
 
-Give the AI the **variable names, types, value labels and codebook**, never the rows. It writes code; you run it in your approved environment.
+Use fictional names and types unless sharing the real structure and codebook is explicitly allowed. It writes code; you run it in your approved environment.
 
 ```prompt
 I can't share my data. Here is its structure:
@@ -115,7 +119,7 @@ Never paste passwords, API keys, tokens or login links into a chat or an instruc
 
 ## Public repositories
 
-If your project is on GitHub, keep raw data out of the repository entirely, and make sure the repository is **private** before adding anything yellow or red. Anything ever pushed to a public repository should be treated as public, even after you delete it.
+Keep raw data out of Git. A private repository still requires permission to share the material. Anything ever pushed to a public repository should be treated as public, even after you delete it.
 
 ::: mia
 Mia's main data is public (county employment counts and state minimum wage histories), so it's green. But her advisor also has a restricted administrative extract that Mia may use in Chapter 3. For that, she'll share only the codebook with the AI, test code on a fake dataset, and run it herself on the university's secure server. She asked the data office first and saved their reply.

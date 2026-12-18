@@ -4,6 +4,10 @@ lede: Three rules keep AI work useful and keep you out of trouble. They take a m
 minutes: 8
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 ## Rule 1: Verify before you use
 
 **You are responsible for everything you submit, whoever drafted it.** The American Economic Association's editorial policy, for example, says authors are "solely accountable for, and must thoroughly fact-check, outputs created with the help of AI software" ([AEA editorial policy](https://www.aeaweb.org/journals/jep/editorial-policy), checked 15 December 2026). Every major publisher says something similar.
@@ -32,7 +36,7 @@ Before you paste or upload anything, ask: **am I allowed to share this with this
 
 | Light | Examples | What to do |
 |---|---|---|
-| **Green: share freely** | Published papers; public data (BLS, Census, FRED, World Bank, IPUMS public extracts within their terms); your own code and drafts; made-up example data | Go ahead |
+| **Green: check terms first** | Published papers; public data (BLS, Census, FRED, World Bank, IPUMS public extracts within their terms); your own code and drafts; made-up example data | Use invented material or confirm permission for this service |
 | **Yellow: check first** | A coauthor's draft; a working paper sent to you privately; course materials; anything someone shared "for your eyes only" | Ask the owner, or read the relevant policy |
 | **Red: don't, unless approved** | Restricted-use data; administrative records; anything under a data use agreement (DUA) or IRB protocol; interview recordings and transcripts with identifying details; health, education or financial records of real people; a manuscript or grant you're reviewing | Only in a tool your institution has approved for that data, if at all |
 
@@ -59,4 +63,4 @@ They're not a reason to avoid AI. Most research-assistant work (explaining a met
 Mia writes the three rules as the first lines of her project instructions (you'll do this in [Set up a research project](chat-project.html)) and keeps her AI use log as a simple table in a Word document. It takes her about 30 seconds per task.
 :::
 
-Next: [Your first hour](first-hour.html).
+Next, [check Mia’s note](checking.html) or [try the longer paper exercise](first-hour.html).

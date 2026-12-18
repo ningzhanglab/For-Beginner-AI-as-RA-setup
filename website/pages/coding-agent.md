@@ -4,6 +4,10 @@ lede: A coding agent can read a whole project folder, edit many files and run co
 minutes: 20
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 ## Do you need one?
 
 | You... | Recommendation |
@@ -17,11 +21,25 @@ minutes: 20
 
 | | Chat assistant | Coding agent |
 |---|---|---|
-| Sees | What you paste or upload | Your whole project folder |
+| Sees | In this example, only what you paste or upload | Files within its actual access |
 | Runs code? | Sometimes, in its own sandbox | Yes, on your computer or a cloud copy of your project |
-| Edits your files? | No; you copy and paste | Yes, directly |
+| Edits your files? | In chat alone, you paste the edit | Yes, directly |
 | Risk | Wrong advice | Wrong advice **plus** changed files |
 | Safety net you need | Checking | Checking **plus** version control (Git) |
+
+## Where did the edit go?
+
+**Example** · You asked for a data dictionary only. In Mia’s fictional wage notes, unemployment fell from 5.0% to 4.5%, a drop of 0.5 percentage points. A suggestion changes 4.5% to 4.6%. Reject the extra edit. Compare with the source, then check the revised files again.
+
+| Access granted | Where to look | Your decision |
+|---|---|---|
+| Chat only | Compare the reply with your note. Nothing has been pasted yet. | Apply only the lines you want in a practice copy. |
+| Local file edit | Open the right folder and branch in GitHub Desktop. Look in **Changes**. If already committed, look in **History**. | Review each changed file and reopen the result before recording it. |
+| Remote proposal | Open the specific pull request and inspect **Files changed**. | Ask for corrections before accepting. Without a proposal, ask for a link or compare the two texts yourself. |
+
+A commit is a recorded version. A branch keeps a separate history of commits. Neither protects unrecorded work or files outside version control. Keep a separate backup. Written instructions cannot enforce access limits.
+
+In *GitHub for Research*, read the branch and review lessons before [Lesson 7 on GitHub](https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md). Without that course, use the example above. Never upload real data to practice.
 
 ## The safe setup
 
@@ -49,10 +67,10 @@ min-wage-project/
 :::
 
 ::: step Put it under version control
-Version control (Git) records every change, so you can see exactly what an agent did and undo it. Use GitHub Desktop if you don't like the command line. Make a first commit before the agent touches anything.
+Version control (Git) lets you compare tracked files with a recorded version. Use GitHub Desktop if you don't like the command line. Make a first commit before the agent touches anything.
 
 ::: warn
-Keep raw data out of Git if it's large, licensed or restricted: list `data/` in a file called `.gitignore`. Make sure any GitHub repository holding project code is **private** unless you mean to publish it.
+Keep raw data out of Git and store it in an approved location: list `data/` in a file called `.gitignore`. Make sure any GitHub repository holding project code is **private** unless you mean to publish it.
 :::
 :::
 
@@ -72,7 +90,7 @@ Keep raw data out of Git if it's large, licensed or restricted: list `data/` in 
 :::
 
 ::: step Use a branch for every task
-A **branch** is a separate copy of your project's history where the agent works. Your main version stays untouched until you've reviewed the changes and chosen to merge them. Most agents can create a branch when you ask; GitHub's coding agent always works on one and opens a **pull request** for you to review.
+A **branch** is a separate line of recorded changes. Check which branch is active. If the assistant proposes a **pull request**, open it and review the actual edits.
 :::
 
 ::: step Give one small task with a clear "done"

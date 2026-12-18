@@ -13,7 +13,7 @@ Products change names and features often, and plans and limits change even faste
 | Kind | What it does | Good for | Watch out |
 |---|---|---|---|
 | **1. Chat assistant with projects** | A chat with standing instructions and uploaded files | Explaining, summarizing, drafting, editing, small code | Answers from memory unless you give it files |
-| **2. Source-grounded notebook** | Answers only from documents you add, citing passages | Reading a set of papers, a codebook, lecture notes | Only as good as the sources you add |
+| **2. Source-grounded notebook** | Draws on documents you add, citing passages | Reading a set of papers, a codebook, lecture notes | Only as good as the sources you add |
 | **3. Scholarly search** | Searches real bibliographic databases | Finding references that actually exist | Coverage differs; economics working papers are best on RePEc and Google Scholar |
 | **4. Coding agent** | Reads, edits and runs code in a folder | Data cleaning, replication, translating Stata, R and Python | Can change many files at once; needs a safe setup |
 
@@ -32,7 +32,7 @@ Pick **one** to start. All three below can hold standing instructions and files 
 ### Recent changes that make old tutorials wrong
 
 - **Gemini Gems are now skills.** For personal Google accounts, Gems became read-only on 17 November 2026 and are removed on **17 December 2026**. Workspace business accounts move in March 2027 and Workspace education accounts in June 2027 ([Google's transition page](https://support.google.com/gemini/answer/18560919)). If you have Gems you rely on, recreate them as skills now.
-- **ChatGPT custom GPTs were retired.** OpenAI scheduled custom GPTs to stop running on 11 December 2026, with plugins as the replacement ([OpenAI's FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). For a research project, a ChatGPT **project** is the simpler choice.
+- **ChatGPT migration dates vary by workspace.** OpenAI scheduled custom GPTs to stop running on 11 December 2026, with plugins as the replacement ([OpenAI's FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). For a research project, a ChatGPT **project** is the simpler choice.
 - **NotebookLM is now Gemini Notebook.** Google renamed it on 16 July 2026 ([Google's announcement](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/)).
 
 If a YouTube video or blog post tells you to "make a custom GPT" or "make a Gem", use a project or skill instead.

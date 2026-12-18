@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**No account or PDF?** [Read a complete conversation](First_Conversation.md) or [inspect Mia’s fictional table](Check_One_Answer.md). If copying fails, select the text manually and save it in a new document. If no file changed, [check where edits appear](../01_Setup_Guides/Set_Up_A_Coding_Agent.md#where-did-the-edit-go).
+
 ## "It gave me a reference that doesn't exist"
 
 This is the most common and most dangerous failure. Don't ask it to "double-check"; it may confirm its own invention.
@@ -10,14 +12,14 @@ This is the most common and most dangerous failure. Don't ask it to "double-chec
 
 ## "The number is wrong" or "The number changed between answers"
 
-The AI wrote a plausible number instead of computing it.
+The figure may lack evidence. Check how it was obtained.
 
 - Ask for code that computes it, and run the code yourself.
 - If it read the number from a PDF, ask for the table and page, and look.
 
 ## "It forgot what we agreed earlier"
 
-Long chats push early details out of view, and a new chat starts empty.
+Long chats push early details out of view, and a new chat may have different context.
 
 - Put lasting facts and rules in the **project instructions**, not in a chat message.
 - Start a fresh chat for each new task; paste a short summary of decisions so far.

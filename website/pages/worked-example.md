@@ -8,6 +8,8 @@ minutes: 20
 **Mia** is a second-year economics PhD student. Her question: do state minimum wage increases reduce teen employment? She has a [project](chat-project.html) in her chat assistant with instructions from the template, five papers, the codebook for her county employment data, and a decisions file. Her advisor meeting is Friday at 2 pm. She wants to bring: a short literature map, a first clean dataset with summary statistics, and a one-paragraph research design.
 :::
 
+[Review the five chapters](../02_RA_Workflows/index.html). Read the week in order or jump to the sociology example at the end. All files here are invented and cleared for the simulated tasks.
+
 ## Monday: literature (2 hours)
 
 **9:00.** Mia asks for search terms, not papers ([Literature review, step 1](literature-review.html#steps)). She gets synonyms and three Google Scholar search strings.

@@ -4,6 +4,12 @@ lede: A project is the AI's desk for one piece of research: standing instruction
 minutes: 25
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
+[Check permissions and settings](privacy.html) first. Keep a local copy of the [full instructions](../03_Templates/RA_Project_Instructions.html). The example below illustrates one adaptation.
+
 ## One project per research question
 
 Make **one project per research question or chapter**, not one for everything. A narrow project keeps the instructions and files relevant, so answers stay focused.
@@ -37,7 +43,7 @@ An empty project with places for instructions and files, and no chats yet.
 :::
 
 ::: step Write your project instructions
-Copy the template below into a text editor first (Word, Google Docs, Notepad), fill in the `[brackets]`, then paste the result into the project's instructions box and save. Keeping a copy outside the app means you never lose it, and you can move to another app in two minutes.
+Copy the template below into a text editor first (Word, Google Docs, Notepad), fill in the `[brackets]`, then paste the result into the project's instructions box and save. Save your own copy so you can reuse the instructions elsewhere.
 
 ```prompt
 ## Who I am and the project

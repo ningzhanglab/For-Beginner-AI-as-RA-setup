@@ -1,13 +1,9 @@
-title: Use AI as your research assistant
-description: A step-by-step, plain-language guide for economics and social science PhD students who don't code: set up an AI assistant, hand it real research tasks, check its work, and disclose it honestly.
-lede: A hands-on guide for economics and social science PhD students. No coding needed to start. Every page tells you exactly what to click, what to type, what you should see, and how to check the result.
+title: Step-by-step walkthroughs
+description: Explore research tasks and detailed examples.
+lede: Choose a task below or start with a short conversation. You can read every example here.
 ---
 
-<div class="cards doors">
-<a href="first-hour.html"><strong>I've barely used AI</strong><span>Start with your first hour: set up one project, give it one paper you know, and check its summary. About 60 minutes.</span></a>
-<a href="asking-well.html"><strong>I use ChatGPT, but the answers are meh</strong><span>Learn the task brief, project instructions and the checking habit that turn vague answers into useful work.</span></a>
-<a href="literature-review.html"><strong>I have a task right now</strong><span>Jump to a research task: reading papers, literature reviews, data, replication, interviews, writing or teaching.</span></a>
-</div>
+[See a first conversation](../00_Start_Here/First_Conversation.html) · [Go Deeper](../02_RA_Workflows/index.html) · [Resources](../03_Templates/index.html)
 
 ## The idea in one minute
 
@@ -33,7 +29,7 @@ You already know how to work with a human RA like that. You give clear instructi
 
 | After... | You can... |
 |---|---|
-| [Your first hour](first-hour.html) | Set up a research project in a chat assistant, get a page-numbered summary of a paper, and measure how accurate it was |
+| [Your first hour](first-hour.html) | Set up a research project in a chat assistant, get a page-numbered summary of a paper, and check that reply |
 | [The setup pages](chat-project.html) | Write project instructions once, choose the right tool for each job, and know what data you may and may not upload |
 | [The research tasks](reading-papers.html) | Use AI to read papers, build a literature map with only real references, get Stata or R code you can check, replicate a table, code interview transcripts, and edit your writing |
 | [Check and disclose](checking.html) | Verify citations, numbers and code in minutes, and write an honest AI disclosure for a course, journal or grant |
@@ -42,7 +38,7 @@ You already know how to work with a human RA like that. You give clear instructi
 
 | When | Do this | Time |
 |---|---|---|
-| **Day 1** | Read [What AI can and can't do](what-ai-can-do.html) and the [Three ground rules](ground-rules.html), then do [Your first hour](first-hour.html) | 90 minutes |
+| **First visit** | [Read the conversation](../00_Start_Here/First_Conversation.html) and [check one claim](checking.html). The longer paper task is optional. | At your pace |
 | **Week 1** | [Choose your tools](choose-tools.html), [set up a project](chat-project.html) for your real research question, read [How to ask well](asking-well.html) and [Privacy, IRB and data](privacy.html) | 2 hours, spread out |
 | **Weeks 2 to 4** | Pick the [research task](reading-papers.html) you have right now. Use the [prompt library](prompts.html) and [checking page](checking.html) every time | As you work |
 | **Before you submit anything** | Read [Disclosure and ethics](disclosure.html) and fill in your [AI use log](templates.html#ai-use-log) | 20 minutes |
@@ -53,7 +49,7 @@ You already know how to work with a human RA like that. You give clear instructi
 Mia is a made-up second-year economics PhD student. Her question: **do state minimum wage increases reduce teen employment?** She has a county-level panel from public data, a reading list that keeps growing, and an advisor meeting every two weeks. She took one semester of Stata and has never used Git. You'll watch her use AI for every stage of the project, including the mistakes. Her files and numbers are invented for teaching.
 :::
 
-Examples from **other social sciences** appear in blue boxes throughout: interview studies in sociology, survey experiments in political science, administrative data in education and public health.
+Examples from **other social sciences** appear in labelled boxes throughout: interview studies in sociology, survey experiments in political science, administrative data in education and public health.
 
 ## All pages
 
@@ -61,7 +57,7 @@ Examples from **other social sciences** appear in blue boxes throughout: intervi
 <a href="start.html"><strong>How to use this site</strong><span>How the steps are written, and what you need before you start</span></a>
 <a href="what-ai-can-do.html"><strong>What AI can and can't do</strong><span>The mental model, in plain language</span></a>
 <a href="ground-rules.html"><strong>Three ground rules</strong><span>Verify, protect data, disclose</span></a>
-<a href="first-hour.html"><strong>Your first hour</strong><span>One project, one paper, one honest score</span></a>
+<a href="first-hour.html"><strong>Your first hour</strong><span>One project, one paper, one checked answer</span></a>
 <a href="choose-tools.html"><strong>Choose your tools</strong><span>Chat assistants, notebooks, scholarly search, coding agents</span></a>
 <a href="chat-project.html"><strong>Set up a research project</strong><span>Click by click in ChatGPT, Claude and Gemini</span></a>
 <a href="asking-well.html"><strong>How to ask well</strong><span>The task brief, with before and after examples</span></a>
@@ -87,5 +83,5 @@ Examples from **other social sciences** appear in blue boxes throughout: intervi
 </div>
 
 ::: note A note on product names
-AI apps rename and move features every few months. In 2026 alone, Google renamed NotebookLM to Gemini Notebook and replaced Gems with skills, and OpenAI retired custom GPTs in favor of plugins. This site teaches **what each kind of tool does**, uses today's names, and links to the official help page each time. If your screen doesn't match, trust the official page. See [Sources and dates](sources.html).
+AI apps rename and move features every few months. In 2026 alone, Google renamed NotebookLM to Gemini Notebook and replaced Gems with skills, and OpenAI announced a transition from custom GPTs to plugins with account-specific dates. This site teaches **what each kind of tool does**, uses today's names, and links to the official help page each time. If your screen doesn't match, trust the official page. See [Sources and dates](sources.html).
 :::

@@ -1,5 +1,7 @@
 # 03 Replication
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 > **Uses code.** This workflow works best with a coding agent. If you don't write code, read it to see what's possible, and start with the [literature review](01_Literature_Review.md) or [writing](05_Writing_And_LaTeX.md) workflows instead.
 
 **Mia's goal:** reproduce the main table of a published minimum wage paper from its replication package, before extending it to her own data.
@@ -17,7 +19,7 @@ Replication is where a coding agent shines: it can read a whole package, trace w
 
 ## Step 1: Set up a clean folder
 
-Download the replication package (for AEA journals, from the AEA Data and Code Repository on openICPSR). Put it in its own folder under Git, untouched, as the first commit. Read the package's README yourself first: it lists the software, data sources and run order.
+Download the replication package (for AEA journals, from the AEA Data and Code Repository on openICPSR). Save an untouched copy. Make the first commit with permitted code and documentation only. Read the package's README yourself first: it lists the software, data sources and run order.
 
 Follow [Set up a coding agent](../01_Setup_Guides/Set_Up_A_Coding_Agent.md). Add these rules to AGENTS.md:
 
@@ -64,9 +66,11 @@ Check five or six cells yourself against the PDF.
 
 Small differences often come from software versions, random seeds or clustering options. Ask the agent to **list possible causes and test each one** on a branch, without changing the published method. If a difference remains, write it down; that is a finding, not a failure.
 
+**Before a first run** · Keep an untouched local copy. Record only permitted code and documentation in Git. If data are missing, make the script map first and label the result unverified.
+
 ## Check
 
-- [ ] Original package is the first commit and was never edited in place
+- [ ] Original package is backed up and was never edited in place
 - [ ] REPLICATION_LOG.md lists every change, each one about paths or syntax only
 - [ ] You checked a sample of the comparison table against the PDF yourself
 - [ ] Differences are reported, not hidden

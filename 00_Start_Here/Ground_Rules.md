@@ -1,6 +1,20 @@
 # Ground Rules
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 Three rules keep AI work useful and keep you out of trouble. Put them in every project's instructions ([template](../03_Templates/RA_Project_Instructions.md)).
+
+## Ask one clear question
+
+**Too broad** · “Improve my research.”
+
+**Try this** · “Using only this question, suggest one chart for 2007. Tell me what one dot represents. Leave out results.”
+
+**What changes** · You can check three things immediately. Did it suggest one chart, explain the dot and avoid giving a finding?
+
+**Another field** · “How has unpredictable scheduling made your life more stressful?” assumes both unpredictability and stress. Try “Can you describe how your work schedule affects your daily life?” Decide whether that still addresses your interview topic. These questions are fictional.
+
+[Check one answer with Mia](Check_One_Answer.md) or [write a longer brief](../03_Templates/Task_Brief.md).
 
 ## 1. Verify before you use
 
@@ -24,7 +38,7 @@ Before you paste or upload anything, ask: **am I allowed to share this with this
 - **Never share** data covered by a data use agreement, IRB protocol or license unless your institution has approved that specific AI tool for it. This often includes restricted-use survey data, administrative records and anything with personal identifiers.
 - **Don't share** unpublished work of others (a referee report you are writing, a coauthor's draft) without their permission.
 - **Check your settings.** Many consumer AI apps let you choose whether your chats are used to improve their models. Your university may also offer an approved version with stronger protections. See [Privacy and data](../01_Setup_Guides/Privacy_And_Data.md).
-- **Safe by default:** public data, published papers, your own code, made-up example data with the same columns as the real thing.
+- **For practice** use invented material. For real work check the licence, permissions, service and settings first.
 
 ## 3. Disclose honestly
 
@@ -41,4 +55,4 @@ Keep an [AI use log](../03_Templates/AI_Use_Log.md) as you go. Disclosure then t
 
 They are not a reason to avoid AI. Most RA work (explaining, drafting code, cleaning public data, editing your own prose) passes all three rules easily. The rules matter at the edges, and the edges are where mistakes are expensive.
 
-Next: [Your first task in 15 minutes](First_Task_In_15_Minutes.md).
+Next, [check Mia’s note](Check_One_Answer.md).

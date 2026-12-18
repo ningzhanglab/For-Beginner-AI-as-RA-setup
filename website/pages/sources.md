@@ -4,14 +4,24 @@ lede: AI products and policies change quickly. These are the official pages behi
 minutes: 3
 ---
 
-All checked **15 December 2026** unless noted. Rows marked *companion guide* come from the Markdown guide's own check in December 2026. We don't state prices, plan limits or model names, because they change too often; follow the links for current details.
+Selected documentation rechecked **18 December 2026**. The original policy and product inventory below dates to **15 December 2026** unless noted. Account-specific menus were not tested.
+
+| Rechecked topic | Official documentation |
+|---|---|
+| Projects and files | [ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Claude](https://support.claude.com/en/articles/9517075-what-are-projects) |
+| Product transitions | [OpenAI account exceptions](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), [Google skills](https://support.google.com/gemini/answer/18560919), [Notebook naming](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) |
+| Project instructions | [Claude Code](https://code.claude.com/docs/en/memory) and [Codex](https://developers.openai.com/codex/guides/agents-md/) |
+| Reviewing edits | [Desktop history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop) and [review a proposal](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) |
+| Copy editing | [Springer Nature](https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities) |
+
+Rows marked *companion guide* come from the Markdown guide's own check in December 2026. We don't state prices, plan limits or model names, because they change too often; follow the links for current details.
 
 ## AI products
 
 | Fact on this site | Source |
 |---|---|
-| ChatGPT Projects: instructions, files, project-only memory option | [OpenAI Academy: Projects](https://openai.com/academy/projects); [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) (help page didn't load on the check date; Academy page used) |
-| Custom GPTs retire 11 December 2026; plugins replace them | [OpenAI Help: custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) |
+| ChatGPT Projects: instructions, files, project-only memory option | [OpenAI Academy: Projects](https://openai.com/academy/projects); [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) (on 15 December the Academy page was used. The help page loaded on 18 December) |
+| Standard custom GPT retirement date 11 December 2026, subject to workspace exceptions; plugins replace them | [OpenAI Help: custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) |
 | Claude Projects: instructions and project knowledge | [Claude Help Center: What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects) |
 | Claude model-improvement privacy settings | [Claude Privacy Center](https://privacy.claude.com/en/articles/12109829-what-are-the-model-improvement-privacy-settings) (*companion guide*) |
 | Gemini Gems become skills: read-only 17 November 2026, removed 17 December 2026 (personal accounts); Workspace business March 2027, education June 2027; how to create a skill | [Gemini Apps Help](https://support.google.com/gemini/answer/18560919) |

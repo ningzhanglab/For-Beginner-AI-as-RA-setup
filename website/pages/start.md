@@ -6,6 +6,10 @@ minutes: 5
 
 ## What you need
 
+**Just reading?** [See the first conversation](../00_Start_Here/First_Conversation.html). You can finish it here without signing in.
+
+For the optional full paper walkthrough only, prepare the following.
+
 - **A computer with a web browser.** Everything in Start here and Set up works in the browser. A phone works for reading, but setting up projects and checking work is much easier on a laptop.
 - **An account with one AI chat assistant.** ChatGPT, Claude or Gemini are the common ones. If your university provides one, use that. [Choose your tools](choose-tools.html) helps you decide.
 - **A paper you know well.** A published paper you've read closely, as a PDF. You'll use it to test the AI on something where you can tell right from wrong.
@@ -20,7 +24,7 @@ Each page in [Research tasks](reading-papers.html) has the same parts:
 1. **The goal** in one sentence, with Mia's version of it.
 2. **Hand over / keep**: a table of what to give the AI and what to keep for yourself.
 3. **Numbered steps.** Each step is a card like the one below.
-4. **Prompts** in blue boxes with a Copy button. Text in `[square brackets]` is for you to replace.
+4. **Prompts** in labelled boxes with a Copy button. Text in `[square brackets]` is for you to replace.
 5. **Check**: a list you can tick before you use the result. Ticks are saved in your browser on this device only.
 6. **Watch out**: the mistakes people actually make on that task.
 7. **In other fields**: the same task in sociology, political science, psychology, education or public health.
@@ -47,7 +51,7 @@ economics PhD student. Give a page number for every bullet.
 If something isn't in the paper, write "not stated".
 ```
 
-Press **Copy**, paste into the AI app, and replace anything in `[square brackets]`. You can and should edit them: add your field, your data, your level. The parts that are worth keeping are the ones that make the answer **checkable** ("give a page number") and **honest** ("write 'not stated'").
+Press **Copy** if available, or select the text manually. Then paste into the AI app, and replace anything in `[square brackets]`. You can and should edit them: add your field, your data, your level. The parts that are worth keeping are the ones that make the answer **checkable** ("give a page number") and **honest** ("write 'not stated'").
 
 ## Which order to read in
 
@@ -55,7 +59,7 @@ If you're new, read Start here in order. After that, jump to whatever task you h
 
 | If you are... | Read first |
 |---|---|
-| New to AI tools | [What AI can and can't do](what-ai-can-do.html), then [Your first hour](first-hour.html) |
+| New to AI tools | [First conversation](../00_Start_Here/First_Conversation.html), then [check one answer](checking.html) |
 | Already using AI casually | [How to ask well](asking-well.html) and [Check AI output](checking.html) |
 | Working with restricted or IRB data | [Privacy, IRB and data](privacy.html) **before anything else** |
 | About to submit a paper, thesis chapter or problem set | [Disclosure and ethics](disclosure.html) |

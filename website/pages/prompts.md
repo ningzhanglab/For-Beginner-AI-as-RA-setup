@@ -4,6 +4,10 @@ lede: Copy, paste, and replace anything in [square brackets]. Each prompt is wri
 minutes: 5
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 ::: tip Use them inside a project
 These prompts assume your [project instructions](chat-project.html) already say who you are, what your project is, and the rules (no invented references, page numbers, "not stated"). If you're in a plain chat, paste the key rules at the top.
 :::
@@ -189,7 +193,7 @@ any number.
 ```
 
 ```prompt
-Here's the referee report. Make a table: comment (quoted exactly) | my
+Here are fictional comments on my own draft. Make a table: comment (quoted exactly) | my
 planned response (leave blank) | where in the paper. Group related comments.
 ```
 

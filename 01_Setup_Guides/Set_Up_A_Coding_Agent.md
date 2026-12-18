@@ -1,10 +1,26 @@
 # Set Up a Coding Agent
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 > **Optional page.** This is for later, when you're ready to let an AI edit and run code in your project folder. If you don't write code, skip it for now: everything in [Set up a chat project](Set_Up_A_Chat_Project.md) works without it.
 
 A coding agent can read your whole project, edit many files, and run code. That makes it powerful for data work and replication, and it is why it needs guardrails. The setup below takes about 30 minutes and makes every later task safer.
 
 **Before you start:** you should be comfortable opening a folder in an editor and running a script. If not, start with [Python for Beginners](https://github.com/ningzhanglab/Python-for-Beginners). For branches and pull requests without the command line, see [GitHub for Beginners, Lesson 7: Work with an AI assistant](https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md).
+
+## Where did the edit go?
+
+**Example** · You asked for a data dictionary only. In Mia’s fictional wage notes, unemployment fell from 5.0% to 4.5%, a drop of 0.5 percentage points. A suggestion changes 4.5% to 4.6%. Reject the extra edit. Compare with the source, then check the revised files again.
+
+| Access granted | Where to look | Your decision |
+|---|---|---|
+| Chat only | Compare the reply with your note. Nothing has been pasted yet. | Apply only the lines you want in a practice copy. |
+| Local file edit | Open the right folder and branch in GitHub Desktop. Look in **Changes**. If already committed, look in **History**. | Review each changed file and reopen the result before recording it. |
+| Remote proposal | Open the specific pull request and inspect **Files changed**. | Ask for corrections before accepting. Without a proposal, ask for a link or compare the two texts yourself. |
+
+A commit is a recorded version. A branch keeps a separate history of commits. Neither protects unrecorded work or files outside version control. Keep a separate backup. Written instructions cannot enforce access limits.
+
+In *GitHub for Research*, read the branch and review lessons before [Lesson 7 on GitHub](https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md). Without that course, use the example above. Never upload real data to practice.
 
 ## Step 1: Organize the project folder
 
@@ -33,7 +49,7 @@ The most important rule: **raw data is read-only.** Every cleaned file is produc
 
 ## Step 2: Put it under Git
 
-Git lets you see every change the agent makes and undo any of them. Commit your current state before the agent's first task, so you always have a clean point to return to.
+Git lets you see changes to tracked files and revisit committed versions. Commit your current state before the agent's first task, so you always have a clean point to return to.
 
 Keep **restricted or licensed data out of Git** and out of any online repository. List those folders in `.gitignore`.
 
@@ -54,7 +70,7 @@ Copy the [AGENTS.md template](../03_Templates/AGENTS_Template.md) and fill it in
 
 ## Step 4: Use a branch for every task
 
-Ask the agent to create a branch such as `agent/clean-qcew` before it edits. Your `main` branch stays untouched until you review and merge. If the agent goes wrong, delete the branch and nothing is lost.
+Ask the agent to create a branch such as `agent/clean-qcew` before it edits. Your `main` branch stays untouched until you review and merge. If an edit goes wrong, pause and compare with your saved copy before restoring only the affected file.
 
 ## Step 5: Give one small task with a clear "done"
 
@@ -87,8 +103,8 @@ Most agents ask before running commands or editing files, and let you allow more
 
 | | Agent on your computer | Agent in the cloud |
 |---|---|---|
-| Sees | Your local folder, including files not in Git | Only the repository you connect |
-| Good for | Data you can't upload; quick iteration | Tasks you hand off and review later as a pull request |
-| Watch out | It can reach any file in the folder you open | Restricted data must never be in that repository |
+| Sees | Your local folder, including files not in Git | The authorized workspace and connected resources |
+| Good for | Approved local work. Verify what the service transmits first | Tasks you hand off and review later as a pull request |
+| Watch out | Check the files it can reach and what it transmits | Restricted data must never be in that repository |
 
 Next: [Privacy and data](Privacy_And_Data.md).
