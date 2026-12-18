@@ -1,5 +1,7 @@
 # Choose Your Tools
 
+For one question, [read the sample chat](../00_Start_Here/First_Conversation.md). To find references, start with a database. To edit a folder, check permissions and save a copy first.
+
 You don't need every tool. Most RA work needs one chat assistant. Add the others when a task calls for them.
 
 *Last checked: December 2026. Products change names and features often; the official help pages linked below are the final word.*
@@ -9,7 +11,7 @@ You don't need every tool. Most RA work needs one chat assistant. Add the others
 | Kind | What it does | Good for | Watch out |
 |---|---|---|---|
 | **1. Chat assistant with projects** | Chats with standing instructions and uploaded files | Explaining, summarizing, drafting, editing, small code | Answers from memory unless you give it files |
-| **2. Source-grounded notebook** | Answers only from the documents you add, with citations back to them | Reading a set of papers, lecture notes or a codebook | Only as good as the sources you add |
+| **2. Source-grounded notebook** | Draws on the documents you add, with citations back to them | Reading a set of papers, lecture notes or a codebook | Only as good as the sources you add |
 | **3. Scholarly search** | Searches real bibliographic databases | Finding references that actually exist | Coverage differs by database; economics working papers are best on RePEc and Google Scholar |
 | **4. Coding agent** | Reads, edits and runs code in a folder or repository | Data cleaning, replication, translating Stata/R/Python | Can change many files at once; needs a branch and review |
 

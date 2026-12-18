@@ -1,5 +1,7 @@
 # 01 Literature Review
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 **Mia's goal:** a short, organized map of the literature on minimum wages and teen employment, with every reference real and checked.
 
 ## Hand over / keep
@@ -66,6 +68,8 @@ map: where findings agree, where they disagree, and which design choices seem
 to explain the disagreement. Cite only these 8 papers, by author and year.
 Mark anything that is your inference rather than the papers' claim.
 ```
+
+**Example row** · [Mia’s fictional paper](../00_Start_Here/Check_One_Answer.md) → Table 3, column 4 → −0.031 in log units → check page 19. This row illustrates the format. Keep it out of your real bibliography.
 
 ## Check
 

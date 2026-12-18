@@ -4,6 +4,10 @@ lede: The best use of AI in writing is as an editor and a reader, not an author.
 minutes: 15
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 **Goal:** clearer writing in your own voice, with every number, term and citation unchanged.
 
 ::: mia
@@ -21,6 +25,25 @@ Mia's second-year paper introduction is three pages long and her advisor wrote "
 | Slide outlines from your paper | The story you tell |
 | A first draft of a referee-response table | Every response's substance and tone |
 | Grammar and style in a second language | Your voice |
+
+## Check the meaning after an edit
+
+Teaching simulation, separate from Mia. Imagine you have checked the 2007 country chart and its source notes.
+
+> **Original** · Higher GDP per person is associated with longer life expectancy in this sample.
+
+> **Suggestion** · Higher income causes people to live longer.
+
+**Reject** the new causal claim. It also drops the sample restriction and switches from countries to people.
+
+```text
+Keep the year, the country comparison and the association.
+Make the sentence easier to read without adding a causal claim.
+```
+
+**Possible revision** · In this 2007 sample, countries with higher GDP per person tended to have longer life expectancy.
+
+In *LaTeX for Academic Writing*, compare the sentence in the `.tex` source, then reopen the finished PDF. In *GitHub for Research*, review the text difference. Without files, compare the two sentences above. If you only have the original brief, leave the finding open.
 
 ## Editing without changing meaning
 
@@ -93,7 +116,7 @@ Build the slides yourself from the outline. Check every number against your tabl
 ## Referee responses
 
 ```prompt
-Here's the referee report and my draft paper. Make a response table:
+Here are comments on my own draft that I have permission to share. Make a response table:
 | Comment (quoted exactly) | My planned response | Where in the paper |
 Leave "My planned response" blank for me to fill in. Group related
 comments. Don't paraphrase the referee.

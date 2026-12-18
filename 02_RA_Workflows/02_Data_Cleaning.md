@@ -1,5 +1,7 @@
 # 02 Data Cleaning
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 **Mia's goal:** one clean county-year panel (2010 to 2019) built from three raw public files: county employment counts, state minimum wage histories, and county population. Every step scripted, every dropped row explained.
 
 ## Hand over / keep
@@ -72,6 +74,8 @@ Write data/clean/README.md: a data dictionary for county_panel.csv
 every sample restriction with the number of rows it removed.
 Use only what the script and codebook say.
 ```
+
+**Read the result** · In this fictional example 31,420 rows go into a merge and 30,980 come out. The difference is 440. Check unmatched keys and duplicates before interpreting that difference as 440 lost observations. In *Reading Python for Research*, compare the selected year with the chart title. Matching row counts alone cannot confirm the year.
 
 ## Check
 

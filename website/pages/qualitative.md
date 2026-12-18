@@ -21,6 +21,20 @@ Interview recordings, transcripts and open-ended survey answers often identify p
 | Translating questionnaires, as a draft | Professional or back-translation and piloting |
 | Summarizing themes across many short answers | Interpreting what they mean |
 
+## Try one fictional interview
+
+::: other Jordan’s interview guide
+**Draft** · How has the unpredictable schedule made your life more stressful?
+
+**Suggestion** · Can you describe how your work schedule affects your daily life?
+
+**Decision** · The first wording assumes both stress and unpredictability. Keep the open question if it fits your purpose. Ask about notice separately.
+
+**Invented answer** · “I get my shifts on Sunday night for Monday.”
+
+**Possible code** · Short notice. The quote supports timing. It tells us nothing yet about stress. Keep the original words alongside the code.
+:::
+
 ## Building a codebook
 
 ::: step Draft codes from your question and a few examples

@@ -1,19 +1,36 @@
-# AI as Your RA: A Setup Guide for Beginners
+# AI as Your Research Assistant
 
-**A practical starter kit for using an AI assistant as your research assistant (RA).** Set it up once, hand it real research tasks, and check its work the way a careful supervisor checks a new RA.
+Ask AI for a research plan. See what it can tell you before it has seen your data.
 
-Written for students and researchers in economics and nearby fields. No programming experience is needed for the first half; the coding-agent part assumes you can open a folder and run a script.
+**[See a first conversation](00_Start_Here/First_Conversation.md)**
+
+Read the example here. You need no AI account, paper or programming experience. To try it yourself later, open a chat tool you are allowed to use.
+
+> **You** · How could I compare income and life expectancy across countries in 2007?
+>
+> **AI · Simulated reply** · Try a scatter plot with one dot per country. I would need the data to describe the pattern.
+>
+> **Keep** the plan. Leave the result open.
+
+## Getting Started
+
+[Follow six short steps](00_Start_Here/README.md) from your first question to a note you can save. If you already have a suitable account and a paper you may share, [try a 15-minute paper summary](00_Start_Here/First_Task_In_15_Minutes.md).
+
+## Go Deeper
+
+[Follow a research project in five chapters](02_RA_Workflows/README.md). Set up a workspace, evaluate papers, work with data or interviews, review file edits and write up your findings. Coding is optional.
+
+## Resources
+
+[Find a template](03_Templates/README.md) · [Check an answer](03_Templates/Verification_Checklist.md) · [Look up a word](00_Start_Here/Glossary.md) · [Get help](00_Start_Here/Troubleshooting.md) · [Check sharing permissions](01_Setup_Guides/Privacy_And_Data.md)
 
 ## The idea in one paragraph
 
-A good RA is fast, tireless and eager to help, but new to your project and sometimes confidently wrong. An AI assistant is the same. It does excellent work when you give it **clear instructions, the right files, a small task and a way to check the result**, and poor work when you don't. This guide shows how to set each of those up, with economics examples (literature reviews, data cleaning, replication, Stata/R/Python, LaTeX).
+Treat AI like a new research assistant. Give it one small task and only the material it needs and may use. Compare the reply with the evidence. You decide what to keep and record.
 
 ## Start in 15 minutes
 
-1. Read [What an AI RA can and can't do](00_Start_Here/What_An_AI_RA_Can_Do.md) (5 minutes).
-2. Read the [Ground rules](00_Start_Here/Ground_Rules.md): verify, protect data, disclose.
-3. Do [Your first task in 15 minutes](00_Start_Here/First_Task_In_15_Minutes.md): set up a project in a chat assistant and have it summarize one paper you know well, then check it.
-4. Keep the [Prompt library](03_Templates/Prompt_Library.md) and [Verification checklist](03_Templates/Verification_Checklist.md) open while you work.
+For a paper summary, [check what you may share](00_Start_Here/Ground_Rules.md) and follow the [short version](00_Start_Here/First_Task_In_15_Minutes.md). The [longer walkthrough](website/pages/first-hour.md) covers the same task with more help. Pick either one.
 
 ## Contents
 
@@ -48,13 +65,13 @@ Most people need only the first row at the start. Add the others when a task cal
 
 ## Website and step-by-step walkthroughs
 
-Every page of this guide is also a web page, so you can read it without GitHub. The website adds [step-by-step walkthroughs](site/walkthroughs/index.html) for readers who don't code: what to click, what you'll see, what to do when something goes wrong, and examples from economics and other social sciences. How the site is built: [website/README.md](website/README.md).
+In a downloaded copy of the repository, open `site/index.html` in a browser. GitHub may display HTML as code. The website adds [step-by-step walkthroughs](website/pages/index.md) for readers who don't code: what to click, what you'll see, what to do when something goes wrong, and examples from economics and other social sciences. How the site is built: [website/README.md](website/README.md).
 
 ## The five habits that matter most
 
 1. **Write the instructions down once.** Put your project's context and rules in a project instructions file instead of retyping them in every chat.
 2. **Give small tasks with a clear "done".** "Clean `wages_2019.csv` and report what you dropped" beats "help with my data".
-3. **Give it the files, not your memory of the files.** The AI can only be as accurate as what it reads.
+3. **Check access.** A filename alone tells you nothing about what was read. Only share approved material.
 4. **Check before you use.** Every citation, number and line of code the AI gives you is a claim until you verify it.
 5. **Keep a log.** Note what you asked and what you used, so you can disclose it honestly and reproduce it later.
 
@@ -64,14 +81,14 @@ The workflows follow **Mia**, a second-year PhD student studying how state minim
 
 ## Product facts change quickly
 
-AI products rename features, change limits and retire tools often. For example, in late 2026 Google turned Gemini "Gems" into "skills" for personal accounts, and OpenAI retired custom GPTs in favor of plugins. This guide describes **what each kind of tool does** and links to the official help pages. When a menu name here does not match your screen, trust the official page. Facts in this guide were last checked in **December 2026**.
+Check the dated [source notes](website/pages/sources.md) before relying on a product menu or policy example.
 
 ## Companion collections
 
 - [Python for Beginners](https://github.com/ningzhanglab/Python-for-Beginners): learn enough Python to read and check what an AI writes for you.
 - [Markdown for Beginners](https://github.com/ningzhanglab/Markdown-for-Beginners): instructions files, research notes and logs are all Markdown.
 - [LaTeX for Beginners](https://github.com/ningzhanglab/LaTeX-for-Beginners): papers, problem sets and slides.
-- [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners): branches and pull requests, the safest way to accept an AI's edits.
+- [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners): branches and pull requests, a way to review proposed edits.
 - [Econ Agent Skills](https://github.com/ningzhanglab/Econ-Agent-Skills): ready-made instructions that make an AI assistant work like a careful colleague in an economics PhD program.
 
 ## License

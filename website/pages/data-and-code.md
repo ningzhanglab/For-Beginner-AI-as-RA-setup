@@ -4,11 +4,19 @@ lede: You don't have to be a programmer to get good code from an AI. You have to
 minutes: 25
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 **Goal:** a clean dataset and analysis built by scripts you can rerun, where every step is visible and every dropped row explained.
 
 ::: mia
 Mia needs one county-year panel (2010 to 2019) built from three public files: county employment counts, state minimum wage histories and county population. She has used Stata in one class. She's never written a merge from scratch.
 :::
+
+## Read the result first
+
+Mia’s fictional merge starts at 31,420 rows and ends at 30,980. The net change is −440. Look for duplicate keys and missing matches before deciding why. Ask for a list of mismatches before changing the rule.
 
 ## Why a script, not a cleaned file
 

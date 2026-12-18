@@ -1,5 +1,9 @@
 # Set Up a Chat Project
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
+For one question, a chat may be enough. Before adding anything, [check settings and sharing permissions](Privacy_And_Data.md). Keep your own copy of decisions.
+
 A project is the AI's desk for one piece of research: standing instructions, the key files, and every chat about it. Set up one project per research question, not one for everything.
 
 Menu names differ by app (*project*, *workspace*, *skill*). See [Choose your tools](Choose_Your_Tools.md) for each app's help page.

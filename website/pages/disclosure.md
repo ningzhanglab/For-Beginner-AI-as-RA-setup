@@ -8,6 +8,8 @@ minutes: 15
 The policies quoted below were checked on 15 December 2026 and are **examples**. The rule that applies to you is in your own syllabus, program handbook, journal's instructions for authors, or funder's guidelines. Read it before you start, not before you submit.
 :::
 
+[Keep the original use log](../03_Templates/AI_Use_Log.html). Only describe checks you actually performed.
+
 ## What publishers say: three examples
 
 | | American Economic Association journals | Elsevier journals | Springer Nature |

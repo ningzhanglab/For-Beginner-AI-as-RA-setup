@@ -1,6 +1,12 @@
 # Setup Guides
 
-Set these up once, before you hand the AI real work.
+Choose the job first. Read the examples without installing anything.
+
+- **Ask a question** · [Start in a chat](../00_Start_Here/First_Conversation.md). For repeated work, [create a project](Set_Up_A_Chat_Project.md).
+- **Find a paper** · [Search a real database](../02_RA_Workflows/01_Literature_Review.md) and check the source yourself.
+- **Change a file** · [Review the three ways an edit can reach you](Set_Up_A_Coding_Agent.md#where-did-the-edit-go).
+
+Before sharing any material, [check permission](Privacy_And_Data.md).
 
 | Page | What it covers | Time |
 |---|---|---|

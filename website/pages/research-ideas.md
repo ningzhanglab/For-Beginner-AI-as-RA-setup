@@ -18,6 +18,10 @@ minutes: 15
 
 ## Steps
 
+::: other Try a case comparison
+Two fictional districts both changed school hours. Only one also changed bus routes. Keep transport as an alternative explanation. Look for dated route records before attributing an attendance change to school hours.
+:::
+
 ::: step Brainstorm wide
 ```prompt
 I'm a [second-year economics PhD student] interested in [minimum wages

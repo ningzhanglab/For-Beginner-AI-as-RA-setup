@@ -1,5 +1,7 @@
 # AI Use Log (template)
 
+Example for a first chat, if you actually tried it. “Asked for a chart plan. Kept one dot per country. Compared with my question and removed an unsupported number.” Reading a teaching simulation alone does not mean you used an AI service.
+
 Keep one log per project. One line per task takes 30 seconds, and turns disclosure into copy and paste. It also helps you reproduce your work and notice which uses actually save time.
 
 Copy the table below into `ai_use_log.md` in your project folder.

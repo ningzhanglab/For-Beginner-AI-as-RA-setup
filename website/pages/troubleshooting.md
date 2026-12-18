@@ -4,6 +4,14 @@ lede: The problems people hit most often, and what to do about each. Find your s
 minutes: 10
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
+## I cannot start
+
+[Read the example](../00_Start_Here/First_Conversation.html) without a service account. If Copy is unavailable, select the text yourself. No PDF? Use [Mia’s fictional table](checking.html).
+
 ## "It gave me a reference that doesn't exist"
 
 The most common and most dangerous failure. Don't ask it to "double-check"; it may confirm its own invention.
@@ -14,7 +22,7 @@ The most common and most dangerous failure. Don't ask it to "double-check"; it m
 
 ## "The number is wrong", or "it changed between answers"
 
-It generated a plausible number instead of reading or computing it.
+Check the source, version and calculation before using it.
 
 1. If it came from a paper: ask for the table, column and page, and look yourself.
 2. If it came from data: ask for code that computes it, and run the code.
@@ -22,7 +30,7 @@ It generated a plausible number instead of reading or computing it.
 
 ## "It forgot what we agreed earlier"
 
-Long chats push early details out of view; a new chat starts empty.
+Long chats push early details out of view; a new chat may have different context.
 
 1. Put lasting facts and rules in **project instructions**, not a chat message.
 2. Keep a **decisions file** in the project and re-upload it when it changes.

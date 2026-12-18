@@ -4,6 +4,10 @@ lede: Replicating a published table is the best way to learn a literature's meth
 minutes: 20
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 **Goal:** reproduce one main table of a published paper from its replication package, and document every difference honestly.
 
 ::: mia
@@ -46,7 +50,7 @@ An AI asked to "make Table 2 match" may succeed by changing the sample, dropping
 ## Steps
 
 ::: step Download the package and keep an untouched copy
-Download and unzip the package into its own folder. Make a copy called `original` and never open files from it in an editor; work only in the other copy. (If you use Git, make the untouched package your first commit.)
+Download and unzip the package into its own folder. Make a copy called `original` and never open files from it in an editor; work only in the other copy. (If you use Git, commit only permitted code and documentation and store the original separately.)
 :::
 
 ::: step Read the README yourself

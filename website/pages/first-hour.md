@@ -1,10 +1,16 @@
 title: Your first hour
-description: Set up a research project in an AI chat assistant, give it one paper you know well, get a page-numbered summary, and score its accuracy yourself.
-lede: In one hour you'll learn the whole supervisor loop on something you can verify: set up a project, give it one paper you know well, ask for a structured summary, and score it honestly.
+description: Set up a research project in an AI chat assistant, give it one paper you know well, get a page-numbered summary, and verify the claims yourself.
+lede: In one hour you'll learn the whole supervisor loop on something you can verify: set up a project, give it one paper you know well, ask for a structured summary, and check the claims against the paper.
 minutes: 60
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 ## Before you start
+
+This is the longer version of the [15-minute task](../00_Start_Here/First_Task_In_15_Minutes.html). Choose either. Marks describe one reply only. Skip them if you prefer. Without a permitted PDF or account, [read the worked check](checking.html).
 
 You need:
 
@@ -59,7 +65,7 @@ You are my research assistant for an economics PhD project.
 ```
 
 ::: see
-The instructions saved on the project page. They now apply to **every chat** you start inside this project.
+The instructions saved on the project page. Start a chat in the project and check that the instructions apply.
 :::
 
 ::: tip
@@ -75,7 +81,7 @@ The file listed in the project. Some apps show a small progress bar while they p
 :::
 
 ::: if
-If upload fails, the PDF may be a scan (an image of text). Try a different copy from the journal's site. If you can select and copy text in the PDF, the AI can read it.
+If upload fails, the PDF may be a scan (an image of text). Try a different copy from the journal's site. Check a sentence against your copy before relying on the extraction.
 :::
 :::
 
@@ -114,7 +120,7 @@ Open the PDF in one window and the AI's answer in another. On a laptop, drag the
 :::
 
 ::: step Score each item
-Go through the five items. For each, write down one of three marks:
+Optional. Go through the five items. For each, write down one of three marks:
 
 | Mark | Meaning |
 |---|---|
@@ -163,14 +169,14 @@ This is how a project gets better: one rule per repeated mistake.
 :::
 
 ::: step Write down your score
-Write a line in your notes, for example: *"Summaries, [tool], [date]: 3/5 right. Main estimate wrong (wrong column)."* This is the start of your [AI use log](templates.html#ai-use-log) and your personal evidence about where this tool slips.
+Write a line in your notes, for example: *"Summaries, [tool], [date], this reply only: 3/5 right. Main estimate wrong (wrong column)."* This is the start of your [AI use log](templates.html#ai-use-log) and your personal evidence about where this tool slips.
 :::
 
 ## What you just learned
 
-- **Instructions you write once apply to every chat in the project.** You'll never retype "give page numbers" again.
-- **The AI is most reliable when it works from files you gave it**, and when its answers point to places you can check.
-- **Checking takes longer than asking.** That's normal. It gets faster as you learn where the tool slips, and it's still much faster than doing everything yourself.
+- **Project instructions can guide later chats.** Check the reply follows them.
+- **Check each source.** A page number gives you a place to look.
+- **Checking takes longer than asking.** That's normal. It gets faster as you learn where the tool slips, and you can record the corrections you made.
 - **"Are you sure?" is a weak question.** "Table 2 says X, where did you get Y?" is a strong one.
 
 ::: other The same exercise in other fields

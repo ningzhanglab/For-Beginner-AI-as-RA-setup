@@ -4,6 +4,10 @@ lede: Most PhD students teach. AI can help you prepare clear explanations, pract
 minutes: 12
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 **Goal:** better teaching materials in less time, without errors in solutions and without putting student data or fairness at risk.
 
 ::: warn Check your course and university rules first
@@ -22,6 +26,10 @@ Your instructor of record decides how AI may be used in the course, by students 
 | Review-session plans and question banks | What happens in the room |
 
 ## Steps
+
+::: see A fictional classroom check
+An answer key calls a fall from 5.0% to 4.5% a fall of 0.5 percent. Subtract the rates yourself. The drop is **0.5 percentage points**. Correct the units before handing it out.
+:::
 
 ::: step Prepare an explanation
 ```prompt
@@ -72,7 +80,7 @@ under 80 words. Don't change the points I'm making.
 
 ## Grading
 
-**Don't let an AI assign grades.** Even where policy allows some AI assistance, grading involves judgment, consistency across students, and accountability to students who may ask why they lost points. Use AI to prepare the rubric and calibrate (for example, "here are three anonymized sample answers; how would each score on this rubric, and why?"), then grade yourself.
+**Don't let an AI assign grades.** Even where policy allows some AI assistance, grading involves judgment, consistency across students, and accountability to students who may ask why they lost points. Use AI to prepare the rubric and calibrate (for example, "here are three invented sample answers; how would each score on this rubric, and why?"), then grade yourself.
 
 ## Academic integrity
 

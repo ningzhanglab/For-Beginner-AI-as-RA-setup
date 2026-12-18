@@ -1,5 +1,7 @@
 # 04 Coding in Stata, R and Python
 
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
 **Mia's goal:** run an event-study regression of teen employment on minimum wage increases, in R, and understand every line.
 
 You don't need to be an expert programmer to use AI for code. You do need to read the code well enough to check it, and to run it yourself.
@@ -60,6 +62,8 @@ run my estimation code on it, and check it recovers roughly -0.05.
 ## Know the modern methods, and let the AI explain them
 
 For staggered treatment timing, two-way fixed effects can be biased. Ask the AI to explain the alternatives (for example Callaway and Sant'Anna, Sun and Abraham, de Chaisemartin and D'Haultfœuille, Borusyak, Jaravel and Spiess) and which software packages implement them in your language. Then check the package documentation yourself: package names, function arguments and defaults change between versions, and the AI may remember an old version.
+
+**Read one line first** · In Python, `year == 2007` checks whether a value equals 2007. For 2002 the answer is false. If an edit changes the year, check the sample, title, caption and export name together. *Reading Python for Research* shows the full filter.
 
 ## Check
 

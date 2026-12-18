@@ -1,6 +1,8 @@
 # Privacy and Data
 
-Before you share anything with an AI tool, answer one question: **am I allowed to give this to this company, under these settings?** Most of the time the answer is an easy yes. This page is for the times it isn't.
+**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+
+Before you share anything with an AI tool, answer one question: **am I allowed to give this to this company, under these settings?** If unsure, pause and use an invented example. This page is for the times it isn't.
 
 *This is general guidance, not legal advice. Your data agreement, IRB protocol and university policy come first.*
 
@@ -8,8 +10,8 @@ Before you share anything with an AI tool, answer one question: **am I allowed t
 
 | Light | Examples | What to do |
 |---|---|---|
-| **Green**: share freely | Published papers; public data (BLS, Census, FRED, World Bank); your own code; your own drafts; made-up example data | Go ahead |
-| **Yellow**: check first | A coauthor's draft; a working paper someone sent you privately; a referee report you are writing; course materials from an instructor | Ask the owner, or read the journal's or course's policy |
+| **Green**: check terms first | Published papers; public data (BLS, Census, FRED, World Bank); your own code; your own drafts; made-up example data | Use invented material or confirm permission for this service |
+| **Yellow**: check first | A coauthor's draft; a working paper someone sent you privately; course materials from an instructor | Ask the owner, or read the journal's or course's policy |
 | **Red**: don't share unless approved | Restricted-use survey data; administrative records; anything covered by a data use agreement; data with names, addresses, ID numbers or health information; anything under an IRB protocol | Only in a tool your institution has approved for that data, if at all |
 
 ## Settings to check once
@@ -32,7 +34,7 @@ Many universities license an AI tool under an agreement that adds protections (f
 
 You can still get AI help without sharing the data itself:
 
-1. **Share the structure, not the values.** Give the AI the variable names, types and a codebook, and have it write the code. Run the code yourself on the real data.
+1. **Use invented or explicitly permitted structure.** Give the AI the variable names, types and a codebook, and have it write the code. Run the code yourself on the real data.
 2. **Make synthetic data.** Ask the AI to write a script that creates fake data with the same columns and rough patterns. Develop and test code on that.
 3. **Share only outputs you're allowed to publish.** Aggregated tables that pass your data provider's disclosure rules are usually fine; check the rules.
 4. **Keep agents away from it.** Don't open a coding agent in a folder that contains red data unless your institution approved that setup.
@@ -43,4 +45,4 @@ Never paste passwords, API keys, tokens or login cookies into a chat or an instr
 
 ## Public repositories
 
-If your project is on GitHub, check it is private before you add anything yellow or red, and keep raw data out of Git entirely. Anything that was ever pushed to a public repository should be treated as public.
+Keep raw data out of Git. Making a repository private does not grant permission to share restricted material. Anything that was ever pushed to a public repository should be treated as public.

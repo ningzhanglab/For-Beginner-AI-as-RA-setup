@@ -1,5 +1,7 @@
 # RA Project Instructions (template)
 
+For a first project try “I study scheduling and work. Use fictional interview questions only. Flag leading wording and explain any change.” Keep responsibility for permissions and final wording yourself.
+
 Copy everything inside the box into your chat app's project instructions. Replace each `[bracket]`. Delete lines that don't apply. Keep it under one page.
 
 ```text

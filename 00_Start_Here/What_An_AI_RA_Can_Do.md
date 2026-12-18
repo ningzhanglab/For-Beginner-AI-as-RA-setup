@@ -2,6 +2,20 @@
 
 Think of the AI as a **new RA on their first week**: very fast, widely read, never tired, happy to do boring work, but new to your project and willing to guess when unsure. You are the supervisor. You decide the question, hand out the tasks, and check the work.
 
+## What can AI actually see?
+
+Imagine asking “What does my file `notes.md` say?” A file name alone gives no evidence that the assistant read it.
+
+| Situation | What you can check |
+|---|---|
+| Chat only | You pasted “Check the year”. It can discuss those words. You still apply any edit yourself. |
+| Project | You added an approved note. Check the version, ask for an exact sentence and compare it with your copy. |
+| Assistant with file access | Check the folder or remote proposal it actually used. Inspect changes before accepting anything. |
+
+A request to ignore a file is an instruction. Limit actual access separately. Without evidence of file access, treat the exchange as chat only.
+
+Next, [ask one clear question](Ground_Rules.md#ask-one-clear-question).
+
 ## Good tasks to hand over
 
 | Task | Why it works well | Example |
@@ -30,7 +44,7 @@ An AI assistant writes the most likely next words given what it has read and wha
 
 - **It fills gaps by guessing.** If you don't give it the file, it guesses what the file says.
 - **It sounds equally sure when right and wrong.** Confidence tells you nothing.
-- **It forgets what is not in front of it.** Long chats push early details out; a new chat starts from zero unless you use a project or instructions file.
+- **It may miss earlier details.** Check which project, memory and files a conversation can use.
 - **It wants to finish.** "Done" from an AI is a claim, not proof.
 
 None of this is a reason to avoid it. It is the reason for the habits in this guide: written instructions, the right files, small tasks, and checking.

@@ -4,6 +4,10 @@ lede: AI is an excellent reading companion: it explains notation, unpacks identi
 minutes: 15
 ---
 
+::: warn Before sharing
+Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+:::
+
 **Goal:** understand a paper well enough to explain its question, design, main result and weaknesses to your advisor, in less time than reading alone.
 
 ::: mia
@@ -21,6 +25,8 @@ Mia has 12 papers on her reading list before her next advisor meeting. She reads
 | Quizzing you on the paper | Answering without looking |
 
 ## Steps
+
+[See a finished check with fictional evidence](checking.html). For your own work, confirm licence and sharing permission before attaching a paper.
 
 ::: step Upload the paper to your project
 Add the PDF to your [research project](chat-project.html), named `Author_Year_Journal.pdf`. Use the published version if you can, and note which version (working paper or published) you're reading; they can differ.
@@ -129,7 +135,7 @@ Then read the top few closely. Don't cite a paper you know only from an AI summa
 - **Generic identification stories.** "Uses difference-in-differences to compare treated and control groups" is true of hundreds of papers. Ask for the authors' own terms, with a quote.
 - **Mixing papers.** With several PDFs in a project, it can attribute one paper's result to another. Ask about one paper at a time, and name the file.
 - **Page numbers.** The printed page number and the PDF's page count often differ. Say which you want.
-- **Paywalled papers.** Uploading a PDF you have access to for your own reading is normal practice, but don't redistribute it, and check your library's license terms if you're unsure.
+- **Paywalled papers.** Check whether the library licence permits sending the PDF to this service before uploading.
 
 ::: other In other fields
 - **Qualitative and historical work:** ask for the argument, the evidence types (interviews, archives, observation), how cases were selected, and two passages that best support the main claim, each quoted exactly with a page number. Then check the quotes.

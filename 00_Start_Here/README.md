@@ -1,6 +1,22 @@
-# Start Here
+# Getting Started
 
-Read these in order on your first day. Together they take about 30 minutes.
+**[See a first conversation](First_Conversation.md)**
+
+> **You** · Can we plan a chart before sharing data?  
+> **AI · Simulated reply** · Yes. Each dot could represent a country. The pattern is still unknown.
+
+Read without signing in. Follow as much of this sequence as you need.
+
+1. [Read a conversation](First_Conversation.md). Keep a plan for a chart.
+2. [See what AI can access](What_An_AI_RA_Can_Do.md#what-can-ai-actually-see). Distinguish the sentence you pasted from the file you named.
+3. [Ask one clear question](Ground_Rules.md#ask-one-clear-question). Set a limit and see what changes.
+4. [Check one sentence](Check_One_Answer.md). Compare Mia’s draft with a fictional table.
+5. [Try a paper summary](First_Task_In_15_Minutes.md) only if you have an appropriate account and PDF. Otherwise continue directly to step 6.
+6. [Keep your work](First_Conversation.md#keep-your-brief). Save the brief for a Markdown reading note.
+
+## Go Deeper
+
+[Follow the five chapters](../02_RA_Workflows/README.md) or use the original quick guides below.
 
 | Page | What it gives you |
 |---|---|

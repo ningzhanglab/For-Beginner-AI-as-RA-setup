@@ -1,5 +1,7 @@
 # Task Brief (template)
 
+New to this? [Start with the four-line brief](../00_Start_Here/First_Conversation.md#keep-your-brief). Put the question under Task, materials under Inputs and limits under Don't. For Done when, write “Each dot is a country and the answer gives no finding.”
+
 A good brief is what you would give a human RA: what to do, with what, what "done" looks like, and what not to touch. Copy the box, fill it in, and paste it at the start of a chat or an agent task.
 
 ```text

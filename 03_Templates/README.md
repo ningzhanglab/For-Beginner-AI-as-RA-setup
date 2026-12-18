@@ -1,4 +1,8 @@
-# Templates
+# Resources
+
+[Check a reply](Verification_Checklist.md) · [Choose a tool](../01_Setup_Guides/Choose_Your_Tools.md) · [Check permissions](../01_Setup_Guides/Privacy_And_Data.md) · [Look up a term](../00_Start_Here/Glossary.md) · [Fix a problem](../00_Start_Here/Troubleshooting.md) · [Sources and dates](../website/pages/sources.md)
+
+## Templates
 
 Each template is a fill-in-the-blanks page. Copy it, replace everything in `[square brackets]` with your own details, and delete what doesn't apply.
 

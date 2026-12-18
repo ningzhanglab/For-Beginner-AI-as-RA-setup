@@ -7,7 +7,7 @@ Plain-English meanings of the AI words used in this guide.
 | **AI assistant** | A chat app built on a large language model, such as ChatGPT, Claude or Gemini |
 | **Large language model (LLM)** | The model inside the assistant. It predicts likely text from what it has read and what you give it |
 | **Prompt** | What you type to the AI |
-| **Instructions** (custom or project instructions) | Standing rules the AI reads before every chat, so you don't repeat yourself |
+| **Instructions** (custom or project instructions) | Saved guidance for a project or task. Check when it applies |
 | **Project / workspace** | A place in a chat app that groups chats with shared instructions and files |
 | **Context** | Everything the AI can see right now: instructions, files, and the chat so far. It has a size limit |
 | **Context window** | The size limit on context. When a chat gets very long, early parts may drop out of view |
@@ -23,12 +23,15 @@ Plain-English meanings of the AI words used in this guide.
 | **Markdown** | A simple way to format plain text: `#` starts a heading, `-` starts a list item, `**bold**` makes bold text. The templates in this guide are written in it |
 | **Script** | A file of code (in Stata, R or Python) that does a task from start to finish and can be run again |
 | **Terminal** | A window where you type commands instead of clicking. Some coding agents run there |
-| **Git** | A program that records every change to your files, so you can see what changed and undo it |
+| **Git** | A program that records versions of tracked files when you commit changes |
 | **Repository (repo)** | A project folder tracked by Git, often kept on GitHub |
 | **Branch** | A separate line of changes in Git, so an AI's edits don't touch your main version until you accept them |
 | **Pull request (PR)** | A proposal to merge a branch's changes, where you review every change first |
 | **Replication package** | The data, code and instructions that let others reproduce a paper's results |
 | **Deep research** | A mode in some assistants that searches the web for a while and writes a cited report. Check every citation |
 | **Model training setting** | A setting that controls whether your chats may be used to improve the company's models |
+| **Task brief** | A short description of the job, inputs, output and limits |
+| **Commit** | A version you record with a message about what changed |
+| **Diff** | A comparison showing lines added and removed |
 
 For more on Git and GitHub, see [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners).
