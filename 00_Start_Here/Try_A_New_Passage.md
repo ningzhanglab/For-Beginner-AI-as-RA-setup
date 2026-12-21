@@ -35,6 +35,20 @@ The draft has two problems. No words support “too hard”. “Had left” comp
 
 </details>
 
+## One quick check
+
+Which sentence does the passage support?
+
+<!-- widget: quiz 2 -->
+- Most students quit because the readings were hard.
+- Attendance was 13 lower in week 8 than in week 1.
+- 22 of the 40 students who signed up left.
+
+<details>
+<summary>Show the answer</summary>
+<p>The second. 31 minus 18 is 13. The passage gives no reason, and it does not say who attended.</p>
+</details>
+
 ## If you are stuck
 
 Go back to [check each part](Quick_Start.md#check-each-part). Make a two column table: claim, words in the source. Delete claims with an empty second column.

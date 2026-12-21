@@ -259,3 +259,31 @@ body { overflow-wrap: anywhere; }
 @media (max-width: 720px) { .course-nav { display: flex; } }
 econ-reader .original-pages .course-nav { display: flex !important; }
 @media print { .course-nav, econ-reader .original-pages .course-nav { display: none !important; } }
+
+/* Lesson components, after the Econ101 lesson template */
+details.card { border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; margin: 0 0 18px; background: var(--card); font-size: 0.95rem; line-height: 1.55; clear: right; }
+details.card > summary { cursor: pointer; min-height: 44px; }
+details.card > summary b { display: block; font-size: 0.72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+details.card p { font-size: inherit; margin: 8px 0; }
+@media (min-width: 1024px) { .content details.card.side { float: right; width: 250px; margin: 0 0 16px 24px; } }
+.content h2 { clear: both; }
+.w-claim { font: inherit; text-align: left; background: none; border: 0; border-bottom: 2px dotted var(--accent); padding: 8px 0; color: inherit; cursor: pointer; }
+.w-claim[aria-pressed="true"] { border-bottom-style: solid; font-weight: 600; }
+.w-hit { background: var(--accent-soft); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.w-btn { font: inherit; min-height: 44px; min-width: 72px; margin: 0 8px 8px 0; padding: 6px 14px; border: 1px solid var(--muted); border-radius: 8px; background: var(--card); color: var(--ink); cursor: pointer; }
+.w-btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+.w-result { display: inline-block; font-weight: 600; }
+.w-result.w-no { font-weight: 400; font-style: italic; }
+.w-quiz { border: 0; padding: 0; margin: 0 0 12px; }
+.w-quiz label { display: flex; gap: 10px; align-items: center; min-height: 44px; padding: 6px 12px; margin: 6px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); cursor: pointer; }
+.w-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.w-builder { border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 16px 0 24px; }
+.w-builder label { display: block; font-weight: 600; margin-bottom: 10px; }
+.w-builder textarea { display: block; width: 100%; box-sizing: border-box; font: inherit; font-weight: 400; margin-top: 4px; padding: 8px 10px; border: 1px solid var(--muted); border-radius: 8px; background: var(--card); color: var(--ink); resize: vertical; }
+.w-builder pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.w-label { font-weight: 600; margin: 0 0 4px; }
+.w-hint { color: var(--muted); }
+@media print { .w-btn, .w-builder { display: none; } }
+/* The reading shell lays summaries out as flex rows; a card label sits above. */
+.content details.card > summary, econ-reader .original-pages .content details.card > summary { display: block !important; }
+.content .table-wrap { clear: both; }

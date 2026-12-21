@@ -17,6 +17,11 @@ Both lines are made up.
 
 Possible reasons include exclusions, missing values for one variable, a different wave, or an error. These two lines cannot tell you which.
 
+<details class="card side">
+<summary><b>Think first</b> 82 minus 79 is 3. Why not report that 3 were dropped?</summary>
+<p>The difference is arithmetic. “Dropped” is a reason, and no passage gives one.</p>
+</details>
+
 ## Hand over / keep
 
 | Hand over to the AI | Keep for yourself |
@@ -36,6 +41,16 @@ Otherwise write "reason not reported".
 ## Counterexample
 
 “The authors dropped 3 households” sounds reasonable. It is unsupported unless a passage says so. Subtraction gives a difference, not a reason.
+
+<!-- widget: quiz 3 -->
+- N = 79, because a table is more exact than the text.
+- About 80 households.
+- 82 interviewed, 79 in Table 1, reason not reported.
+
+<details>
+<summary>Which would you write? Show the answer</summary>
+<p>The third. It keeps both numbers and does not invent a reason.</p>
+</details>
 
 ## Record it
 

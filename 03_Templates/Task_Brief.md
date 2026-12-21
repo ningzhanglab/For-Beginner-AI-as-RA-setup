@@ -24,6 +24,18 @@ Don't:
 When finished, report: what you did, what you checked, and anything uncertain.
 ```
 
+## Build a short one
+
+Four lines are enough for a small task.
+
+<!-- widget: builder -->
+```text
+Question:
+Materials:
+Limits:
+Output:
+```
+
 ## What each field is for
 
 | Field | Question it answers |

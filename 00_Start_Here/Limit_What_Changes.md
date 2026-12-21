@@ -28,8 +28,9 @@ A **diff** shows lines before and after. A line starting with `-` was removed. A
 + Unemployment fell from 5.0% to 4.6%.
 ```
 
-**You asked for** the heading only. **You got** the heading and a changed number.
+**You asked for** the heading only. **You got** the heading and a changed number. Decide each line. The source note says 4.5%.
 
+<!-- widget: review -->
 | Changed line | Decision | Why |
 |---|---|---|
 | Heading | Keep | You asked for it. |
@@ -50,6 +51,11 @@ Your note says `Sample: 2007, 142 countries.` You ask for a clearer title. The r
 **Reference answer.** Reject the year change. The count stayed the same, but the sample is different.
 
 ## Understand why
+
+<details class="card side">
+<summary><b>Think first</b> Does a matching row count prove nothing changed?</summary>
+<p>No. A value, a year or a label can change while the count stays the same.</p>
+</details>
 
 An assistant may rewrite more than the part you named. Matching counts or a tidy layout do not show that the content is unchanged. Only a line by line comparison does.
 

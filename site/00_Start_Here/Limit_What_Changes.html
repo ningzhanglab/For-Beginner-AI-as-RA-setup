@@ -7,6 +7,7 @@
 <meta name="description" content="Goal: ask for one edit, then prove that nothing else changed. You can read this page without any tool.">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/widgets.js" defer></script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body class="doc guide">
@@ -75,7 +76,8 @@ After the change, list every line you changed, before and after.
 - Unemployment fell from 5.0% to 4.5%.
 + Unemployment fell from 5.0% to 4.6%.
 </code></pre></div>
-<p><strong>You asked for</strong> the heading only. <strong>You got</strong> the heading and a changed number.</p>
+<p><strong>You asked for</strong> the heading only. <strong>You got</strong> the heading and a changed number. Decide each line. The source note says 4.5%.</p>
+<span class="w-mark" data-widget="review" hidden></span>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -108,6 +110,11 @@ After the change, list every line you changed, before and after.
 <p>Your note says <code>Sample: 2007, 142 countries.</code> You ask for a clearer title. The reply also says <code>Sample: 2002, 142 countries.</code> What do you reject?</p>
 <p><strong>Reference answer.</strong> Reject the year change. The count stayed the same, but the sample is different.</p>
 <h2 id="understand-why">Understand why</h2>
+<details class="card side">
+<summary><b>Think first</b> Does a matching row count prove nothing changed?</summary>
+<p>No. A value, a year or a label can change while the count stays the same.</p>
+</details>
+
 <p>An assistant may rewrite more than the part you named. Matching counts or a tidy layout do not show that the content is unchanged. Only a line by line comparison does.</p>
 <p>For files under version control, see <a href="../01_Setup_Guides/Set_Up_A_Coding_Agent.html#where-did-the-edit-go">where did the edit go?</a></p>
 <p><strong>Next:</strong> <a href="Try_A_New_Passage.html">Try a new passage on your own</a></p>

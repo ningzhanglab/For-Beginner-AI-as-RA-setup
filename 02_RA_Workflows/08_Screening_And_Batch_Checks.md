@@ -37,6 +37,11 @@ rows.
 
 ## Count before you trust
 
+<details class="card side">
+<summary><b>Side path</b> Why check the excluded items?</summary>
+<p>You will read the included studies later, so wrong inclusions tend to surface. A wrongly excluded study may never be seen again.</p>
+</details>
+
 1. Rows out equals rows in, and every id appears once.
 2. Compare its labels with your comparison set. List every disagreement.
 3. For each one, decide: the assistant is wrong, you are wrong, or the rule is unclear.

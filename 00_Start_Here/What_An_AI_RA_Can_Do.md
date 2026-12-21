@@ -16,6 +16,11 @@ A request to ignore a file is an instruction. Limit actual access separately. Wi
 
 ### Paste, upload or give access?
 
+<details class="card side">
+<summary><b>Common mistake</b> “I mentioned the file, so it has read it.”</summary>
+<p>A file name is only text. Ask for a sentence you can compare with your copy.</p>
+</details>
+
 | What you did | What the assistant can use | Before you do it |
 |---|---|---|
 | Pasted text | Only the words you pasted | Read what you paste. Remove names and secrets |

@@ -7,6 +7,7 @@
 <meta name="description" content="Quick Start. You will check one AI sentence against the text it was given. Then you will keep a four-line task brief. You need no account and no files.">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/widgets.js" defer></script>
 <script src="../assets/site.js" defer></script>
 </head>
 <body class="doc guide">
@@ -63,12 +64,18 @@
 <h2 id="read-the-source">Read the source</h2>
 <p>This passage is made up for practice.</p>
 <blockquote>
-<p>“Of the 80 invited students, 52 completed the survey. We did not collect employment information.”</p>
+<p>“<span data-e="a">Of the 80 invited students, 52 completed the survey.</span> <span data-e="b">We did not collect employment information.</span>”</p>
 </blockquote>
 <h2 id="see-a-vague-request">See a vague request</h2>
 <p><strong>You ask</strong> · “What does this tell us about students?”</p>
 <p><strong>Draft answer</strong> (simulated) · “Most employed students completed the survey.”</p>
 <h2 id="check-each-part">Check each part</h2>
+<details class="card side">
+<summary><b>Think first</b> Which two words in the draft need proof?</summary>
+<p>“Most” and “employed”. One is a count you can check. The other is a fact about people.</p>
+</details>
+
+<p>On the website, select a claim to mark the words behind it.</p>
 <p>Find the words in the source that support each part of the sentence. No words means no support.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -80,18 +87,23 @@
 </thead>
 <tbody>
 <tr>
-<td>Most completed the survey</td>
+<td><span data-claim="a">Most completed the survey</span></td>
 <td>“Of the 80 invited students, 52 completed the survey.”</td>
 <td>Supported for invited students. 52 of 80 is 65 percent.</td>
 </tr>
 <tr>
-<td>They were employed students</td>
+<td><span data-claim="b">They were employed students</span></td>
 <td>“We did not collect employment information.”</td>
 <td>No support. Remove “employed”.</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="ask-again-with-limits">Ask again, with limits</h2>
+<details class="card side">
+<summary><b>Common mistake</b> “It sounded confident, so it read it somewhere.”</summary>
+<p>Fluent wording is not a source. Look for the words. If you cannot find them, you do not have them.</p>
+</details>
+
 <div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>Use only the passage below. Quote the words supporting each claim.
 If the passage is silent, write &quot;not reported&quot;. Do not infer
 employment status.
@@ -105,6 +117,8 @@ collect employment information.&quot;
 <p><strong>One possible answer.</strong> “52 of 80 invited students completed the survey.” Open question: “Did the 28 who did not complete it differ from the 52?” Your words can differ. Each claim needs words in the source.</p>
 <h2 id="keep-your-brief">Keep your brief</h2>
 <p>A <strong>task brief</strong> is a short note that says what work you need. Copy these four lines into a new document. Save it, close it and open it again.</p>
+<span class="w-mark" data-widget="builder" hidden></span>
+
 <div class="code text"><div class="code-bar"><span>Text</span><button type="button" class="copy" hidden>Copy</button></div><pre><code>Question: What does this passage say about who completed the survey?
 Materials: Only the passage.
 Limits: Do not infer anything about employment.

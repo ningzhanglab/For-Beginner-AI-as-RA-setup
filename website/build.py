@@ -242,6 +242,9 @@ def postprocess(body):
                 f'<pre><code>')
     body = re.sub(r'<pre><code(?: class="language-([\w-]+)")?>', code, body)
     body = body.replace("</code></pre>", "</code></pre></div>")
+    # Component markers: a comment on GitHub, a hook for assets/widgets.js here
+    body = re.sub(r"<!-- widget: ([a-z]+)(?: (\d+))? -->",
+                  lambda m: f'<span class="w-mark" data-widget="{m.group(1)}{"-" + m.group(2) if m.group(2) else ""}" hidden></span>', body)
     # Task lists
     body = re.sub(r"<li>\[ \]\s*", '<li class="task"><label><input type="checkbox"> ', body)
     body = re.sub(r'(<li class="task"><label>.*?)</li>', r"\1</label></li>", body, flags=re.S)
