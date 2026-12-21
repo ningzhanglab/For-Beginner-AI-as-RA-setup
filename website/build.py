@@ -55,9 +55,9 @@ STARTERS = (".txt", ".csv")
 GUIDE = [
     ("", [("README.md", "Home")]),
     ("Getting Started", [
+        ("00_Start_Here/README.md", "Six short steps"),
         ("00_Start_Here/Learn.md", "Learn: choose a path"),
         ("00_Start_Here/Quick_Start.md", "Quick start"),
-        ("00_Start_Here/README.md", "Six short steps"),
         ("00_Start_Here/First_Conversation.md", "Your first conversation"),
         ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What an AI RA can and can't do"),
         ("00_Start_Here/Ground_Rules.md", "Ground rules"),

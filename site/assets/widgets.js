@@ -160,3 +160,14 @@
     opened = [];
   });
 })();
+
+// The reading shell adds a second Previous/Next bar. It is wider than the text
+// and lists pages alphabetically, so keep only the page's own bar, which follows
+// the course order. The shell is generated elsewhere; don't edit it here.
+addEventListener('load', function () {
+  var shell = document.querySelector('econ-reader');
+  if (!shell || !shell.shadowRoot || !document.querySelector('.original-pages .pager a, main .pager a')) return;
+  var style = document.createElement('style');
+  style.textContent = '.pager { display: none !important; }';
+  shell.shadowRoot.append(style);
+});
