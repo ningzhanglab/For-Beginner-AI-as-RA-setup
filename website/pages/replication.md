@@ -4,8 +4,8 @@ lede: Replicating a published table is the best way to learn a literature's meth
 minutes: 20
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 **Goal:** reproduce one main table of a published paper from its replication package, and document every difference honestly.

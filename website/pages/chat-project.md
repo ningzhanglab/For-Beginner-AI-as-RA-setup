@@ -4,8 +4,8 @@ lede: A project is the AI's desk for one piece of research: standing instruction
 minutes: 25
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 [Check permissions and settings](privacy.html) first. Keep a local copy of the [full instructions](../03_Templates/RA_Project_Instructions.html). The example below illustrates one adaptation.
@@ -62,7 +62,7 @@ My advisor expects [e.g. a 20-page draft by May].
 - Answer from the files in this project when the question is about
   them, and give page numbers. If it isn't there, say "not in the files".
 - Never invent references, quotes, numbers, variable names or
-  package functions. Mark anything you're unsure of as UNSURE.
+  package functions. Mark anything you're unsure of as UNVERIFIED.
 - Never list references from memory. Work only from lists I provide.
 - When you make an assumption, say so in one line.
 - If my request is ambiguous, ask one clarifying question first.

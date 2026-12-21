@@ -1,6 +1,6 @@
 # Ground Rules
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
 Three rules keep AI work useful and keep you out of trouble. Put them in every project's instructions ([template](../03_Templates/RA_Project_Instructions.md)).
 
@@ -15,6 +15,8 @@ Three rules keep AI work useful and keep you out of trouble. Put them in every p
 **Another field** · “How has unpredictable scheduling made your life more stressful?” assumes both unpredictability and stress. Try “Can you describe how your work schedule affects your daily life?” Decide whether that still addresses your interview topic. These questions are fictional.
 
 [Check one answer with Mia](Check_One_Answer.md) or [write a longer brief](../03_Templates/Task_Brief.md).
+
+<a id="rule-1-verify-before-you-use"></a>
 
 ## 1. Verify before you use
 
@@ -31,6 +33,8 @@ You are responsible for everything you submit, whoever drafted it. The American 
 
 Use the [Verification checklist](../03_Templates/Verification_Checklist.md) for anything that goes into a paper, problem set or application.
 
+<a id="rule-2-protect-data-and-people"></a>
+
 ## 2. Protect data and people
 
 Before you paste or upload anything, ask: **am I allowed to share this with this company?**
@@ -39,6 +43,8 @@ Before you paste or upload anything, ask: **am I allowed to share this with this
 - **Don't share** unpublished work of others (a referee report you are writing, a coauthor's draft) without their permission.
 - **Check your settings.** Many consumer AI apps let you choose whether your chats are used to improve their models. Your university may also offer an approved version with stronger protections. See [Privacy and data](../01_Setup_Guides/Privacy_And_Data.md).
 - **For practice** use invented material. For real work check the licence, permissions, service and settings first.
+
+<a id="rule-3-disclose-honestly"></a>
 
 ## 3. Disclose honestly
 

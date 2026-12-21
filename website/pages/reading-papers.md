@@ -4,8 +4,8 @@ lede: AI is an excellent reading companion: it explains notation, unpacks identi
 minutes: 15
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 **Goal:** understand a paper well enough to explain its question, design, main result and weaknesses to your advisor, in less time than reading alone.

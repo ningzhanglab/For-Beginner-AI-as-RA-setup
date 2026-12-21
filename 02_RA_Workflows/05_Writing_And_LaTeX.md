@@ -1,6 +1,6 @@
 # 05 Writing and LaTeX
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
 **Mia's goal:** turn her notes and results into a clear 3-page research proposal in LaTeX, in her own voice, with every number and citation correct.
 

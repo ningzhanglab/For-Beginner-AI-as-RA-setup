@@ -40,6 +40,7 @@ language: [R / Stata / Python]. Paper: paper/main.tex.
   with code.
 - After any change to data code, report row counts before and after each step.
 - Never invent references. Citations come from paper/references.bib only.
+- Never install software or packages without asking.
 
 ## Done means
 - The changed scripts run from a fresh session without errors.

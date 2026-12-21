@@ -35,6 +35,8 @@ Interview recordings, transcripts and open-ended survey answers often identify p
 **Possible code** · Short notice. The quote supports timing. It tells us nothing yet about stress. Keep the original words alongside the code.
 :::
 
+[See the same idea with line numbers, coding rules and a start file](../03_Templates/Example_Interview_Coding.html).
+
 ## Building a codebook
 
 ::: step Draft codes from your question and a few examples

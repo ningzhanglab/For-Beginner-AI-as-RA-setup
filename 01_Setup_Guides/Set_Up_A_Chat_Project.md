@@ -1,6 +1,6 @@
 # Set Up a Chat Project
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](Privacy_And_Data.md)
 
 For one question, a chat may be enough. Before adding anything, [check settings and sharing permissions](Privacy_And_Data.md). Keep your own copy of decisions.
 

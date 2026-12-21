@@ -242,3 +242,20 @@ body { overflow-wrap: anywhere; }
   .sidebar-nav a { font-size: 1rem; }
   .sidebar { min-width: 0; }
 }
+
+/* Course search */
+.finder { margin: 8px 0 16px; }
+.finder label { display: block; font-weight: 600; margin-bottom: 6px; }
+.finder input { width: 100%; box-sizing: border-box; font: inherit; min-height: 44px; padding: 8px 12px; border: 1px solid var(--muted); border-radius: 8px; background: var(--card); color: var(--ink); }
+.finder-results li, .finder-all li { margin-bottom: 10px; overflow-wrap: anywhere; }
+.finder-results span, .finder-all span { display: block; color: var(--muted); }
+.content details > summary { cursor: pointer; }
+.content pre { overflow-x: auto; }
+@media print { .finder, .finder-all { display: none; } }
+
+/* Five course entries. The reading shell and narrow screens hide the header. */
+.course-nav { display: none; flex-wrap: wrap; gap: 0 18px; margin: 0 0 16px; }
+.course-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 720px) { .course-nav { display: flex; } }
+econ-reader .original-pages .course-nav { display: flex !important; }
+@media print { .course-nav, econ-reader .original-pages .course-nav { display: none !important; } }

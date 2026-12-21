@@ -4,7 +4,9 @@ For one question, [read the sample chat](../00_Start_Here/First_Conversation.md)
 
 You don't need every tool. Most RA work needs one chat assistant. Add the others when a task calls for them.
 
-*Last checked: December 2026. Products change names and features often; the official help pages linked below are the final word.*
+*Product transitions and project features last checked 21 December 2026. Products change names and features often; the official help pages linked below are the final word.*
+
+<a id="how-to-choose"></a>
 
 ## The four kinds of tool
 
@@ -23,9 +25,11 @@ Pick **one** to start. All three below can hold standing instructions and files 
 |---|---|---|
 | ChatGPT (OpenAI) | **Projects**: a set of chats with shared instructions and files | [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) |
 | Claude (Anthropic) | **Projects**: project instructions plus "project knowledge" files | [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects) |
-| Gemini (Google) | **Skills**: reusable instructions and files. For personal Google accounts, Gems became skills on November 17, 2026; Workspace accounts move in 2027 | [Transition from Gems to skills](https://support.google.com/gemini/answer/18560919) |
+| Gemini (Google) | **Skills**: reusable instructions and files. Personal accounts have moved from Gems to skills. Some Workspace accounts move in 2027 | [Transition from Gems to skills](https://support.google.com/gemini/answer/18560919) |
 
-**Note on retired features:** OpenAI scheduled custom GPTs to stop running on December 11, 2026, with plugins as the replacement ([OpenAI's FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). If an older tutorial tells you to "make a custom GPT" or "make a Gem", use a project or skill instead.
+<a id="recent-changes-that-make-old-tutorials-wrong"></a>
+
+**If an old tutorial says "make a custom GPT" or "make a Gem":** use a project or skill instead. OpenAI retired custom GPTs for standard accounts on December 11, 2026; some Enterprise and FedRAMP workspaces with an exception keep them until February 28, 2027 ([OpenAI's FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). Google removed Gems from personal accounts on December 17, 2026; Workspace business accounts move in March 2027 and education accounts in June 2027 ([Google's page](https://support.google.com/gemini/answer/18560919)).
 
 **How to choose:** use the one your university licenses, if any (it often has better data protections; see [Privacy and data](Privacy_And_Data.md)). Otherwise use the one you already like. The habits in this guide work the same in all of them.
 
@@ -51,6 +55,8 @@ Keep what you find in a reference manager such as [Zotero](https://www.zotero.or
 
 Some chat assistants also offer a web search or "deep research" mode that writes a cited report. Treat it as a starting list: open and check every citation.
 
+Economics and social science also use [SSRN](https://www.ssrn.com/) for working papers, and your library's field indexes (for example EconLit, Sociological Abstracts or PsycINFO).
+
 ## 4. Coding agent
 
 A coding agent works inside a project folder: it reads your files, edits code, runs it and reports back. Common ones (late 2026):
@@ -72,3 +78,9 @@ All four can read an [AGENTS.md](https://agents.md/) file with your project's ru
 | When you start a literature review | Add a scholarly database and Zotero |
 | When you have a pile of PDFs to read closely | Add a source-grounded notebook, or upload them to your project |
 | When you start writing code for a paper | Add a coding agent, on a branch, with an AGENTS.md file |
+
+<a id="what-about-specialized-ai-for-research-apps"></a>
+
+## Specialized research apps
+
+Before you use one, ask: Where do my files go, and are they used for training? Does it show sources I can check? Is it allowed for my data, course or journal? If the answers are unclear, keep to your main assistant and a real database.

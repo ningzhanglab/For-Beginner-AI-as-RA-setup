@@ -1,6 +1,8 @@
 # 02 Data Cleaning
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
+
+**Which language?** Mia knows some Stata. This page shows R. The [step-by-step page](../website/pages/data-and-code.md) shows the same work in Stata. Use the one you can run.
 
 **Mia's goal:** one clean county-year panel (2010 to 2019) built from three raw public files: county employment counts, state minimum wage histories, and county population. Every step scripted, every dropped row explained.
 
@@ -31,6 +33,8 @@ missing values). Ask me questions about anything ambiguous.
 
 Answer its questions. Record the answers in `decisions.md`.
 
+**Practice files** (fictional, tiny): [county employment](examples/qcew_county.csv), [state minimum wage](examples/state_minwage.csv) and [county population](examples/county_pop.csv). One county code has lost its leading zero. Find it before you merge: 3 counties over 2 years should give 6 rows, and a careless merge gives 4.
+
 ## Step 2: Ask for a script, not a cleaned file
 
 ```text
@@ -51,7 +55,7 @@ Asking for a script, not a finished file, means every choice is visible and reru
 Run the script from a fresh session. Paste the printed row counts back if something looks off:
 
 ```text
-After the merge with state_minwage, rows went from 31,420 to 30,980.
+After the merge with state_minwage, rows went from 18,200 to 17,760.
 Which 440 rows were lost, and why? Write code to list them.
 ```
 
@@ -75,7 +79,7 @@ every sample restriction with the number of rows it removed.
 Use only what the script and codebook say.
 ```
 
-**Read the result** · In this fictional example 31,420 rows go into a merge and 30,980 come out. The difference is 440. Check unmatched keys and duplicates before interpreting that difference as 440 lost observations. In *Reading Python for Research*, compare the selected year with the chart title. Matching row counts alone cannot confirm the year.
+**Read the result** · In this fictional example 18,200 rows go into a merge and 17,760 come out. The difference is 440. Check unmatched keys and duplicates before interpreting that difference as 440 lost observations. In *Reading Python for Research*, compare the selected year with the chart title. Matching row counts alone cannot confirm the year.
 
 ## Check
 

@@ -21,8 +21,17 @@ Order and menu titles come from GUIDE and PAGES below. Custom blocks
     :::                     closes the block
 
 Fenced code blocks marked ```prompt get a "Prompt" label and a Copy button.
+
+A walkthrough can reuse guide text, so each explanation has one source:
+
+    {{page:path/in/repo.md}}    the whole guide page, without its title
+    {{block:path/in/repo.md}}   the first fenced block of that page
+
+econ101.catalog.json lists lessons, topics, reference and error entries. The
+build checks every address in it and makes the site's search index from it.
 """
 import html
+import json
 import os
 import re
 import shutil
@@ -34,18 +43,29 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 OUT = REPO / "site"
 SITE_NAME = "AI as Your Research Assistant"
-LAST_CHECKED = "18 December 2026"
+LAST_CHECKED = "21 December 2026"
+CATALOG = REPO / "econ101.catalog.json"
+# Checklist text and position before checkbox keys existed, so saved ticks move
+# to the same item and never to a different one.
+LEGACY_CHECKS = json.loads((ROOT / "legacy_checks.json").read_text(encoding="utf-8"))
+GUIDE_DIRS = ("00_Start_Here", "01_Setup_Guides", "02_RA_Workflows", "03_Templates")
+STARTERS = (".txt", ".csv")
 
 # The guide: (section, [(Markdown file in the repo, menu title)])
 GUIDE = [
     ("", [("README.md", "Home")]),
     ("Getting Started", [
+        ("00_Start_Here/Learn.md", "Learn: choose a path"),
+        ("00_Start_Here/Quick_Start.md", "Quick start"),
         ("00_Start_Here/README.md", "Six short steps"),
         ("00_Start_Here/First_Conversation.md", "Your first conversation"),
         ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What an AI RA can and can't do"),
         ("00_Start_Here/Ground_Rules.md", "Ground rules"),
         ("00_Start_Here/Check_One_Answer.md", "Check one answer"),
         ("00_Start_Here/First_Task_In_15_Minutes.md", "Your first task in 15 minutes"),
+        ("00_Start_Here/Limit_What_Changes.md", "Only change what I asked"),
+        ("00_Start_Here/Try_A_New_Passage.md", "Try a new passage"),
+        ("00_Start_Here/Topics.md", "Topics A to Z"),
         ("00_Start_Here/Troubleshooting.md", "Troubleshooting"),
         ("00_Start_Here/Glossary.md", "Glossary"),
     ]),
@@ -57,20 +77,33 @@ GUIDE = [
         ("01_Setup_Guides/Privacy_And_Data.md", "Privacy and data"),
     ]),
     ("Go Deeper", [
-        ("02_RA_Workflows/README.md", "Five chapters"),
+        ("02_RA_Workflows/README.md", "Research tasks"),
         ("02_RA_Workflows/01_Literature_Review.md", "Literature review"),
         ("02_RA_Workflows/02_Data_Cleaning.md", "Data cleaning"),
         ("02_RA_Workflows/03_Replication.md", "Replication (uses code)"),
         ("02_RA_Workflows/04_Coding_Stata_R_Python.md", "Coding in Stata, R and Python"),
         ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Writing and LaTeX"),
+        ("02_RA_Workflows/06_Multiple_Files.md", "Work with several files"),
+        ("02_RA_Workflows/07_Conflicting_Sources.md", "Two passages disagree"),
+        ("02_RA_Workflows/08_Screening_And_Batch_Checks.md", "Screen and check a sample"),
+        ("02_RA_Workflows/09_Recovering_A_Task.md", "Recover a task"),
     ]),
     ("Resources", [
+        ("03_Templates/Reference.md", "Reference and search"),
+        ("03_Templates/Cheat_Sheet.md", "Cheat sheet"),
+        ("03_Templates/Examples.md", "Examples"),
+        ("03_Templates/Example_Task_Brief.md", "Example: task brief"),
+        ("03_Templates/Example_Evidence_Table.md", "Example: evidence table"),
+        ("03_Templates/Example_Research_Record.md", "Example: research record"),
+        ("03_Templates/Example_Interview_Coding.md", "Example: interview coding"),
+        ("03_Templates/Example_Project_Instructions.md", "Example: project instructions"),
         ("03_Templates/README.md", "Help and templates"),
         ("03_Templates/RA_Project_Instructions.md", "RA project instructions"),
         ("03_Templates/AGENTS_Template.md", "AGENTS.md template (optional)"),
         ("03_Templates/Task_Brief.md", "Task brief"),
         ("03_Templates/Prompt_Library.md", "Prompt library"),
         ("03_Templates/Verification_Checklist.md", "Verification checklist"),
+        ("03_Templates/Decision_Log.md", "Decision log"),
         ("03_Templates/AI_Use_Log.md", "AI use log"),
     ]),
 ]
@@ -219,6 +252,42 @@ def postprocess(body):
     return body
 
 
+def plain(fragment):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+
+
+def key_checkboxes(body, current):
+    """Give each checkbox a key from its words; note its old position."""
+    old = [" ".join(x.split()) for x in LEGACY_CHECKS.get(current, [])]
+    seen = {}
+
+    def sub(m):
+        words = " ".join(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).split())
+        key = slugify(words)[:80]
+        seen[key] = seen.get(key, 0) + 1
+        if seen[key] > 1:
+            key += f"-{seen[key]}"
+        was = f' data-old="{old.index(words)}"' if words in old else ""
+        return (f'<li class="task"><label><input type="checkbox" data-key="{key}"{was}> '
+                f'{m.group(1)}</label></li>')
+    return re.sub(r'<li class="task"><label><input type="checkbox"> (.*?)</label></li>', sub, body, flags=re.S)
+
+
+def guide_body(src, current, known):
+    """One guide page as HTML, without its title, linked for page `current`."""
+    text = (REPO / src).read_text(encoding="utf-8")
+    text = re.sub(r"\A\s*#\s+.+\n", "", text)
+    return fix_guide_links(postprocess(render(text)), src, current, known)
+
+
+def first_block(src):
+    text = (REPO / src).read_text(encoding="utf-8")
+    m = re.search(r"^```[^\n]*\n.*?^```[ \t]*$", text, re.S | re.M)
+    if not m:
+        raise ValueError(f"No fenced block in {src}")
+    return m.group(0)
+
+
 def read_page(slug):
     raw = (ROOT / "pages" / f"{slug}.md").read_text(encoding="utf-8")
     head, _, body = raw.partition("\n---\n")
@@ -231,6 +300,7 @@ def read_page(slug):
         lesson = (REPO / "00_Start_Here/Check_One_Answer.md").read_text(encoding="utf-8")
         example = lesson.split("\n\n", 1)[1].split("\n\nYou can stop", 1)[0]
         body = body.replace("{{mia_check}}", example)
+    body = re.sub(r"\{\{block:([^}]+)\}\}", lambda m: first_block(m.group(1)), body)
     return meta, body
 
 
@@ -318,6 +388,13 @@ def fix_guide_links(body, src, current, known):
             if any(slug == name for _, name, _ in walk_pages()):
                 new = rel(walk_path(slug), current) + (f"#{frag}" if frag else "")
                 return f'<a href="{new}"{attrs}>{text}</a>'
+        if (target.startswith(GUIDE_DIRS) and target.endswith(STARTERS)
+                and (REPO / target).is_file()):
+            return f'<a href="{rel(target, current)}" download{attrs}>{text}</a>'
+        if target.startswith("website/pages/") and target.endswith(".html"):
+            slug = Path(target).stem
+            new = rel(walk_path(slug), current) + (f"#{frag}" if frag else "")
+            return f'<a href="{new}"{attrs}>{text}</a>'
         if target in known:
             new = rel(out_path(target), current) + (f"#{frag}" if frag else "")
             return f'<a href="{new}"{attrs}>{text}</a>'
@@ -326,6 +403,8 @@ def fix_guide_links(body, src, current, known):
 
 
 def first_paragraph(body):
+    # Not a quoted passage or the sharing reminder: the reading shell lifts this text
+    body = re.sub(r"<blockquote>.*?</blockquote>|<p><strong>Before you share</strong>.*?</p>", "", body, flags=re.S)
     m = re.search(r"<p>(.*?)</p>", body, re.S)
     text = re.sub(r"<[^>]+>", "", m.group(1)) if m else ""
     text = html.unescape(" ".join(text.split()))
@@ -445,15 +524,15 @@ def fill(current, title, doc_title, description, kicker, lede, page_class, body,
         # The short sample stays readable as a blockquote on GitHub.
         intro, sample = body.split("<blockquote>", 1)
         example, rest = sample.split("</blockquote>", 1)
-        intro = intro.replace('<a href="00_Start_Here/First_Conversation.html"',
-                              '<a class="primary" href="00_Start_Here/First_Conversation.html"')
+        intro = intro.replace('<a href="00_Start_Here/Learn.html"',
+                              '<a class="primary" href="00_Start_Here/Learn.html"')
         hero = (f'<section class="hero"><div><p class="eyebrow">Ning Zhang Lab</p>'
                 f'<h1>{title}</h1>{intro}</div><blockquote>{example}</blockquote></section>')
         paths, resources = rest.split('<h2 id="resources">', 1)
         paths = paths.replace('<h2 id="go-deeper">', '</div><div><h2 id="go-deeper">')
         body = hero + '<div class="routes"><div>' + paths + '</div></div><h2 id="resources">' + resources
         prev_link = ""
-        next_link = '<a class="next" href="00_Start_Here/First_Conversation.html"><span>Start</span>See a first conversation</a>'
+        next_link = '<a class="next" href="00_Start_Here/Learn.html"><span>Start</span>Choose a path</a>'
     if current == "00_Start_Here/Ground_Rules.html":
         prev_link = '<a class="prev" href="What_An_AI_RA_Can_Do.html#what-can-ai-actually-see"><span>Previous</span>What AI can see</a>'
     if current == "00_Start_Here/First_Task_In_15_Minutes.html":
@@ -500,6 +579,97 @@ def write(current, page):
     dest.write_text(page, encoding="utf-8")
 
 
+SEARCH_PAGE = "03_Templates/Reference.md"
+
+
+def search_panel(current):
+    """Search box plus the full list, which is readable without JavaScript."""
+    items = json.loads(CATALOG.read_text(encoding="utf-8"))["items"]
+    rows = []
+    for x in items:
+        path, _, frag = x["path"].partition("#")
+        href = rel(path, current) + (f"#{frag}" if frag else "")
+        rows.append(f'<li><a href="{href}">{html.escape(x["title"])}</a> '
+                    f'<span>{html.escape(x["summary"])}</span></li>')
+    return (f'<div class="finder" data-root="{root_of(current)}">'
+            '<div class="finder-form" hidden><label for="finder-q">Search this course</label>'
+            '<input id="finder-q" type="search" autocomplete="off" '
+            'placeholder="Try: made up a citation"></div>'
+            '<p class="finder-status" role="status"></p>'
+            '<ol class="finder-results" hidden></ol></div>'
+            f'<details class="finder-all"><summary>All {len(items)} entries</summary>'
+            f'<ul>{"".join(rows)}</ul></details>'
+            f'<script src="{root_of(current)}assets/search-index.js" defer></script>')
+
+
+def page_ids(path, cache={}):
+    if path not in cache:
+        cache[path] = re.findall(r'\bid="([^"]+)"', (OUT / path).read_text(encoding="utf-8"))
+    return cache[path]
+
+
+def check_catalog():
+    """Stop the build if the catalog points at something that is not there."""
+    data = json.loads(CATALOG.read_text(encoding="utf-8"))
+    ids = [x["id"] for x in data["items"]]
+    routes = [x["path"] for x in data["items"]] + [r for x in data["items"] for r in x["legacy"]]
+    for label, values in (("id", ids), ("address", routes)):
+        twice = sorted({v for v in values if values.count(v) > 1})
+        if twice:
+            raise ValueError(f"Catalog {label} used twice: {twice}")
+    by_id = {x["id"]: x for x in data["items"]}
+    for x in data["items"]:
+        path, _, frag = x["path"].partition("#")
+        if not (OUT / path).is_file():
+            raise ValueError(f"Catalog {x['id']}: no page {path}")
+        if frag and page_ids(path).count(frag) != 1:
+            raise ValueError(f"Catalog {x['id']}: anchor #{frag} missing or repeated in {path}")
+        for ref in x["requires"] + x["related"]:
+            if ref not in by_id or ref == x["id"]:
+                raise ValueError(f"Catalog {x['id']}: bad reference {ref}")
+    for name, path_ids in data["paths"].items():
+        if not path_ids or any(i not in by_id for i in path_ids):
+            raise ValueError(f"Catalog path {name} is empty or names an unknown entry")
+
+    def visit(item, stack):
+        if item in stack:
+            raise ValueError(f"Catalog prerequisites loop at {item}")
+        for other in by_id[item]["requires"]:
+            visit(other, stack | {item})
+    for item in ids:
+        visit(item, frozenset())
+    return data
+
+
+def write_search_index(catalog):
+    """Entries first, then each page section for full-text matches."""
+    # Walkthroughs that only show guide text would repeat every match
+    mirrors = {walk_path(f.stem) for f in (ROOT / "pages").glob("*.md")
+               if "{{page:" in f.read_text(encoding="utf-8")}
+    pages = []
+    for f in sorted(OUT.rglob("*.html")):
+        path = f.relative_to(OUT).as_posix()
+        text = f.read_text(encoding="utf-8")
+        if path == "404.html" or path in mirrors:
+            continue
+        title = plain(re.search(r"<h1>(.*?)</h1>", text, re.S).group(1))
+        body = text.split('<div class="content">', 1)[1].split('<nav class="pager"', 1)[0]
+        body = re.sub(r'<(script|details class="finder-all")\b.*?</(script|details)>', " ", body, flags=re.S)
+        anchor, heading = "", ""
+        for part in re.split(r'(<h[23] id="[^"]+">.*?</h[23]>)', body, flags=re.S):
+            m = re.match(r'<h[23] id="([^"]+)">(.*?)</h[23]>', part, re.S)
+            if m:
+                anchor, heading = m.group(1), plain(m.group(2))
+            words = plain(part)
+            if words:
+                pages.append({"p": path + (f"#{anchor}" if anchor else ""),
+                              "t": title, "h": heading, "x": words})
+    entries = [{k: x[k] for k in ("title", "path", "summary", "aliases", "literals", "topics")}
+               for x in catalog["items"]]
+    data = json.dumps({"entries": entries, "sections": pages}, ensure_ascii=False, separators=(",", ":"))
+    (OUT / "assets" / "search-index.js").write_text(f"window.AIRRA_SEARCH={data};\n", encoding="utf-8")
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -523,6 +693,9 @@ def build():
             body = add_glossary_ids(body)
         else:
             body = link_terms(body, current)
+        body = key_checkboxes(body, current)
+        if src == SEARCH_PAGE:
+            body = body.replace('<h2 id="look-it-up">', search_panel(current) + '<h2 id="look-it-up">')
         prev_link, next_link = pager(gpages, n, current, out_path)
         if n == len(gpages) - 1:
             next_link = (f'<a class="next" href="{rel(walk_path("index"), current)}">'
@@ -536,7 +709,13 @@ def build():
     for n, (sec, slug, short) in enumerate(wpages):
         current = walk_path(slug)
         meta, src = read_page(slug)
-        body = link_terms(postprocess(render(src)), current)
+        body = postprocess(render(src))
+
+        def include(m):
+            return guide_body(m.group(1), current, known)
+        body = re.sub(r"<p>\{\{page:([^}]+)\}\}</p>", include, body)
+        body = add_glossary_ids(body) if slug == "glossary" else link_terms(body, current)
+        body = key_checkboxes(body, current)
         prev_link, next_link = pager(wpages, n, current, walk_path)
         info = [WALK_SECTION] + ([sec] if sec else [])
         if meta.get("minutes"):
@@ -552,6 +731,17 @@ def build():
                 '<a class="next" href="/index.html"><span>Go to</span>Home</a>')
     page = re.sub(r'(href|src)="(?!https?:|/|#)([^"]+)"', r'\1="/\2"', page)
     write("404.html", page)
+    # 4. Starting files, the catalog and the search index
+    for folder in GUIDE_DIRS:
+        for f in sorted((REPO / folder).rglob("*")):
+            if f.suffix in STARTERS:
+                dest = OUT / f.relative_to(REPO)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(f, dest)
+    catalog = check_catalog()
+    shutil.copy(CATALOG, OUT / CATALOG.name)
+    write_search_index(catalog)
+
     print(f"Built {len(gpages)} guide pages and {len(wpages)} walkthrough pages into {OUT}")
 
 

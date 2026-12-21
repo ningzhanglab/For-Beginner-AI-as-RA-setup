@@ -1,6 +1,6 @@
 # Go Deeper
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
 Read in order or jump to a task. You can browse every example. For the first chapter you only need to understand the [first conversation](../00_Start_Here/First_Conversation.md). On GitHub, download a copy and open `site/index.html` for the linked HTML walkthroughs. The numbered guides and linked walkthrough sources below also work as text.
 
@@ -34,6 +34,10 @@ Start with your own paragraph. [Edit and format](05_Writing_And_LaTeX.md), [veri
 
 Explore [teaching and TA work](../website/pages/teaching.md). Finish with [Mia’s week and Jordan’s interviews](../website/pages/worked-example.md). [Return to the first brief](../00_Start_Here/First_Conversation.md#keep-your-brief).
 
+## Harder problems
+
+[Several files](06_Multiple_Files.md) · [Two passages disagree](07_Conflicting_Sources.md) · [Screen many items](08_Screening_And_Batch_Checks.md) · [Recover a drifted task](09_Recovering_A_Task.md)
+
 ## Find a task
 
 Step-by-step recipes for the jobs an RA usually does. Each one follows Mia's made-up minimum wage project and has the same shape:
@@ -47,6 +51,10 @@ Step-by-step recipes for the jobs an RA usually does. Each one follows Mia's mad
 | [03 Replication](03_Replication.md) | You want to reproduce a paper's results from its replication package | Coding agent |
 | [04 Coding in Stata, R and Python](04_Coding_Stata_R_Python.md) | You need code written, explained, translated or debugged | Chat project or coding agent |
 | [05 Writing and LaTeX](05_Writing_And_LaTeX.md) | You are drafting, editing, or formatting a paper, problem set or slides | Chat project |
+| [06 Several files](06_Multiple_Files.md) | An answer must come from more than one file | Chat project |
+| [07 Passages disagree](07_Conflicting_Sources.md) | Two sources give different numbers | Any |
+| [08 Screen and check](08_Screening_And_Batch_Checks.md) | You sort many abstracts or answers | Chat project |
+| [09 Recover a task](09_Recovering_A_Task.md) | It changed too much or forgot a decision | Any |
 
 ## The same five steps every time
 

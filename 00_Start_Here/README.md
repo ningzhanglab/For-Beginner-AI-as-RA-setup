@@ -5,7 +5,7 @@
 > **You** · Can we plan a chart before sharing data?  
 > **AI · Simulated reply** · Yes. Each dot could represent a country. The pattern is still unknown.
 
-Read without signing in. Follow as much of this sequence as you need.
+Read without signing in. Short on time? [Check one claim in the Quick Start](Quick_Start.md). Want the whole map? [Learn](Learn.md). Otherwise follow as much of this sequence as you need.
 
 1. [Read a conversation](First_Conversation.md). Keep a plan for a chart.
 2. [See what AI can access](What_An_AI_RA_Can_Do.md#what-can-ai-actually-see). Distinguish the sentence you pasted from the file you named.
@@ -13,6 +13,8 @@ Read without signing in. Follow as much of this sequence as you need.
 4. [Check one sentence](Check_One_Answer.md). Compare Mia’s draft with a fictional table.
 5. [Try a paper summary](First_Task_In_15_Minutes.md) only if you have an appropriate account and PDF. Otherwise continue directly to step 6.
 6. [Keep your work](First_Conversation.md#keep-your-brief). Save the brief for a Markdown reading note.
+
+Then: [only change what I asked](Limit_What_Changes.md) and [try a new passage](Try_A_New_Passage.md).
 
 ## Go Deeper
 

@@ -1,0 +1,4 @@
+Question: How did reading group attendance change from week 1 to week 8?
+Materials: Only the passage in reading-group.txt.
+Limits: Do not give reasons. Do not use sign-ups as attendance.
+Output: One sentence with a quote. I will compare the numbers.
