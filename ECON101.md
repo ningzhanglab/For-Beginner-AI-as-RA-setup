@@ -3,6 +3,7 @@
 Keep the native course sources and their existing prerequisites. From the root with Node 22 and Python 3.12, build the course, then fill a clean output directory.
 
 ```sh
+python -m pip install Markdown==3.8.2
 python website/build.py
 python econ101.py
 python -m http.server 8000 --directory econ101-site
