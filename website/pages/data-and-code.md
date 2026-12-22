@@ -4,8 +4,8 @@ lede: You don't have to be a programmer to get good code from an AI. You have to
 minutes: 25
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 **Goal:** a clean dataset and analysis built by scripts you can rerun, where every step is visible and every dropped row explained.
@@ -16,7 +16,7 @@ Mia needs one county-year panel (2010 to 2019) built from three public files: co
 
 ## Read the result first
 
-Mia’s fictional merge starts at 31,420 rows and ends at 30,980. The net change is −440. Look for duplicate keys and missing matches before deciding why. Ask for a list of mismatches before changing the rule.
+Mia’s fictional merge starts at 18,200 rows and ends at 17,760. The net change is −440. Look for duplicate keys and missing matches before deciding why. Ask for a list of mismatches before changing the rule.
 
 ## Why a script, not a cleaned file
 
@@ -118,7 +118,7 @@ Read the fix before running it. If it changes **what** the code does (drops diff
 Ask about the specific number:
 
 ```prompt
-After the merge with state_minwage, rows went from 31,420 to 30,980.
+After the merge with state_minwage, rows went from 18,200 to 17,760.
 Which 440 rows were lost, and why? Write code that lists them
 without changing the merge.
 ```

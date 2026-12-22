@@ -2,9 +2,9 @@
 
 Ask AI for a research plan. See what it can tell you before it has seen your data.
 
-**[See a first conversation](00_Start_Here/First_Conversation.md)**
+**[Start learning](00_Start_Here/Learn.md)**
 
-Read the example here. You need no AI account, paper or programming experience. To try it yourself later, open a chat tool you are allowed to use.
+[Quick start](00_Start_Here/Quick_Start.md) · [Browse topics](00_Start_Here/Topics.md) · [Cheat sheet](03_Templates/Cheat_Sheet.md). You need no AI account, paper or programming experience.
 
 > **You** · How could I compare income and life expectancy across countries in 2007?
 >
@@ -23,6 +23,17 @@ Read the example here. You need no AI account, paper or programming experience. 
 ## Resources
 
 [Find a template](03_Templates/README.md) · [Check an answer](03_Templates/Verification_Checklist.md) · [Look up a word](00_Start_Here/Glossary.md) · [Get help](00_Start_Here/Troubleshooting.md) · [Check sharing permissions](01_Setup_Guides/Privacy_And_Data.md)
+
+## Find what you need
+
+| You want to | Go to |
+|---|---|
+| Follow a path from the start | [Learn](00_Start_Here/Learn.md) |
+| Understand a concept | [Topics](00_Start_Here/Topics.md) |
+| Look up a task or an error | [Reference](03_Templates/Reference.md) |
+| Start from finished work | [Examples](03_Templates/Examples.md) |
+
+Common problems: [it cannot see my file](00_Start_Here/Troubleshooting.md#it-says-it-cant-see-my-file) · [it made up a reference](00_Start_Here/Troubleshooting.md#it-gave-me-a-reference-that-doesnt-exist) · [it changed too much](00_Start_Here/Troubleshooting.md#it-changed-things-i-didnt-ask-it-to-change)
 
 ## The idea in one paragraph
 
@@ -77,7 +88,7 @@ In a downloaded copy of the repository, open `site/index.html` in a browser. Git
 
 ## Running example
 
-The workflows follow **Mia**, a second-year PhD student studying how state minimum wage increases affect teen employment, using a county-level panel. Mia, her files and all numbers are made up for teaching. If you have read [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners), this is the same Mia and the same small wage study.
+The workflows follow **Mia**, a second-year PhD student studying how state minimum wage increases affect teen employment, using a county-level panel. Mia, her files and all numbers are made up for teaching. If you have read [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners), this is the same Mia and the same small wage study. The main Econ101 site uses a separate practice example about education and wages; its numbers are not from this study.
 
 ## Product facts change quickly
 

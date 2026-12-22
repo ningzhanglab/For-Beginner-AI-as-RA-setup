@@ -4,13 +4,13 @@ lede: In one hour you'll learn the whole supervisor loop on something you can ve
 minutes: 60
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 ## Before you start
 
-This is the longer version of the [15-minute task](../00_Start_Here/First_Task_In_15_Minutes.html). Choose either. Marks describe one reply only. Skip them if you prefer. Without a permitted PDF or account, [read the worked check](checking.html).
+**Optional.** This is the longer version of the [15-minute task](../00_Start_Here/First_Task_In_15_Minutes.html). Choose either. Marks describe one reply only. Skip them if you prefer. Without a permitted PDF or account, [read the worked check](checking.html).
 
 You need:
 

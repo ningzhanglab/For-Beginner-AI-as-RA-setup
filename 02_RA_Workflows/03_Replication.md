@@ -1,6 +1,6 @@
 # 03 Replication
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
 > **Uses code.** This workflow works best with a coding agent. If you don't write code, read it to see what's possible, and start with the [literature review](01_Literature_Review.md) or [writing](05_Writing_And_LaTeX.md) workflows instead.
 

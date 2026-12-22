@@ -5,7 +5,7 @@ minutes: 20
 ---
 
 ::: mia The setup
-**Mia** is a second-year economics PhD student. Her question: do state minimum wage increases reduce teen employment? She has a [project](chat-project.html) in her chat assistant with instructions from the template, five papers, the codebook for her county employment data, and a decisions file. Her advisor meeting is Friday at 2 pm. She wants to bring: a short literature map, a first clean dataset with summary statistics, and a one-paragraph research design.
+**Mia** is a second-year economics PhD student. Her question: do state minimum wage increases reduce teen employment? She has a [project](chat-project.html) in her chat assistant with instructions from the template, six papers, the codebook for her county employment data, and a decisions file. Her advisor meeting is Friday at 2 pm. She wants to bring: a short literature map, a first clean dataset with summary statistics, and a one-paragraph research design.
 :::
 
 [Review the five chapters](../02_RA_Workflows/index.html). Read the week in order or jump to the sociology example at the end. All files here are invented and cleared for the simulated tasks.
@@ -34,7 +34,7 @@ minutes: 20
 
 **9:30.** She asks for `01_clean.do` with comments and row counts after every step.
 
-**10:00.** Running it, the merge with the state minimum wage file loses 440 rows. She asks which rows and why, **without changing the merge**. The answer: state codes were stored as numbers in one file and text in the other, so states with codes below 10 didn't match. The AI proposes a one-line fix. She reads it, understands it, runs it: 0 rows lost. ✓
+**10:00.** Running it, the merge with the state minimum wage file loses 440 rows. She asks which rows and why, **without changing the merge**. The answer: in one state's rows, county codes were saved without their leading zero, so 44 counties over 10 years (440 rows) didn't match. The AI proposes a one-line fix. She reads it, understands it, runs it: 0 rows lost. ✓
 
 **11:00.** She asks for assertions. One fails: a county-year appears twice. A county changed codes during her period; she decides how to handle it (with a note to ask her advisor) and records it.
 

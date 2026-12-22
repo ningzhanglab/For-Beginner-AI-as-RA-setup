@@ -3,7 +3,7 @@ description: Explore research tasks and detailed examples.
 lede: Choose a task below or start with a short conversation. You can read every example here.
 ---
 
-[See a first conversation](../00_Start_Here/First_Conversation.html) · [Go Deeper](../02_RA_Workflows/index.html) · [Resources](../03_Templates/index.html)
+[Learn](../00_Start_Here/Learn.html) · [Topics](../00_Start_Here/Topics.html) · [Reference](../03_Templates/Reference.html) · [Examples](../03_Templates/Examples.html)
 
 ## The idea in one minute
 

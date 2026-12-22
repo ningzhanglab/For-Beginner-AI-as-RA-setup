@@ -4,8 +4,8 @@ lede: Most PhD students teach. AI can help you prepare clear explanations, pract
 minutes: 12
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 **Goal:** better teaching materials in less time, without errors in solutions and without putting student data or fairness at risk.

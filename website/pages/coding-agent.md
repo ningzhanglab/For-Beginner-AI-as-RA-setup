@@ -4,8 +4,8 @@ lede: A coding agent can read a whole project folder, edit many files and run co
 minutes: 20
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 ## Do you need one?
@@ -29,17 +29,7 @@ Use invented examples or confirm that the specific service and settings are perm
 
 ## Where did the edit go?
 
-**Example** · You asked for a data dictionary only. In Mia’s fictional wage notes, unemployment fell from 5.0% to 4.5%, a drop of 0.5 percentage points. A suggestion changes 4.5% to 4.6%. Reject the extra edit. Compare with the source, then check the revised files again.
-
-| Access granted | Where to look | Your decision |
-|---|---|---|
-| Chat only | Compare the reply with your note. Nothing has been pasted yet. | Apply only the lines you want in a practice copy. |
-| Local file edit | Open the right folder and branch in GitHub Desktop. Look in **Changes**. If already committed, look in **History**. | Review each changed file and reopen the result before recording it. |
-| Remote proposal | Open the specific pull request and inspect **Files changed**. | Ask for corrections before accepting. Without a proposal, ask for a link or compare the two texts yourself. |
-
-A commit is a recorded version. A branch keeps a separate history of commits. Neither protects unrecorded work or files outside version control. Keep a separate backup. Written instructions cannot enforce access limits.
-
-In *GitHub for Research*, read the branch and review lessons before [Lesson 7 on GitHub](https://github.com/ningzhanglab/Github-for-Beginners/blob/main/lessons/07-work-with-ai.md). Without that course, use the example above. Never upload real data to practice.
+In chat alone, nothing changes until you paste it. A local agent changes files on your computer. A remote one proposes changes you review. [See the decision table and example](../01_Setup_Guides/Set_Up_A_Coding_Agent.html#where-did-the-edit-go) before you let anything edit.
 
 ## The safe setup
 
@@ -96,7 +86,7 @@ A **branch** is a separate line of recorded changes. Check which branch is activ
 ::: step Give one small task with a clear "done"
 ```prompt
 Task: in code/01_clean.do, the merge with state_minwage.dta drops
-about 400 rows. Find out which rows and why.
+440 rows. Find out which rows and why.
 Done means: a short explanation, a list of the unmatched keys saved
 to output/unmatched.csv, and NO change to the merge itself yet.
 Work on a new branch.
@@ -124,5 +114,5 @@ Agents can usually run in modes from "ask me before every command" to "do anythi
 - **In the cloud:** the agent works on a copy of your repository and proposes changes. Safer for your files, but the code (and any data in the repository) is sent to the provider, so keep restricted data out.
 
 ::: mia
-Mia waits until her second semester. By then she has four do-files that depend on each other and a replication package to work through. She sets up the folder, a private GitHub repository with `data/` ignored, and an AGENTS.md copied from the template. Her first agent task is the "why are 400 rows dropping?" question above. The agent finds that county codes lost their leading zeros in one file, explains it, and proposes a one-line fix, which she reviews and accepts.
+Mia waits until her second semester. By then she has four do-files that depend on each other and a replication package to work through. She sets up the folder, a private GitHub repository with `data/` ignored, and an AGENTS.md copied from the template. Her first agent task is the "why are 440 rows dropping?" question above. The agent finds that county codes lost their leading zeros in one file, explains it, and proposes a one-line fix, which she reviews and accepts.
 :::

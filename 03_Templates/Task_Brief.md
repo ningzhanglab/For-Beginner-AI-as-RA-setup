@@ -24,6 +24,31 @@ Don't:
 When finished, report: what you did, what you checked, and anything uncertain.
 ```
 
+## Build a short one
+
+Four lines are enough for a small task.
+
+<!-- widget: builder -->
+```text
+Question:
+Materials:
+Limits:
+Output:
+```
+
+## What each field is for
+
+| Field | Question it answers |
+|---|---|
+| Task | What exactly should it do? |
+| Context | Why does it matter, and for whom? |
+| Inputs | Which files or text, and only those? |
+| Output | What shape should the answer take? |
+| Done when | How will I check it? |
+| Don't | What must not change or be guessed? |
+
+A quick question needs only the task. A task whose answer you will use needs all six. [See a filled and blank brief side by side](Example_Task_Brief.md).
+
 ## Example
 
 ```text

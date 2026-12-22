@@ -4,8 +4,8 @@ lede: Literature reviews are where AI saves the most time and causes the most em
 minutes: 20
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 **Goal:** a short, organized map of the literature on your question, with every reference real, opened and checked.

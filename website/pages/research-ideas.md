@@ -49,7 +49,7 @@ For the question "[your question]", list kinds of data sources that
 could measure [outcome] and [treatment] in [setting, years]. For each,
 say what I should check on the provider's website (coverage, years,
 geography, access rules). Mark any specific dataset name you're not
-certain about as UNSURE.
+certain about as UNVERIFIED.
 ```
 
 Then go to each provider's website and confirm coverage, years and access rules yourself. AI is often wrong about which years or variables a dataset includes.

@@ -1,6 +1,6 @@
 # Set Up a Coding Agent
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](Privacy_And_Data.md)
 
 > **Optional page.** This is for later, when you're ready to let an AI edit and run code in your project folder. If you don't write code, skip it for now: everything in [Set up a chat project](Set_Up_A_Chat_Project.md) works without it.
 

@@ -4,8 +4,8 @@ lede: Most disappointing AI answers come from vague requests. A short task brief
 minutes: 15
 ---
 
-::: warn Before sharing
-Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+::: warn Before you share
+Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.html)
 :::
 
 [See a first request and reply](../00_Start_Here/First_Conversation.html) or [open the full task brief](../03_Templates/Task_Brief.html).
@@ -109,7 +109,7 @@ paragraph of my paper's introduction, for an economics audience.
 Add one of these lines to anything important:
 
 - "If it isn't in the file, write 'not stated'."
-- "Mark anything you're unsure of as UNSURE."
+- "Mark anything you're unsure of as UNVERIFIED."
 - "Ask me before making an assumption about [X]."
 
 ### 4. Don't lead the witness

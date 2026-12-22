@@ -1,6 +1,6 @@
 # 04 Coding in Stata, R and Python
 
-**Before sharing** · Use invented examples or confirm that the specific service and settings are permitted. Check papers, codebooks, comments and logs too. Remove identifying details and secrets. If unsure, keep the material offline.
+**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
 **Mia's goal:** run an event-study regression of teen employment on minimum wage increases, in R, and understand every line.
 

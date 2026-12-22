@@ -1,0 +1,214 @@
+{
+ "02_RA_Workflows/01_Literature_Review.html": [
+  "Every paper in your notes is in Zotero, found through a database, not from the AI",
+  "For each key paper: estimate, table and page checked against the PDF",
+  "Claims about \"the literature finds\" are supported by the papers named",
+  "The .bib file was exported from Zotero, not written by the AI",
+  "Inferences are marked as yours"
+ ],
+ "02_RA_Workflows/03_Replication.html": [
+  "Original package is backed up and was never edited in place",
+  "REPLICATION_LOG.md lists every change, each one about paths or syntax only",
+  "You checked a sample of the comparison table against the PDF yourself",
+  "Differences are reported, not hidden",
+  "The full run works from a fresh session on your machine"
+ ],
+ "02_RA_Workflows/05_Writing_And_LaTeX.html": [
+  "Every number in the text and tables matches your output files",
+  "Every citation key is in your Zotero-exported .bib",
+  "No claim appears that you didn't make",
+  "The document compiles cleanly",
+  "AI use is noted in your AI use log and disclosed where required"
+ ],
+ "02_RA_Workflows/02_Data_Cleaning.html": [
+  "Raw files unchanged (check file dates or Git)",
+  "Script runs start to finish on your computer",
+  "Row counts at each step make sense; unmatched keys explained",
+  "Spot-check 3 county-years by hand against the raw files",
+  "Summary statistics (means, min, max by year) look plausible",
+  "Data dictionary definitions match the official codebook"
+ ],
+ "02_RA_Workflows/04_Coding_Stata_R_Python.html": [
+  "You ran the code yourself, from a fresh session",
+  "It recovers the right answer on a simulated example",
+  "Clustering, fixed effects, weights and sample match what you intended",
+  "Package and function names exist in the current documentation",
+  "You can explain every line to your advisor"
+ ],
+ "01_Setup_Guides/Set_Up_A_Coding_Agent.html": [
+  "Only the files the task needed were changed",
+  "Nothing in data/raw/ changed",
+  "The code runs for you, from a fresh session",
+  "Row counts and summary statistics make sense",
+  "No numbers were typed in by hand where they should be computed",
+  "No hard-coded paths to the agent's own machine"
+ ],
+ "01_Setup_Guides/Set_Up_A_Chat_Project.html": [
+  "One project per research question",
+  "Instructions filled in from the template, under one page",
+  "3 to 10 key files, clearly named, nothing restricted",
+  "A decisions.md file",
+  "Model training and memory settings checked (Privacy and data)"
+ ],
+ "00_Start_Here/First_Task_In_15_Minutes.html": [
+  "Is each page number right?",
+  "Is the key number exactly what the table says, with the right units and sign?",
+  "Did it describe the identification strategy the way the authors do, or a generic version?",
+  "Is the limitation one the authors actually mention?"
+ ],
+ "03_Templates/Verification_Checklist.html": [
+  "Every reference found in a database (Google Scholar, RePEc, Semantic Scholar, OpenAlex, journal site), not taken from the AI",
+  "Each one opened, and it says what my text claims it says",
+  "Correct version noted (working paper vs. published)",
+  ".bib entries exported from my reference manager",
+  "Every number traces to code I ran or a table and page I checked",
+  "Units, signs and rounding match the source",
+  "Nothing typed in by hand that should be computed",
+  "Runs from a fresh session on my computer",
+  "Recovers the right answer on a small or simulated example",
+  "Row counts at each step make sense",
+  "Raw data unchanged",
+  "Specification, sample and clustering are what I intended",
+  "Package functions and arguments exist in current documentation",
+  "Spot-checked at least 3 claims against the source, with page numbers",
+  "Inferences are marked as inferences",
+  "Derivations: redid at least one step and checked a special case",
+  "Numbers, citations, equations and terms unchanged by editing",
+  "No claims or citations I didn't add myself",
+  "Reads in my own voice",
+  "Nothing shared that my data agreement, IRB or coauthors don't allow",
+  "AI use recorded in my AI use log",
+  "Disclosed as required by the course, journal or program"
+ ],
+ "walkthroughs/first-hour.html": [
+  "Is each page number right?",
+  "Is the key estimate exactly as printed: same number, sign, units and decimal places?",
+  "Is the identification strategy described the way the authors describe it, or in generic textbook terms?",
+  "Is the limitation one the authors mention, or one the AI thought of?",
+  "Is the sample size right, and for the right sample (full sample vs. estimation sample)?"
+ ],
+ "walkthroughs/disclosure.html": [
+  "I've read the specific policy for this course, journal, program or funder",
+  "No AI listed as an author",
+  "AI use disclosed where and how the venue asks",
+  "AI used as a method is described in the methods, with validation",
+  "All references, numbers and code verified (Check AI output)",
+  "No confidential material (others' manuscripts, restricted data) shared with an AI tool"
+ ],
+ "walkthroughs/qualitative.html": [
+  "IRB and consent forms allow the tool for this data, or I used made-up examples",
+  "Codebook definitions are mine, edited and recorded",
+  "I coded a sample myself and measured agreement with the AI",
+  "Every quote found and checked word for word in the original",
+  "AI's role described in my methods section"
+ ],
+ "walkthroughs/data-and-code.html": [
+  "Raw files unchanged",
+  "Script runs from start to finish on my computer, from a fresh session",
+  "Row counts at each step make sense; unmatched keys explained",
+  "Three observations checked by hand against the raw files",
+  "Summary statistics by year look plausible",
+  "I can explain each block of the script in one sentence",
+  "Any package the AI used exists, and I've read its help file",
+  "Data dictionary matches the official codebook"
+ ],
+ "walkthroughs/chat-project.html": [
+  "One project per research question, named after the question",
+  "Instructions filled in from the template, saved outside the app too",
+  "Three to ten key files, clearly named, nothing restricted",
+  "A decisions file, uploaded",
+  "Settings for training, memory and connected apps checked"
+ ],
+ "walkthroughs/coding-agent.html": [
+  "Did it change only the files the task needed?",
+  "Did it touch data/raw/? (It must not.)",
+  "Did it change a sample restriction, variable definition or specification without being asked?",
+  "Does the code run for me, from a fresh start, and give the output it claimed?"
+ ],
+ "walkthroughs/writing.html": [
+  "Numbers, citations, equations and terms unchanged",
+  "No new claims or citations I didn't add myself",
+  "It reads in my voice",
+  "Tables produced by code, or checked number by number",
+  "AI use recorded and disclosed as required"
+ ],
+ "walkthroughs/reading-papers.html": [
+  "Every cell of the summary table checked against the PDF, with correct page numbers",
+  "Main estimate matches the preferred specification, with units and sign",
+  "I read the introduction, main table and conclusion myself",
+  "I can explain the identification strategy without looking",
+  "Noted which version of the paper I read"
+ ],
+ "walkthroughs/templates.html": [
+  "Every reference found in a database, not taken from the AI",
+  "Each one opened, and it says what my text claims",
+  "Correct version noted (working paper or published)",
+  "Citations exported from my reference manager",
+  "Every number traces to code I ran or a table and page I checked",
+  "Units, signs and rounding match the source",
+  "Runs from a fresh session on my computer",
+  "Right answer on a small or simulated example",
+  "Row counts make sense at each step; raw data unchanged",
+  "Specification, sample and clustering are what I intended",
+  "Commands and options exist in current documentation",
+  "At least 3 claims checked against the source, with pages",
+  "Inferences marked as inferences",
+  "One derivation step redone; a special case checked",
+  "Numbers, citations, equations and terms unchanged",
+  "No claims or citations I didn't add myself",
+  "Reads in my own voice",
+  "Nothing shared that my data agreement, IRB or coauthors don't allow",
+  "AI use recorded in my log, and disclosed as required"
+ ],
+ "walkthroughs/checking.html": [
+  "It runs from a fresh session on your computer",
+  "It gives the right answer on a tiny example where you know the answer (5 rows you can check by hand, or simulated data with a known effect)",
+  "Row counts at each step make sense",
+  "It does what you asked: same sample, variables, specification, clustering",
+  "Commands and options exist: check the help file of anything unfamiliar",
+  "Raw data unchanged",
+  "Spot-check three claims against the source, with page numbers",
+  "Check the claim most important to you no matter what",
+  "Look for generic statements that could describe any paper",
+  "Inferences (the AI's interpretation) are marked as such",
+  "Redo one step by hand",
+  "Check a special case (what happens when a parameter is 0 or 1?)",
+  "Check the sign and units make sense",
+  "For a method, confirm the key claim in a textbook or methods paper",
+  "Numbers, citations, equations and terms unchanged",
+  "Hedges (\"may\", \"suggests\") unchanged unless you meant to change them",
+  "No new claims or citations"
+ ],
+ "walkthroughs/research-ideas.html": [
+  "Novelty checked in real databases, not by asking the AI",
+  "Data coverage, years and access confirmed on the provider's site",
+  "Each identification threat judged by you, with a planned response",
+  "Methods the AI suggested confirmed in a textbook or methods paper"
+ ],
+ "walkthroughs/literature-review.html": [
+  "Every paper cited is in Zotero, found through a database, with its PDF",
+  "For each claim like \"X find Y\", you've seen Y in X's paper (note the page)",
+  "The .bib file or Word citations come from Zotero, not typed by the AI",
+  "Inferences are marked as yours"
+ ],
+ "walkthroughs/replication.html": [
+  "Original package untouched; all changes logged with reasons",
+  "Only paths, installs and broken syntax changed",
+  "Comparison table checked against the PDF and the output by me",
+  "Every remaining difference documented, with what I checked"
+ ],
+ "walkthroughs/teaching.html": [
+  "Course and university rules on AI and student data checked",
+  "No student names, IDs, grades or submissions shared with an AI tool",
+  "Every practice problem and solution solved independently by me",
+  "Rubric agreed with the instructor",
+  "Grades assigned by me"
+ ],
+ "walkthroughs/privacy.html": [
+  "I know which of my materials are green, yellow and red",
+  "For anything red: I've read my DUA, IRB protocol and consent forms, or asked",
+  "I know which AI tools my university approves, for which data",
+  "Training, memory and connected-app settings checked",
+  "No keys, passwords or identifying details in any chat"
+ ]
+}

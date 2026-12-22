@@ -33,5 +33,17 @@ Plain-English meanings of the AI words used in this guide.
 | **Task brief** | A short description of the job, inputs, output and limits |
 | **Commit** | A version you record with a message about what changed |
 | **Diff** | A comparison showing lines added and removed |
+| **Source-grounded notebook** | A tool that draws on documents you add, such as Gemini Notebook (formerly NotebookLM) |
+| **Plugin** | In ChatGPT, the replacement for custom GPTs: a package of skills and connected apps |
+| **Sycophancy** | The tendency to agree with the user, even when the user is wrong |
+| **Web search** | A mode where the assistant searches the web and cites what it found. Check every citation |
+| **Attachment** | A file you add to a chat or project |
+| **Codebook** | The list of codes, or variables, with a definition and a rule for each |
+| **Do-file** | A Stata script |
+| **DUA** | Data use agreement: the contract that governs how you may use a dataset |
+| **IRB** | Institutional review board: the body that approves and oversees research with people |
+| **Synthetic data** | Made-up data with the same structure as real data, for developing code safely |
+| **Inter-rater agreement** | How often two coders assign the same codes; often measured with Cohen's kappa |
+| **Version control** | A system, such as Git, that records versions of files so you can compare and undo |
 
 For more on Git and GitHub, see [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners).

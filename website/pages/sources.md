@@ -4,7 +4,7 @@ lede: AI products and policies change quickly. These are the official pages behi
 minutes: 3
 ---
 
-Selected documentation rechecked **18 December 2026**. The original policy and product inventory below dates to **15 December 2026** unless noted. Account-specific menus were not tested.
+Product transitions and project features rechecked **21 December 2026** against [Gemini](https://support.google.com/gemini/answer/18560919), [OpenAI retirement](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Claude Projects](https://support.claude.com/en/articles/9517075-what-are-projects). Editing and review documentation was last rechecked **18 December 2026**. The original policy and product inventory below dates to **15 December 2026** unless noted. Account-specific menus were not tested.
 
 | Rechecked topic | Official documentation |
 |---|---|
@@ -21,10 +21,10 @@ Rows marked *companion guide* come from the Markdown guide's own check in Decemb
 | Fact on this site | Source |
 |---|---|
 | ChatGPT Projects: instructions, files, project-only memory option | [OpenAI Academy: Projects](https://openai.com/academy/projects); [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) (on 15 December the Academy page was used. The help page loaded on 18 December) |
-| Standard custom GPT retirement date 11 December 2026, subject to workspace exceptions; plugins replace them | [OpenAI Help: custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) |
+| Standard custom GPT retirement was 11 December 2026; approved Enterprise and FedRAMP exceptions run to 28 February 2027; plugins or projects replace them (rechecked 21 December) | [OpenAI Help: custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) |
 | Claude Projects: instructions and project knowledge | [Claude Help Center: What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects) |
 | Claude model-improvement privacy settings | [Claude Privacy Center](https://privacy.claude.com/en/articles/12109829-what-are-the-model-improvement-privacy-settings) (*companion guide*) |
-| Gemini Gems become skills: read-only 17 November 2026, removed 17 December 2026 (personal accounts); Workspace business March 2027, education June 2027; how to create a skill | [Gemini Apps Help](https://support.google.com/gemini/answer/18560919) |
+| Gemini Gems become skills: removed from personal accounts 17 December 2026; Workspace business March 2027, education June 2027; how to create a skill (rechecked 21 December) | [Gemini Apps Help](https://support.google.com/gemini/answer/18560919) |
 | NotebookLM renamed Gemini Notebook on 16 July 2026 | [Google: NotebookLM is now Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) |
 | Creating a notebook and adding sources | [Create a notebook](https://support.google.com/notebooklm/answer/16206563) |
 | Claude Code surfaces; reads CLAUDE.md, or AGENTS.md in its place | [Claude Code overview](https://code.claude.com/docs/en/overview) |
