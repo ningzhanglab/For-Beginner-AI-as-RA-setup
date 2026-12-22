@@ -16,3 +16,9 @@ Use a fresh output path for each run. `python econ101.py --latest --output revie
 The build stops when a page shows something the template does not have. The rules are in [AGENTS.md](AGENTS.md).
 
 Pull requests, production and daily builds validate the local copy and fetch the latest successful Econ101 deployment. A failed check stops publication. The build records the version and digest in design-release.json. Roll back by releasing a corrected version with a higher version number. Existing course checks still run on the native source build.
+
+## GitHub Pages
+
+With Settings → Pages → Source set to GitHub Actions, the Standalone Econ101 workflow publishes `econ101-site/` after the build and reader checks pass on `main`. It runs on pushes to `main`, daily at 07:07 UTC and when you choose Run workflow on `main`. Pull requests only build and test the site.
+
+For an immediate template refresh, start a new run on `main`. Open the deployment URL in the successful deploy job. Check `design-release.json` at that URL for the template version. The downloadable `econ101-site` artifact remains available separately.
