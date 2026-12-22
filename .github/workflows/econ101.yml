@@ -10,6 +10,8 @@ permissions:
   contents: read
 jobs:
   standalone:
+    outputs:
+      pages_artifact: ${{ steps.package_name.outputs.name }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,3 +37,38 @@ jobs:
         with:
           name: econ101-site
           path: econ101-site/
+      - name: Select a unique Pages artifact for this build attempt
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: package_name
+        run: echo "name=github-pages-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+      - name: Package the checked standalone edition
+        if: steps.package_name.outputs.name != ''
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          name: ${{ steps.package_name.outputs.name }}
+          path: econ101-site/
+
+  deploy:
+    needs: standalone
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Read the existing Pages configuration
+        uses: actions/configure-pages@v6.0.0
+        with:
+          enablement: false
+      - name: Deploy the checked site
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
+        with:
+          artifact_name: ${{ needs.standalone.outputs.pages_artifact }}
