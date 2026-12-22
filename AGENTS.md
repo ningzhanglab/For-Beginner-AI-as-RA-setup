@@ -24,3 +24,7 @@ This repository teaches beginners how to set up and use an AI assistant as a res
 - Don't reorganize folders or delete teaching material unasked.
 - After edits, check that every relative link in changed files resolves.
 - Report files changed, checks performed, and anything unresolved.
+
+## Published reader
+
+Econ101 owns the layout, typography, navigation, buttons, icons, scripts and component library. Fit the article to the supplied components. Keep real teaching activities in the article. Do not add page-level CSS, duplicate navigation or a footer. Correct isolated content problems at their source. Never edit the generated site or the design archive manually. See [the standalone build](ECON101.md).
