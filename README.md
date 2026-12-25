@@ -45,7 +45,7 @@ Then choose what you need. You can skip the rest.
 | Fix a problem | [What went wrong?](00_Start_Here/Troubleshooting.md) |
 | Look up a word | [What do these words mean?](00_Start_Here/Glossary.md) |
 | Compare the two apps | [ChatGPT and Claude](03_Templates/Reference.md) |
-| Print one page | [Cheat sheet](03_Templates/Cheat_Sheet.md) |
+| See the essentials on one page | [Cheat sheet](03_Templates/Cheat_Sheet.md) |
 | Copy a request or a form | [Templates](03_Templates/README.md) |
 | See finished work | [Examples](03_Templates/Examples.md) |
 

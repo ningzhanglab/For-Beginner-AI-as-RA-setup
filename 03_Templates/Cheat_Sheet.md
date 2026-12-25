@@ -1,6 +1,6 @@
 # Cheat sheet
 
-**Print this page from your browser.** Each part links to the full answer.
+The essentials on one page. Each part links to the full answer.
 
 ## Before you send
 
