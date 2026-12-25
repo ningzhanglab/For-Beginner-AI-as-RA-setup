@@ -1,77 +1,149 @@
-# What an AI RA Can and Can't Do
+# What is AI?
 
-Think of the AI as a **new RA on their first week**: very fast, widely read, never tired, happy to do boring work, but new to your project and willing to guess when unsure. You are the supervisor. You decide the question, hand out the tasks, and check the work.
+**What is AI, and why does it sound sure when it is wrong?**
 
-## What can AI actually see?
+*The replies on this page were written for teaching.*
 
-Imagine asking “What does my file `notes.md` say?” A file name alone gives no evidence that the assistant read it.
+**Nothing is needed before this page.** You do not need an account.
 
-| Situation | What you can check |
-|---|---|
-| Chat only | You pasted “Check the year”. It can discuss those words. You still apply any edit yourself. |
-| Project | You added an approved note. Check the version, ask for an exact sentence and compare it with your copy. |
-| Assistant with file access | Check the folder or remote proposal it actually used. Inspect changes before accepting anything. |
+**The short answer:** tools such as ChatGPT and Claude write the words that are likely to come next. That makes them good at language. It does not make every sentence true.
 
-A request to ignore a file is an instruction. Limit actual access separately. Without evidence of file access, treat the exchange as chat only.
+## You will learn
 
-### Paste, upload or give access?
+- Say in plain words what an LLM does.
+- Tell the app, the model and your chat apart.
+- Know which answers need checking first.
 
-<details class="card side">
-<summary><b>Common mistake</b> “I mentioned the file, so it has read it.”</summary>
-<p>A file name is only text. Ask for a sentence you can compare with your copy.</p>
+## It writes what is likely to come next
+
+**LLM** means *large language model*. It is a computer program that has learned patterns from a very large amount of text. People then trained it further to follow instructions and give useful answers.
+
+When you ask something, it builds the reply in small pieces. Each time, it asks: after everything so far, what is likely to come next?
+
+Read this sentence and finish it yourself:
+
+> The minimum wage is the lowest wage that an employer may ...
+
+You probably thought of *pay*. An LLM does something similar. These numbers are made up, to show the idea:
+
+| Next word | How likely |
+| --- | --- |
+| pay | 90% |
+| offer | 8% |
+| eat | less than 1% |
+
+"Pay" fits, so the sentence comes out right. Now try this one:
+
+> The study was published in the journal ...
+
+Many journal names fit here. The model can write one that **sounds** right, even if it has never seen the study. That is how a made-up reference is born. Nobody is lying. A likely word filled a gap.
+
+A made-up answer like this is often called a **hallucination**.
+
+<div data-econ-kit>
+<fieldset class="quiz"><legend>Which answer is most likely to be made up?</legend>
+<div><label><input type="radio" name="made"> A clearer version of a paragraph you pasted</label><p><b>Less likely.</b> The words are in front of it. Still check that the meaning did not change.</p></div>
+<div><label><input type="radio" name="made"> Five references on a narrow topic, with page numbers, from memory</label><p class="ok"><b>Yes.</b> You asked for exact details and gave no source. Many names and numbers would sound right.</p></div>
+<div><label><input type="radio" name="made"> An explanation of what an average is</label><p><b>Less likely.</b> This is explained in many texts. A detail can still be wrong.</p></div></fieldset>
+</div>
+
+## The app, the model and your chat
+
+People say "AI" for three different things.
+
+| Word | What it is | Example |
+| --- | --- | --- |
+| **App** | What you open and type in | ChatGPT, Claude |
+| **Model** | The part that writes the reply. One app can offer several | See [Which model?](../01_Setup_Guides/Choose_Your_Tools.md) |
+| **Context** | Everything the model can use for this reply | Your messages, the files you added, saved instructions |
+
+**Context explains many surprises.** If you write "summarize my paper" and forget to attach it, the paper is not in the context. A good reply says so. A bad reply describes a paper that does not exist.
+
+Think of a very well-read assistant on the first day of work. They know a lot in general. They have not seen your files, and they do not know what you decided last week.
+
+<details><summary>More: is there a limit to the context?</summary>
+<p>Yes. Think of a desk with limited space. When a chat gets very long, early details can be left out or missed. Start a new chat for a new task and paste the facts it needs.</p>
+<p>Other words that confuse you? See <a href="Glossary.md">Words explained</a></p>
 </details>
 
-| What you did | What the assistant can use | Before you do it |
-|---|---|---|
-| Pasted text | Only the words you pasted | Read what you paste. Remove names and secrets |
-| Uploaded a file | A copy of that file, possibly only parts of it | [Check that you may share it](../01_Setup_Guides/Privacy_And_Data.md) |
-| Gave access to a folder or service | What the permission covers, which may be more than one file | Grant the smallest access the task needs |
+## It can also look things up
 
-**Test it.** Ask for an exact sentence from near the end of your file and compare it with your copy. A match shows it reached that part. It does not show it read everything. Details differ by product and change over time.
+Many apps can now do more than write. They can search the web, open a file or run code. That helps, because the reply can rest on something real.
 
-Next, [ask one clear question](Ground_Rules.md#ask-one-clear-question).
+It can still go wrong:
 
-## Good tasks to hand over
+- It opens a page and misreads it.
+- It finds a weak source.
+- It reads only part of a long file.
+- It answers from memory although you expected a search.
 
-| Task | Why it works well | Example |
-|---|---|---|
-| Summarize a paper you give it | It reads quickly and you can check against the PDF | "Summarize the identification strategy in this PDF in 5 bullets." |
-| Explain a method or derivation | It explains patiently and at your level | "Explain why staggered difference-in-differences with two-way fixed effects can be biased." |
-| Draft code for a clear, small job | Code can be run and tested | "Write R code that merges these two CSVs on `county_fips` and `year`, and reports unmatched rows." |
-| Clean and document data | Rules can be written down and checked | "Write a data dictionary for `panel.csv` from its columns and this codebook." |
-| Translate between languages | Stata to R, R to Python, notes to LaTeX | "Translate this Stata do-file into Python with pandas and statsmodels." |
-| Edit your writing | You can see every change | "Tighten this paragraph. Don't change numbers, terms or citations." |
-| Brainstorm and critique | Ideas are cheap to throw away | "What are three threats to identification in this design?" |
+So look for the source, and open it.
 
-## Tasks to keep for yourself, or check twice
+## Why does the answer change when I ask again?
 
-| Task | The risk | What to do instead |
-|---|---|---|
-| Listing references from memory | It can invent papers that look real | Search a scholarly database; have the AI sort and summarize real results ([Literature review](../02_RA_Workflows/01_Literature_Review.md)) |
-| Reporting a number it did not compute | It can state a plausible but wrong figure | Have it write code that computes the number, then run the code |
-| Deciding your research question or identification strategy | It is your judgment, and your name on the paper | Use it to stress-test your ideas, not to choose them |
-| Anything with confidential or licensed data | The data may leave your control | Check your data agreement and IRB first ([Privacy and data](../01_Setup_Guides/Privacy_And_Data.md)) |
-| Final wording of anything you submit | Integrity rules and your own voice | Write it yourself; use the AI as an editor |
+Often several next words are almost equally likely, and the app does not always pick the same one. Two good answers can use different words. If two answers give different **numbers**, do not choose the one you like. Go to the source.
 
-## Why it sometimes gets things wrong
+<details><summary>More: does it learn from my chat?</summary>
+<p>Two different things are easy to mix up.</p>
+<ul>
+<li><strong>In this chat,</strong> it uses what you wrote earlier. Some apps can also save facts about you for later chats. This is often called <em>memory</em>.</li>
+<li><strong>For future models,</strong> the company may use chats for training, depending on your account and settings. You can change this. See <a href="../01_Setup_Guides/Privacy_And_Data.md">May I share this?</a></li>
+</ul>
+<p>Correcting a mistake in your chat does not repair the model for everybody else.</p>
+</details>
 
-An AI assistant writes the most likely next words given what it has read and what you gave it. That makes it fluent, but fluency is not accuracy:
+## What should I check first?
 
-- **It fills gaps by guessing.** If you don't give it the file, it guesses what the file says.
-- **It sounds equally sure when right and wrong.** Confidence tells you nothing.
-- **It may miss earlier details.** Check which project, memory and files a conversation can use.
-- **It wants to finish.** "Done" from an AI is a claim, not proof.
+| Rests on | Examples | What to do |
+| --- | --- | --- |
+| **Text you gave it** | Shorten my paragraph, explain this page | Compare with your text |
+| **Common knowledge** | What is inflation? | Check anything that surprises you |
+| **Exact details from memory** | References, quotations, statistics | Do not use them until you find the source |
 
-None of this is a reason to avoid it. It is the reason for the habits in this guide: written instructions, the right files, small tasks, and checking.
+A simple rule: **the more exact the detail, and the less you gave it, the more you check.**
 
-## The supervisor's loop
+## Practice
 
-```text
-1. Brief    →  what to do, with which files, and what "done" looks like
-2. Work     →  the AI does it
-3. Check    →  run it, read it, compare to the source
-4. Accept   →  keep what passed, log what you used
-5. Improve  →  if it went wrong twice, add a rule to your instructions
-```
+**1. Sort these.** Which one do you check first, and why?
 
-Next: [Ground rules](Ground_Rules.md).
+- a) "Rewrite this email so that it is polite."
+- b) "What was the unemployment rate in Spain in March 2009?"
+- c) "Explain this formula from the page I pasted."
+
+<details><summary>Solution 1</summary>
+<p>Check (b) first. It asks for an exact number and gives no source. Look it up at a statistics office. For (a), read the email before you send it. For (c), compare each symbol with your page.</p>
+</details>
+
+**2. Find the problem.** Somebody writes:
+
+> **You** · Summarize the attached article in two sentences.
+>
+> **AI · Simulated reply** · The article shows that higher wages improve job satisfaction. The authors use survey data from several countries.
+
+The file was never attached. What should have made them careful?
+
+<details><summary>Solution 2</summary>
+<p>The reply could describe hundreds of articles. It has no title, no country, no number and no page. Ask: "Copy the first sentence of the article." If it cannot, or if the sentence is not in your copy, it has not read the file.</p>
+</details>
+
+**3. Say it yourself.** A friend says: "It must be true. It gave me an exact page number." Answer in one or two sentences.
+
+<details><summary>Solution 3</summary>
+<p>For example: "It writes what is likely, and a page number can look likely too. Open that page and see whether the sentence is there."</p>
+</details>
+
+## Common problems
+
+**It says it is sure.** That is more text, not proof. Ask where the statement comes from, and look there.
+
+**I asked "Are you sure?" and it changed its answer.** It may change a right answer too. Show it the evidence, or look at the source yourself.
+
+**It says it cannot open the file or the link.** Paste a short passage that you are allowed to share.
+
+## Remember
+
+- It writes what is likely, not what is checked.
+- It can use only what is in the context.
+- Exact details from memory need a source.
+
+**Next:** [How do I start?](First_Conversation.md)

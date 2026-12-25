@@ -1,4 +1,4 @@
-# RA Project Instructions (template)
+# Project instructions
 
 For a first project try “I study scheduling and work. Use fictional interview questions only. Flag leading wording and explain any change.” Keep responsibility for permissions and final wording yourself.
 

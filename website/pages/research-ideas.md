@@ -1,4 +1,4 @@
-title: Ideas and identification
+title: Ideas and design
 description: Use AI to brainstorm research questions, find data, stress-test identification strategies and prepare for seminars, while keeping the judgment that makes the project yours.
 lede: AI is a tireless brainstorming partner and a harsh referee on demand. It is not a good judge of what's interesting or what's true in your setting. Use it to generate and to attack ideas; keep the choosing for yourself.
 minutes: 15
@@ -40,7 +40,7 @@ Ten short ideas. Most will be unoriginal or infeasible; that's fine. You're look
 :::
 
 ::: step Check whether it's been done
-Take your two or three favorites to a **real database** (see [Literature review](literature-review.html)). Don't ask the AI "has this been done?": it may confidently say no when it has, or invent a paper that did it.
+Take your two or three favorites to a **real database** (see [Read and find papers](../02_RA_Workflows/01_Literature_Review.html)). Don't ask the AI "has this been done?": it may confidently say no when it has, or invent a paper that did it.
 :::
 
 ::: step Find data, then verify it exists
@@ -108,7 +108,7 @@ Copy your decisions (and the reasons) into your decisions file. The AI's lists a
 - **Everything sounds plausible.** AIs are fluent at generating reasonable-sounding ideas. Feasibility, novelty and interest are judgments only you and your advisor can make.
 - **Agreeing with you.** If you describe your idea enthusiastically, you'll get enthusiasm back. Ask for objections explicitly.
 - **Method fashion.** It may suggest the newest estimator for everything. Ask why it fits your setting, and what the simpler alternative would give.
-- **Ownership.** Ideas you develop are yours, but note significant AI contributions in your [AI use log](templates.html#ai-use-log), in case a disclosure asks about idea generation.
+- **Ownership.** Ideas you develop are yours, but note significant AI contributions in your [AI use log](../03_Templates/AI_Use_Log.html), in case a disclosure asks about idea generation.
 
 ::: other In other fields
 - **Qualitative research:** "Here's my research question and field site. What are three alternative explanations for the pattern I expect, and what evidence in interviews would distinguish them?"

@@ -1,31 +1,44 @@
-# Getting Started
+# Learning path
 
-**[See a first conversation](First_Conversation.md)**
+**New to AI? Read the four pages under "Start here" in order.** After that, open only what you need. Each page takes 10 to 20 minutes.
 
-> **You** · Can we plan a chart before sharing data?  
-> **AI · Simulated reply** · Yes. Each dot could represent a country. The pattern is still unknown.
+## Start here
 
-Read without signing in. Short on time? [Check one claim in the Quick Start](Quick_Start.md). Want the whole map? [Learn](Learn.md). Otherwise follow as much of this sequence as you need.
+- [What is AI?](What_An_AI_RA_Can_Do.md)
+- [How do I start?](First_Conversation.md)
+- [What may I share?](../01_Setup_Guides/Privacy_And_Data.md)
+- [Ask and check](Check_One_Answer.md)
 
-1. [Read a conversation](First_Conversation.md). Keep a plan for a chart.
-2. [See what AI can access](What_An_AI_RA_Can_Do.md#what-can-ai-actually-see). Distinguish the sentence you pasted from the file you named.
-3. [Ask one clear question](Ground_Rules.md#ask-one-clear-question). Set a limit and see what changes.
-4. [Check one sentence](Check_One_Answer.md). Compare Mia’s draft with a fictional table.
-5. [Try a paper summary](First_Task_In_15_Minutes.md) only if you have an appropriate account and PDF. Otherwise continue directly to step 6.
-6. [Keep your work](First_Conversation.md#keep-your-brief). Save the brief for a Markdown reading note.
+## Use it every week
 
-Then: [only change what I asked](Limit_What_Changes.md) and [try a new passage](Try_A_New_Passage.md).
+- [Which model?](../01_Setup_Guides/Choose_Your_Tools.md)
+- [The five-hour limit](../01_Setup_Guides/Usage_Limits.md)
+- [Projects](../01_Setup_Guides/Set_Up_A_Chat_Project.md)
+- [Drive and Dropbox](../01_Setup_Guides/Drive_And_Dropbox.md)
+- [Web, desktop or phone?](../01_Setup_Guides/Web_Desktop_Or_Phone.md)
 
-## Go Deeper
+## Let it work on files
 
-[Follow the five chapters](../02_RA_Workflows/README.md) or use the original quick guides below.
+- [AI with GitHub](../01_Setup_Guides/AI_With_GitHub.md)
+- [Let AI change files](../01_Setup_Guides/Set_Up_A_Coding_Agent.md)
+- [Stop repeating myself](../01_Setup_Guides/Stop_Repeating_Yourself.md)
 
-| Page | What it gives you |
-|---|---|
-| [What an AI RA can and can't do](What_An_AI_RA_Can_Do.md) | The mental model: what to hand an AI, what to keep, and why |
-| [Ground rules](Ground_Rules.md) | Verify, protect data, disclose: the three rules that keep you safe |
-| [Your first task in 15 minutes](First_Task_In_15_Minutes.md) | A first real task you can check yourself |
-| [Troubleshooting](Troubleshooting.md) | What to do when the AI invents things, forgets, or goes off track |
-| [Glossary](Glossary.md) | Plain-English meanings of the AI words in this guide |
+## Use it for research
 
-Next: [Setup Guides](../01_Setup_Guides/).
+These pages are optional.
+
+- [Read and find papers](../02_RA_Workflows/01_Literature_Review.md)
+- [Edit my text](../02_RA_Workflows/05_Writing_And_LaTeX.md)
+- [Data and code](../02_RA_Workflows/02_Data_Cleaning.md)
+- [Say that I used AI](../02_RA_Workflows/10_Reporting_AI_Use.md)
+
+## More research uses
+
+These pages are longer and assume that you have finished the first four pages.
+
+- [Check in detail](../website/pages/checking.md)
+- [Ideas and design](../website/pages/research-ideas.md)
+- [Interviews and surveys](../website/pages/qualitative.md)
+- [Screen many items](../02_RA_Workflows/08_Screening_And_Batch_Checks.md)
+- [Replicate a table](../website/pages/replication.md)
+- [Teaching](../website/pages/teaching.md)

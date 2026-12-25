@@ -1,4 +1,4 @@
-title: Interviews, text and surveys
+title: Interviews and surveys
 description: Use AI carefully for qualitative and survey research: codebooks, coding open-ended responses with human checks, transcripts and IRB, and survey question design.
 lede: AI can speed up qualitative and survey work: drafting codebooks, pre-coding open-ended responses, and finding problems in survey questions. It also raises the hardest privacy questions and the most subtle validity ones. This page covers both.
 minutes: 20
@@ -7,7 +7,7 @@ minutes: 20
 **Goal:** use AI to make qualitative and survey work faster without giving up confidentiality, transparency or rigor.
 
 ::: warn Start with your IRB and consent forms
-Interview recordings, transcripts and open-ended survey answers often identify people even after names are removed. **Before uploading any of it to an AI tool, check your IRB protocol and consent forms** and ask your IRB if they're silent. See [Privacy, IRB and data](privacy.html). Everything below assumes you're working with data you're allowed to share with the tool, or with made-up examples.
+Interview recordings, transcripts and open-ended survey answers often identify people even after names are removed. **Before uploading any of it to an AI tool, check your IRB protocol and consent forms** and ask your IRB if they're silent. See [What may I share?](../01_Setup_Guides/Privacy_And_Data.html). Everything below assumes you're working with data you're allowed to share with the tool, or with made-up examples.
 :::
 
 ## Hand over / keep
@@ -35,7 +35,7 @@ Interview recordings, transcripts and open-ended survey answers often identify p
 **Possible code** · Short notice. The quote supports timing. It tells us nothing yet about stress. Keep the original words alongside the code.
 :::
 
-[See the same idea with line numbers, coding rules and a start file](../03_Templates/Example_Interview_Coding.html).
+[Download a made-up interview to practice](../03_Templates/examples/interview-excerpt.txt).
 
 ## Building a codebook
 

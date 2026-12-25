@@ -1,8 +1,12 @@
 # Website sources
 
-The website shows this guide. Every page in `README.md`, `00_Start_Here`, `01_Setup_Guides`, `02_RA_Workflows` and `03_Templates` becomes a web page at the same path, with `.html` in place of `.md` and `index.html` in place of `README.md`. Links between guide pages keep working. Links to repo files that aren't web pages, such as `AGENTS.md` and `LICENSE`, show as plain text.
+The website shows this course. `website/build.py` turns the pages listed in `GUIDE` into web pages at the same path, with `.html` in place of `.md` and `index.html` in place of `README.md`. Links between pages keep working.
 
-The site also has a **Step-by-step walkthroughs** section at `walkthroughs/`: longer, click-by-click pages for social science PhD students who don't code.
+Two guide pages keep an older web address, because other Econ101 pages link to it. They are listed in `KEPT_ADDRESS`.
+
+**Old addresses.** Pages that were merged in the beginner redesign still open. `website/forwards.json` lists each old address and the page it leads to. The build stops if a target is missing. The matching `.md` file in the guide folders is a one-line pointer for people who read on GitHub. If you retire a page, add a line there instead of deleting the address.
+
+Seven longer research pages live in `website/pages/` and are built into `walkthroughs/`.
 
 | Folder | What it holds | Edit it? |
 |---|---|---|
@@ -14,7 +18,7 @@ The site also has a **Step-by-step walkthroughs** section at `walkthroughs/`: lo
 
 Edit the Markdown file as usual, then rebuild (below). To add a guide page, also add a line to `GUIDE` in `website/build.py`, which sets the order and menu titles.
 
-The first time a technical word appears on a page, such as *branch*, *script* or *repository*, the site underlines it, shows its meaning when you point at it, and links it to the glossary. The meanings come from `00_Start_Here/Glossary.md`, and the list of words is `TERMS` in `website/build.py`. To add a word, add it to both.
+The first time a word such as *prompt* or *token* appears on a page, the site links it to the page of words. The meanings are the headings of `00_Start_Here/Glossary.md` and the bold text below them. The list of words is `TERMS` in `website/build.py`.
 
 ## Edit a walkthrough page
 
@@ -52,14 +56,16 @@ This rewrites `site/`. Open `site/index.html` in a browser to look at it. Commit
 
 ## Course maintenance · Research Tools 1.0.0
 
-The main README supplies the home conversation blockquote and the Getting Started, Go Deeper and Resources headings. Keep these headings and the first blockquote when editing. The three indexes live in 00, 02 and 03. Setup guides remain in 01. Use ordinary Markdown links for GitHub reading. Guide links into website/pages are mapped to walkthrough pages in the downloaded site.
+The main README supplies the home conversation blockquote and the Getting Started, Go Deeper and Resources headings. Keep these headings and the first blockquote when editing.
 
-The checking walkthrough uses `{{mia_check}}` to insert the worked evidence from `00_Start_Here/Check_One_Answer.md` up to “You can stop”. Keep the source fictional. The first conversation owns the four-line handoff. Avoid reordering existing checkbox items because local state uses their positions. Recheck old URLs and heading IDs, the no-script menu, manual copying, keyboard focus, both themes and narrow screens after rebuilding.
+Other pages and checks depend on the anchors in `00_Start_Here/Troubleshooting.md`, `#peer-review` in `02_RA_Workflows/10_Reporting_AI_Use.md`, `#check-one-sentence` in `website/pages/checking.md` and the short checklist in `00_Start_Here/First_Conversation.md`. Keep them.
+
+Markdown inside `<details>` is not converted. Write the text inside a fold as HTML.
 
 ## Catalog, search and reused text
 
-- `econ101.catalog.json` (repo root) lists lessons, topics, reference and error entries, and the four learning paths. Add an entry when you add a lesson. The build stops if an address or anchor is missing, an id repeats or prerequisites loop. Keep published ids.
-- The search box on the Reference page reads `assets/search-index.js`, which the build writes from the catalog and page text.
+- `econ101.catalog.json` (repo root) lists lessons, topics, reference and error entries, and the page order for each menu group. Add an entry when you add a lesson. The build stops if an address or anchor is missing, an id repeats or prerequisites loop. Keep published ids.
+- `assets/search-index.js` holds the search data, which the build writes from the catalog and page text.
 - In a walkthrough, `{{page:path.md}}` shows a whole guide page and `{{block:path.md}}` its first fenced block. Edit the guide file, not a copy.
 - `.txt` and `.csv` files under the four guide folders are copied to the site as starting files.
 - `legacy_checks.json` records checklist items as they were before checkbox keys. It moves a reader's saved ticks to the same item. Don't edit it.

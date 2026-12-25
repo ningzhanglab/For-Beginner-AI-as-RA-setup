@@ -1,4 +1,4 @@
-title: Teaching and TA work
+title: Teaching
 description: Use AI responsibly as a teaching assistant or instructor: explanations, practice problems, solutions you verify, rubrics, feedback drafts, and academic integrity.
 lede: Most PhD students teach. AI can help you prepare clear explanations, practice problems and rubrics in a fraction of the time. Grading, judging students and anything with student records needs much more care.
 minutes: 12

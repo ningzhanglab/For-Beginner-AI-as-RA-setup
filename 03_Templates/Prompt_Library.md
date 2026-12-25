@@ -1,4 +1,4 @@
-# Prompt Library
+# Prompt library
 
 **Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 

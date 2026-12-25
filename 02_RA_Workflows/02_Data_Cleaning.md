@@ -1,98 +1,142 @@
-# 02 Data Cleaning
+# Data and code
 
-**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
+**How much of my data and code can I give to AI?**
 
-**Which language?** Mia knows some Stata. This page shows R. The [step-by-step page](../website/pages/data-and-code.md) shows the same work in Stata. Use the one you can run.
+*Mia, the data and the replies on this page are made up for teaching.*
 
-**Mia's goal:** one clean county-year panel (2010 to 2019) built from three raw public files: county employment counts, state minimum wage histories, and county population. Every step scripted, every dropped row explained.
+**Before this page:** [What may I share?](../01_Setup_Guides/Privacy_And_Data.md) You can do the exercises without an account and without programming.
 
-## Hand over / keep
+**The short answer:** ask the AI for the **steps or the code**, not for a cleaned file. You run it, you decide about odd values, and you check the number of rows.
 
-| Hand over to the AI | Keep for yourself |
-|---|---|
-| Writing cleaning, merging and reshaping code | Deciding the sample and what counts as an error |
-| Drafting a data dictionary from columns and the codebook | Checking definitions against the official documentation |
-| Writing checks: duplicates, missing values, ranges, row counts | Reading the check results and deciding what to do |
-| Explaining a confusing codebook entry | Confirming it with the data provider's documentation |
+## You will learn
 
-## Step 1: Describe the data without uploading what you shouldn't
+- Describe your data without sending it.
+- Keep the decisions that belong to you.
+- Check a result with three simple tests.
 
-For public data (Mia's case), upload a sample of each file or the whole file if small. For restricted data, give only the column names, types and codebook (see [Privacy and data](../01_Setup_Guides/Privacy_And_Data.md)).
+## Who does what?
 
-```text
-Here are the first 20 rows and the column list of three files:
-- qcew_county.csv (county employment by industry and age group)
-- state_minwage.csv (state minimum wage by year)
-- county_pop.csv (county population by year)
-Plus the codebook for qcew_county.csv.
+| | You | AI |
+| --- | --- | --- |
+| **The data** | Know where they come from and who may see them | Sees a description or made-up rows |
+| **The rules** | Decide who counts and what is an error | Lists possible problems |
+| **The code** | Run it and look at the result | Writes and explains it |
+| **The result** | Say what it means | Helps you find mistakes |
 
-Before writing any code: describe each file's unit of observation, the key
-columns for merging, and anything that looks inconsistent (codes, formats,
-missing values). Ask me questions about anything ambiguous.
-```
+**Why code and not a cleaned file?** In a cleaned file you cannot see what was changed. Code shows every step, and you can run it again next year.
 
-Answer its questions. Record the answers in `decisions.md`.
+## Describe the data
 
-**Practice files** (fictional, tiny): [county employment](examples/qcew_county.csv), [state minimum wage](examples/state_minwage.csv) and [county population](examples/county_pop.csv). One county code has lost its leading zero. Find it before you merge: 3 counties over 2 years should give 6 rows, and a careless merge gives 4.
-
-## Step 2: Ask for a script, not a cleaned file
+Mia has a survey about wages. The real file must not leave the computer. So Mia sends a description and three made-up rows:
 
 ```text
-Write code/01_clean.R (R, tidyverse) that:
-1. Reads the three raw files from data/raw/ without modifying them.
-2. Pads county FIPS codes to 5 digits and state FIPS to 2.
-3. Keeps 2010-2019 and counties with population over 20,000.
-4. Merges to one row per county-year.
-5. Prints row counts after every step and lists unmatched keys from each merge.
-6. Writes data/clean/county_panel.csv.
-Comment each step in plain English. Don't impute missing values; flag them.
+I have a survey with one row per person. The rows below are made up.
+Columns: person_id, age, education, hourly_wage (dollars per hour).
+
+12, 37, college, 15.69
+13, 55, college, 21.49
+14, 25, secondary, -99
+
+Do not calculate anything yet.
+Which values look odd? What must I look up before I use them?
 ```
 
-Asking for a script, not a finished file, means every choice is visible and rerunnable.
+**You should see** a question about −99. Nobody earns minus 99 dollars an hour. In many surveys, such a number means "no answer". **Only the description of the data, the codebook, can tell you.** The AI can guess, but it cannot know.
 
-## Step 3: Run it yourself and read the log
+## Decide, then ask for code
 
-Run the script from a fresh session. Paste the printed row counts back if something looks off:
+Mia looks in the codebook. It says: "−99 = not reported." Now Mia decides: leave these people out of the average, and say how many there are.
 
 ```text
-After the merge with state_minwage, rows went from 18,200 to 17,760.
-Which 440 rows were lost, and why? Write code to list them.
+The codebook says that -99 means "not reported".
+Write Python code that
+1. does not change the original file,
+2. treats -99 as missing,
+3. prints how many wages are missing and how many are used,
+4. prints the average hourly wage.
+Explain each step in one simple sentence.
 ```
 
-## Step 4: Add checks that fail loudly
+## Test it on rows you can calculate yourself
 
-```text
-Add assertions at the end of 01_clean.R that stop the script if:
-- any county-year appears twice
-- teen employment is negative or above total employment
-- the effective minimum wage (the higher of the state and federal rates) is
-  below the federal minimum for that year
-- more than 5% of rows have missing teen employment
-```
+| | Calculation | Average |
+| --- | --- | --- |
+| **Wrong: −99 counts as a wage** | (15.69 + 21.49 − 99) / 3 | −$20.61 |
+| **Right: −99 is missing** | (15.69 + 21.49) / 2 | $18.59 |
 
-## Step 5: Document it
+If the code gives $18.59 for the three rows and says "1 missing, 2 used", it passes this test. Then run it on the real file, on your own computer.
 
-```text
-Write data/clean/README.md: a data dictionary for county_panel.csv
-(variable, type, unit, source file, construction), followed by a list of
-every sample restriction with the number of rows it removed.
-Use only what the script and codebook say.
-```
+With only three rows, the mistake is easy to see. In a file with thousands of rows, a few codes can shift the average just a little. **The code runs without an error, and the result is still wrong.**
 
-**Read the result** · In this fictional example 18,200 rows go into a merge and 17,760 come out. The difference is 440. Check unmatched keys and duplicates before interpreting that difference as 440 lost observations. In *Reading Python for Research*, compare the selected year with the chart title. Matching row counts alone cannot confirm the year.
+## Three tests for every result
 
-## Check
+1. **Count the rows** before and after each step. Can you explain every row that is missing?
+2. **Look at the smallest and the largest value.** Are they possible?
+3. **Calculate a small example by hand** and compare.
 
-- [ ] Raw files unchanged (check file dates or Git)
-- [ ] Script runs start to finish on your computer
-- [ ] Row counts at each step make sense; unmatched keys explained
-- [ ] Spot-check 3 county-years by hand against the raw files
-- [ ] Summary statistics (means, min, max by year) look plausible
-- [ ] Data dictionary definitions match the official codebook
+<div data-econ-kit>
+<fieldset class="quiz"><legend>Before the code runs, the file has 1,000 rows. Afterwards it has 940. The AI says: "The data are clean." What do you ask first?</legend>
+<div><label><input type="radio" name="rows"> Which 60 rows are gone, and which rule removed them?</label><p class="ok"><b>Yes.</b> Perhaps they are duplicates. Perhaps they are all people with low wages.</p></div>
+<div><label><input type="radio" name="rows"> Can the code run faster?</label><p><b>Not now.</b> First you need to know whether it is right.</p></div>
+<div><label><input type="radio" name="rows"> Which average is higher?</label><p><b>Not first.</b> The average depends on who is still in the file.</p></div></fieldset>
+</div>
 
-## Watch out
+## May the AI open the file itself?
 
-- **Leading zeros.** FIPS codes read as numbers lose them; merges then fail silently.
-- **Silent drops.** Inner joins drop unmatched rows without warning. Always print counts.
-- **Invented fixes.** An AI may "clean" a strange value by guessing. Ask it to flag, not fix.
-- **Units.** Thousands vs. units, nominal vs. real dollars. State units in the brief.
+| Way | The AI sees | Use it for |
+| --- | --- | --- |
+| **Description only** | Names of columns, made-up rows | Anything private or restricted |
+| **Upload in the chat** | The whole file | Public or made-up data |
+| **Agent in a folder** | Everything it opens in this folder | Public data, with a copy, after [Let AI change files](../01_Setup_Guides/Set_Up_A_Coding_Agent.md) |
+
+Error messages and results can also show private rows. Look at them before you paste them.
+
+<div data-econ-kit>
+<div class="warn"><b>"The file stays on my computer" may not be true</b><p>An agent runs on your computer, but the text it reads normally goes to the AI company. Do not open restricted data with it unless the people responsible for the data have approved exactly this.</p></div>
+</div>
+
+## Where do I learn the code?
+
+This page is about working with AI. For the code itself, go to the Python course:
+
+- [Load a data file](https://econ101.net/python/lessons/02-data/01-loading-data.html)
+- [Missing values](https://econ101.net/python/topics/missing-values.html)
+- [Check code that an AI wrote](https://econ101.net/python/lessons/05-workflow/04-checking-ai.html)
+
+You do not have to write the code from memory. But you should be able to say what each step does. If you cannot, ask: "Explain line 4 to somebody who has never programmed."
+
+## Practice
+
+**1. Who decides?**
+
+- a) Whether people over 65 belong in the study.
+- b) How to write the command that keeps ages 16 to 65.
+- c) Whether a wage of $900 an hour is a typing mistake.
+
+<details><summary>Solution 1</summary>
+<p>a) You. It depends on your question. b) The AI can write it, and you check it. c) You, with the codebook or the people who collected the data. The AI can only point it out.</p>
+</details>
+
+**2. Find the mistake.** The AI writes: "I replaced the missing wages with the average so that no rows are lost." Mia did not ask for this. Why does it matter?
+
+<details><summary>Solution 2</summary>
+<p>It invents wages for people who did not answer. The average stays the same, but the wages look more alike than they are, and later results can change. This is a decision for Mia. If Mia ever does it, the paper has to say so.</p>
+</details>
+
+## Common problems
+
+**The code stops with an error.** Copy the whole message, without private data, and the lines around it. Say what you expected.
+
+**It works for the AI, but not for me.** Your file may have other names or another place. Ask for the names it expects and compare.
+
+**I get a different number each time.** Do not let the chat calculate from memory. Run code, and keep the code with the result.
+
+**It changed the method to remove the error.** Ask: "Does this change who is counted or how the result is calculated?" If yes, you decide.
+
+## Remember
+
+- Code, not a cleaned file. You run it.
+- The codebook decides what a value means.
+- Count rows, look at the extremes, calculate a small example.
+
+**Next:** [Say that I used AI](10_Reporting_AI_Use.md)
