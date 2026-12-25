@@ -1,90 +1,112 @@
-# What can I ask before I have data?
+# How do I start?
 
-You are preparing for a seminar. Your supervisor wants a way to compare countries in 2007. You have a question and no data yet.
+**ChatGPT or Claude: how do I start?**
 
-> **Finished plan** · Draw a scatter plot. Each dot represents one country. Put GDP per person on the horizontal axis and life expectancy at birth in years on the vertical axis. Leave the finding open.
+*Checked against the official help pages on December 24, 2026. We have not tried the steps with a new account.*
 
-Read here without an account. The conversation below is a teaching simulation. No files or tools are connected.
+**Before this page:** [What is AI?](What_An_AI_RA_Can_Do.md)
 
-## Where do I type?
+**The short answer:** both can explain, write, read files and help with code. Pick one, use the free version for a week, and learn it well. You can change later.
 
-Read the two messages below first. If you want to try the exchange, open a new chat in a tool your institution allows. Find the box where you type a message. Copy just the request below, press Send and read the reply. You can ask a second question in the same conversation. No attachment is needed.
+## You will learn
 
-**Which assistant am I using?** Look at the materials you actually shared and the permissions you granted.
+- Choose one app without comparing for days.
+- Ask a first question and a follow-up.
+- Find a chat again, or delete it.
 
-| In this example | What the assistant has | What you check |
-|---|---|---|
-| Chat | Your question only | A proposed chart is a plan. There is no evidence for a number yet. |
-| Chat with a file | A copy of an approved teaching table | Compare one quoted row with your copy. A newer file on your laptop may differ. |
-| Agent with editing access | Permission to work in a particular folder or repository | Check the actual files and changes before keeping an edit. |
+## Which one?
 
-An **agent** can take actions using tools it has permission to use. A file name in a message gives no such permission. Use only public practice material here. [See how to check access](What_An_AI_RA_Can_Do.md#what-can-ai-actually-see).
+Answer these questions in order. Stop at the first yes.
 
-## Read the request
+1. **Does your university give you one?** Use that. Ask the IT office which tool is approved and for what kind of material.
+2. **Do your coauthors or classmates already use one?** Use the same one. It is easier to help each other.
+3. **Neither?** Take the one you can open and sign in to where you live. Both have a free version, and both work in a browser.
 
-A **prompt** is the task you give the assistant. Notice how this one names the year and says what is missing.
+You do not need to pay to follow the first pages of this course. Think about a paid plan only when you often reach a limit, or need something that the free version does not have. The [comparison table](../03_Templates/Reference.md) lists the differences.
 
-```text
-I want to compare income and life expectancy across countries in 2007. I have not shared any data. Suggest one chart, explain what each point would mean, and tell me what you cannot conclude. Do not invent results or write code.
-```
+## Open it
 
-## Look at the reply
+<div data-econ-kit>
+<div class="tabs"><fieldset><legend class="sr">Which app do you use?</legend><label><input type="radio" name="app2" value="a" checked>ChatGPT</label><label><input type="radio" name="app2" value="b">Claude</label></fieldset>
+<p class="pa">Go to <b>chatgpt.com</b> and create an account or sign in. Type the address yourself. Search results can show copies made by others.</p><p class="pb">Go to <b>claude.ai</b> and create an account or sign in. You must be at least 18. Type the address yourself. Search results can show copies made by others.</p></div>
+</div>
 
-> **AI · Example reply**  
-> Use a scatter plot. Each point could represent one country. I would need the data to describe the pattern. This comparison alone would not establish causation.
+**You should see** a large box for your message, a list of your chats at the side, a plus sign for adding files, and the name of the model near the box. Ignore everything else for now.
 
-A dot farther right represents a country with higher GDP per person. A dot higher up represents longer life expectancy. Until we see the data, we cannot describe the pattern.
+## Your first chat
 
-**Keep** the chart idea. **Check** that each dot is a country. An average for a country tells us little about which individuals live longer.
-
-## Catch an unsupported number
-
-> **Invented mistake** · “The correlation is 0.82.”
-
-Look back at the request. There are no observations and no calculation. Leave that number out, even if the assistant repeats it. Ask for this repair.
+**1. Paste this and send it:**
 
 ```text
-List the evidence you actually had. Remove results you cannot support.
+Explain the word "inflation" to someone who has never studied economics.
+Use two sentences and one example from a supermarket.
 ```
 
-**A usable revision** · We can plan a country comparison for 2007. The pattern is still unknown.
+**You should see** a short answer that you can judge yourself. Here is one possible reply:
 
-## Try it yourself
+> **AI · Simulated reply** · Inflation means that prices in general rise over time, so the same money buys less. If a basket of food cost $50 last year and the same basket costs $52 now, its price went up by 4%.
 
-Optional. In an approved chat tool, open a new conversation. Sign in only if required. Paste the first request alone and send it. Look for one chart, one country per point and a clear limit. Different wording is fine.
+**2. Check it.** The increase is $2, and 2 divided by 50 is 4%. That is right. But one basket is not "prices in general". The example shows one price change, not the whole idea.
 
-**No account or no copy button?** Read both replies here. You can select the text manually. If the tool tries to use other sources, keep the exercise on this page.
-
-## Keep your brief
-
-A brief is a short note telling someone what work you need. Here is yours.
+**3. Ask a follow-up in the same chat:**
 
 ```text
-Question — In 2007, did countries with higher GDP per person tend to have longer life expectancy?
-Materials — Use only this question. No data supplied.
-Limits — Do not invent figures, report a result or infer causation.
-Output — Plan a scatter plot with one point per country and explain what data are needed.
+One basket is not all prices. Correct the example in one sentence.
 ```
 
-Copy these four lines into a new plain-text document. Save it under a new name and reopen it. Copying alone leaves the text on the clipboard. Nothing was saved by this page.
+You did not repeat the topic. The app used your earlier messages. That is **context** at work.
 
-**You can stop here.** You have a plan for a chart. In *Markdown for Research Notes*, [open the guided editor](https://ningzhanglab.github.io/Markdown-for-Beginners/start-here/practice/?example=brief) or [read the starter on GitHub](https://github.com/ningzhanglab/Markdown-for-Beginners/blob/main/00_Start_Here/Markdown_First_Note.md). Use a new practice folder, separate from Mia’s GitHub example. Put your question under **Question**, the chart you need under **Evidence to find**, and your materials and restrictions under **Limits**. If the course is unavailable, copy this example into a fresh file called `notes.md` and reopen it. Avoid overwriting an existing note.
+## Three habits from the first day
 
-```markdown
-# Seminar note
+- **One topic, one chat.** Start a new chat when you change the subject.
+- **Give a chat a clear name.** "Inflation, week 3" is easier to find than "New chat".
+- **Keep good answers outside the app.** Copy what you need into your own notes, together with where you checked it.
 
-## Question
-In 2007, did countries with higher GDP per person tend to have longer life expectancy?
+To rename or delete a chat, open the menu beside its name in the list. Deleting it removes it from your list at once. Both companies say that they normally remove it from their systems within 30 days, with some exceptions. So deleting is not a way to take back something you should not have shared.
 
-## Evidence to find
-- A scatter plot for 2007 with one point per country
-- Check the source, units and data needed for each axis.
+<div data-econ-kit>
+<fieldset class="quiz"><legend>You finished a chat about inflation. Now you want help with an email to your landlord. What do you do?</legend>
+<div><label><input type="radio" name="newchat"> Go on in the same chat</label><p><b>It works, but it is not best.</b> The old topic stays in the context and can get in the way.</p></div>
+<div><label><input type="radio" name="newchat"> Start a new chat</label><p class="ok"><b>Yes.</b> A new subject gets a clean start, and you will find both chats again.</p></div>
+<div><label><input type="radio" name="newchat"> Open an account with the other company</label><p><b>No need.</b> One account can hold many chats.</p></div></fieldset>
+</div>
 
-## Limits
-- Use only the question. No data supplied.
-- Do not invent figures, report a result or infer causation.
-```
+## Did it work?
 
-**When the assistant starts editing files.** Ask it to change only the heading. Compare every changed line with your saved copy. If it also changed 2007, keep the original year. [Watch Mia spot an extra edit in GitHub](https://ningzhanglab.github.io/Github-for-Beginners/#step-14). Her wage study is a separate fictional example.
+- [ ] I sent one question and got an answer.
+- [ ] I found one thing to check or correct.
+- [ ] I gave the chat a name and can find it again.
 
-Continue with [what the assistant saw](What_An_AI_RA_Can_Do.md#what-can-ai-actually-see), or [expand this into a full task brief](../03_Templates/Task_Brief.md).
+## Practice
+
+**1. Your turn.** Choose one word from a course you know well. Ask for an explanation in two sentences and one example. Find one thing that you would say better.
+
+<details><summary>Solution 1</summary>
+<p>There is no single right answer. Look for three things: Is the definition the one your course uses? Does the example really show the idea? Is something important missing? Choose a topic you know, so that you can see the mistakes.</p>
+</details>
+
+**2. Improve the request.** Somebody writes "Tell me about unemployment" and gets two pages. How can they get what they need?
+
+<details><summary>Solution 2</summary>
+<p>Say who it is for, how long it should be and what it is about. For example: "Explain the difference between unemployed and not in the labor force. Two sentences, for a first-year student."</p>
+</details>
+
+## Common problems
+
+**It asks me to pay.** Look for the free version and close the offer. You can go on without it.
+
+**I cannot sign in, or it is not available here.** Not every country is supported. Do not buy an account from a stranger. Ask your university.
+
+**My screen looks different.** The apps change often. Look for the same four things: message box, chat list, plus sign, model name.
+
+**It answers in another language.** Write "Answer in English" in your message.
+
+## Remember
+
+- One app is enough. Start with the free version.
+- One topic, one chat.
+- First ask about something you can judge yourself.
+
+**Next:** [What may I share?](../01_Setup_Guides/Privacy_And_Data.md)
+
+Sources: [getting started with Claude](https://support.claude.com/en/articles/8114491-getting-started-with-claude), [how ChatGPT keeps chats](https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt), [how Claude keeps chats](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data).

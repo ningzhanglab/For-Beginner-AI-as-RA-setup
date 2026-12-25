@@ -1,96 +1,145 @@
-# 05 Writing and LaTeX
+# Edit my text
 
-**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
+**How do I let AI edit my text without changing the meaning?**
 
-**Mia's goal:** turn her notes and results into a clear 3-page research proposal in LaTeX, in her own voice, with every number and citation correct.
+*Mia's text and the replies on this page are made up for teaching.*
 
-The AI is an excellent editor and LaTeX helper. It is a risky author: it can smooth away your meaning, change a number, or add a claim you didn't make. Keep the ideas and the words yours; let the AI help with clarity and formatting.
+**Before this page:** [Ask and check](../00_Start_Here/Check_One_Answer.md) You can do the exercises without an account.
 
-## Hand over / keep
+**The short answer:** write the first draft yourself. Give the AI one paragraph and one task. Then compare numbers, cause words and limits with your original.
 
-| Hand over to the AI | Keep for yourself |
-|---|---|
-| Tightening and clarifying your draft | The argument, the claims and the contribution |
-| Pointing out unclear sentences and gaps in logic | Deciding what to change |
-| LaTeX formatting: tables, equations, figures, Beamer slides | Checking numbers in tables against your output |
-| Converting regression output to a LaTeX table | Citations: from Zotero, not from the AI |
-| Feedback as a skeptical reader or referee | Final wording of anything submitted under your name |
+## You will learn
 
-## Prompts
+- Choose between feedback and editing.
+- Protect the parts that must not change.
+- Find a change in meaning.
 
-### Edit without changing meaning
+**First check the rules.** Your course or journal may not allow AI help, or may want you to report it. See [Say that I used AI](10_Reporting_AI_Use.md)
 
-```text
-Edit this paragraph for clarity and concision. Rules:
-- Do not change any number, variable name, citation, equation or technical term.
-- Keep my voice; don't add claims.
-- Show the edited version, then list each change and why.
-```
+## Feedback or editing?
 
-### Review without rewriting
+| You want | Ask for | Who changes the text? |
+| --- | --- | --- |
+| To know what is unclear | **Feedback** | You |
+| To correct language | **Editing** | The AI proposes, you decide |
+| A finished text from nothing | Better not | It would not be your argument |
+
+**Start with feedback.** You learn more, and your text stays yours.
 
 ```text
-Read my introduction as a skeptical economics referee. List the 5 biggest
-problems (unclear question, weak motivation, missing identification
-discussion, overclaiming). Don't rewrite it.
+Read the paragraph below like a tired reader who is not an expert.
+Do not rewrite it.
+1. Say in one sentence what you think my main point is.
+2. Name the two sentences that are hardest to follow, and say why.
+3. Which claim needs evidence?
 ```
 
-### LaTeX help
+If the main point it names is not yours, change the paragraph.
+
+## Edit one paragraph
+
+Mia has written:
+
+> Teenage employment was 1.2 percent lower in counties with a higher minimum wage, but the estimate is imprecise. The higher minimum wage may be associated with fewer jobs for teenagers. We cannot observe hours of work.
+
+Mia asks:
 
 ```text
-Turn this regression output into a LaTeX table with booktabs: coefficients
-with standard errors in parentheses, stars at 10/5/1%, a note row for fixed
-effects and clustering. Copy the numbers exactly; don't round them further.
+Make this paragraph easier to read.
+Do not change numbers, units, technical words or how sure I am.
+Do not add anything new.
+Then list every change with the old and the new words.
 ```
+
+This comes back:
+
+> **AI · Simulated reply** · A higher minimum wage caused a 1.2 percent drop in teenage employment. This shows that fewer teenagers find jobs and that they work fewer hours.
+
+It reads well. **But it is no longer Mia's result.** Compare the two before you go on.
+
+<details><summary>Show the changes in meaning</summary>
+<ol>
+<li><strong>A cause appeared.</strong> "May be associated with" became "caused".</li>
+<li><strong>The doubt is gone.</strong> "The estimate is imprecise" is missing.</li>
+<li><strong>A new claim appeared.</strong> Mia cannot see hours. The new text says that they fall.</li>
+<li><strong>The list of changes is missing,</strong> although Mia asked for it.</li>
+</ol>
+</details>
+
+A version that keeps the meaning:
+
+> Teenage employment was 1.2 percent lower in counties with a higher minimum wage. However, this estimate is imprecise, so the link remains uncertain. We cannot observe hours of work.
+
+## Five things to compare
+
+Put the old and the new text next to each other. Check in this order:
+
+1. **Numbers and units:** percent or percentage points, years, dollars.
+2. **Cause words:** "is linked to", "leads to", "causes".
+3. **How sure:** "may", "suggests", "shows", "proves".
+4. **Limits:** who, where, when, and what you cannot see.
+5. **References:** same source at the same sentence, and nothing new.
+
+Use *Compare* in Word or the history in your editor. Accept the changes one at a time.
+
+<div data-econ-kit>
+<fieldset class="quiz"><legend>You wrote "suggests". The edited text says "demonstrates". The rest is better than before. What do you do?</legend>
+<div><label><input type="radio" name="sug"> Accept everything</label><p><b>No.</b> "Demonstrates" claims more than you can show.</p></div>
+<div><label><input type="radio" name="sug"> Take the better parts and put "suggests" back</label><p class="ok"><b>Yes.</b> You can accept one change and refuse another.</p></div>
+<div><label><input type="radio" name="sug"> Throw everything away</label><p><b>Not necessary.</b> Only this word changes the claim.</p></div></fieldset>
+</div>
+
+## If English is not your first language
+
+Ask for an explanation together with the correction. Then you learn something for the next text:
 
 ```text
-This LaTeX document fails to compile with the log below. Explain the cause
-and give the smallest fix.
+Correct only grammar and word choice in the paragraph below.
+Keep my sentences where they are correct.
+For each correction, say in a few simple words why.
 ```
 
-### Slides
+Read the result aloud. Is there a word you would never use, or cannot explain? Replace it with your own.
 
-```text
-Make a 10-slide Beamer outline for a 15-minute talk on this proposal:
-question, why it matters, data, design, preliminary result, next steps.
-One idea per slide. Use only facts from the attached proposal.
-```
+<details><summary>More: help with LaTeX, tables and slides</summary>
+<ul>
+<li><strong>LaTeX error:</strong> paste the error message and the few lines around it. Ask for the smallest correction. See <a href="https://econ101.net/latex/">LaTeX for Academic Writing</a>.</li>
+<li><strong>Tables:</strong> let your code write the table. If you type or paste numbers through a chat, compare every one.</li>
+<li><strong>Slides:</strong> ask for an outline with one message per slide. Then check whether the message is really in your paper.</li>
+</ul>
+</details>
 
-## Applications and personal statements
+## Practice
 
-Statements of purpose and personal statements should be your own story in your own words; many programs say so explicitly. Using AI as a reviewer ("which paragraph is weakest?") is usually fine; letting it write your experiences is not. Read each program's policy.
+**1. What changed?**
 
-## Check the meaning after an edit
+- Before: "In our sample, 62% of the firms raised prices."
+- After: "Most firms raised prices."
 
-Teaching simulation, separate from Mia. Imagine you have checked the 2007 country chart and its source notes.
+<details><summary>Solution 1</summary>
+<p>Two things. The number is gone, and so is "in our sample". The new sentence sounds as if it were about all firms.</p>
+</details>
 
-> **Original** · Higher GDP per person is associated with longer life expectancy in this sample.
+**2. Limit the task.** You want to shorten a 200-word paragraph to 150 words. It has two numbers and one reference. Write the request.
 
-> **Suggestion** · Higher income causes people to live longer.
+<details><summary>Solution 2</summary>
+<p>For example: "Shorten this paragraph to about 150 words. Keep both numbers with their units, and keep the reference at the same claim. Do not make any claim stronger. List what you left out."</p>
+</details>
 
-**Reject** the new causal claim. It also drops the sample restriction and switches from countries to people.
+## Common problems
 
-```text
-Keep the year, the country comparison and the association.
-Make the sentence easier to read without adding a causal claim.
-```
+**It sounds good, but not like me.** Ask for fewer changes, or only for feedback. Give it a paragraph of yours as an example.
 
-**Possible revision** · In this 2007 sample, countries with higher GDP per person tended to have longer life expectancy.
+**It rewrites everything.** Give it one paragraph at a time and write: "Change as little as possible."
 
-In *LaTeX for Academic Writing*, compare the sentence in the `.tex` source, then reopen the finished PDF. In *GitHub for Research*, review the text difference. Without files, compare the two sentences above. If you only have the original brief, leave the finding open.
+**It added a reference.** Take it out. Look for a source yourself if the claim needs one.
 
-## Check
+**Somebody says that my text looks like AI.** Programs that claim to detect AI can be wrong. Keep your drafts and notes, and show how the text developed.
 
-- [ ] Every number in the text and tables matches your output files
-- [ ] Every citation key is in your Zotero-exported `.bib`
-- [ ] No claim appears that you didn't make
-- [ ] The document compiles cleanly
-- [ ] AI use is noted in your [AI use log](../03_Templates/AI_Use_Log.md) and disclosed where required
+## Remember
 
-## Watch out
+- Your draft first. One paragraph, one task.
+- Compare numbers, cause words, doubt, limits, references.
+- If you cannot explain a sentence, do not hand it in.
 
-- **Number drift.** Editing can change "0.032" to "3.2%" or round it. Compare tables cell by cell.
-- **Citation creep.** An AI may add "(Smith, 2019)" to support a sentence. Delete any citation you didn't put there.
-- **Voice loss.** Text that sounds generic usually is. Read it aloud; if it doesn't sound like you, revise.
-
-For LaTeX basics and templates, see [LaTeX for Beginners](https://github.com/ningzhanglab/LaTeX-for-Beginners). For an editing assistant that never changes your terms, symbols, numbers or citations, see the `econ-write` skill in [Econ Agent Skills](https://github.com/ningzhanglab/Econ-Agent-Skills).
+**Next:** [Data and code](02_Data_Cleaning.md)

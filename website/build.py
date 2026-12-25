@@ -38,12 +38,13 @@ import shutil
 from pathlib import Path
 
 import markdown
+from markdown.extensions.toc import slugify as heading_id
 
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent
 OUT = REPO / "site"
 SITE_NAME = "AI as Your Research Assistant"
-LAST_CHECKED = "21 December 2026"
+LAST_CHECKED = "24 December 2026"
 CATALOG = REPO / "econ101.catalog.json"
 # Checklist text and position before checkbox keys existed, so saved ticks move
 # to the same item and never to a different one.
@@ -55,98 +56,63 @@ STARTERS = (".txt", ".csv")
 GUIDE = [
     ("", [("README.md", "Home")]),
     ("Getting Started", [
-        ("00_Start_Here/README.md", "Six short steps"),
-        ("00_Start_Here/Learn.md", "Learn: choose a path"),
-        ("00_Start_Here/Quick_Start.md", "Quick start"),
-        ("00_Start_Here/First_Conversation.md", "Your first conversation"),
-        ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What an AI RA can and can't do"),
-        ("00_Start_Here/Ground_Rules.md", "Ground rules"),
-        ("00_Start_Here/Check_One_Answer.md", "Check one answer"),
-        ("00_Start_Here/First_Task_In_15_Minutes.md", "Your first task in 15 minutes"),
-        ("00_Start_Here/Limit_What_Changes.md", "Only change what I asked"),
-        ("00_Start_Here/Try_A_New_Passage.md", "Try a new passage"),
-        ("00_Start_Here/Topics.md", "Topics A to Z"),
-        ("00_Start_Here/Troubleshooting.md", "Troubleshooting"),
-        ("00_Start_Here/Glossary.md", "Glossary"),
-    ]),
-    ("Setup guides", [
-        ("01_Setup_Guides/README.md", "Setup guides"),
-        ("01_Setup_Guides/Choose_Your_Tools.md", "Choose your tools"),
-        ("01_Setup_Guides/Set_Up_A_Chat_Project.md", "Set up a chat project"),
-        ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Set up a coding agent (optional)"),
-        ("01_Setup_Guides/Privacy_And_Data.md", "Privacy and data"),
+        ("00_Start_Here/README.md", "Learning path"),
+        ("00_Start_Here/What_An_AI_RA_Can_Do.md", "What is AI?"),
+        ("00_Start_Here/First_Conversation.md", "How do I start?"),
+        ("01_Setup_Guides/Privacy_And_Data.md", "What may I share?"),
+        ("00_Start_Here/Check_One_Answer.md", "Ask and check"),
+        ("01_Setup_Guides/Choose_Your_Tools.md", "Which model?"),
+        ("01_Setup_Guides/Usage_Limits.md", "The five-hour limit"),
+        ("01_Setup_Guides/Set_Up_A_Chat_Project.md", "Projects"),
+        ("01_Setup_Guides/Drive_And_Dropbox.md", "Drive and Dropbox"),
+        ("01_Setup_Guides/Web_Desktop_Or_Phone.md", "Web, desktop or phone?"),
     ]),
     ("Go Deeper", [
-        ("02_RA_Workflows/README.md", "Research tasks"),
-        ("02_RA_Workflows/01_Literature_Review.md", "Literature review"),
-        ("02_RA_Workflows/02_Data_Cleaning.md", "Data cleaning"),
-        ("02_RA_Workflows/03_Replication.md", "Replication (uses code)"),
-        ("02_RA_Workflows/04_Coding_Stata_R_Python.md", "Coding in Stata, R and Python"),
-        ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Writing and LaTeX"),
-        ("02_RA_Workflows/06_Multiple_Files.md", "Work with several files"),
-        ("02_RA_Workflows/07_Conflicting_Sources.md", "Two passages disagree"),
-        ("02_RA_Workflows/08_Screening_And_Batch_Checks.md", "Screen and check a sample"),
-        ("02_RA_Workflows/09_Recovering_A_Task.md", "Recover a task"),
+        ("01_Setup_Guides/AI_With_GitHub.md", "AI with GitHub"),
+        ("01_Setup_Guides/Set_Up_A_Coding_Agent.md", "Let AI change files"),
+        ("01_Setup_Guides/Stop_Repeating_Yourself.md", "Stop repeating myself"),
+        ("02_RA_Workflows/01_Literature_Review.md", "Read and find papers"),
+        ("02_RA_Workflows/05_Writing_And_LaTeX.md", "Edit my text"),
+        ("02_RA_Workflows/02_Data_Cleaning.md", "Data and code"),
+        ("02_RA_Workflows/10_Reporting_AI_Use.md", "Say that I used AI"),
+        ("02_RA_Workflows/08_Screening_And_Batch_Checks.md", "Screen many items"),
     ]),
     ("Resources", [
-        ("03_Templates/Reference.md", "Reference and search"),
+        ("00_Start_Here/Troubleshooting.md", "What went wrong?"),
+        ("03_Templates/Reference.md", "ChatGPT and Claude"),
         ("03_Templates/Cheat_Sheet.md", "Cheat sheet"),
+        ("00_Start_Here/Glossary.md", "Words explained"),
         ("03_Templates/Examples.md", "Examples"),
-        ("03_Templates/Example_Task_Brief.md", "Example: task brief"),
-        ("03_Templates/Example_Evidence_Table.md", "Example: evidence table"),
-        ("03_Templates/Example_Research_Record.md", "Example: research record"),
-        ("03_Templates/Example_Interview_Coding.md", "Example: interview coding"),
-        ("03_Templates/Example_Project_Instructions.md", "Example: project instructions"),
-        ("03_Templates/README.md", "Help and templates"),
-        ("03_Templates/RA_Project_Instructions.md", "RA project instructions"),
-        ("03_Templates/AGENTS_Template.md", "AGENTS.md template (optional)"),
-        ("03_Templates/Task_Brief.md", "Task brief"),
+        ("03_Templates/README.md", "Templates"),
         ("03_Templates/Prompt_Library.md", "Prompt library"),
-        ("03_Templates/Verification_Checklist.md", "Verification checklist"),
-        ("03_Templates/Decision_Log.md", "Decision log"),
+        ("03_Templates/Task_Brief.md", "Task brief"),
+        ("03_Templates/RA_Project_Instructions.md", "Project instructions"),
+        ("03_Templates/AGENTS_Template.md", "AGENTS.md template"),
+        ("03_Templates/Verification_Checklist.md", "Checklist"),
         ("03_Templates/AI_Use_Log.md", "AI use log"),
     ]),
 ]
-WALK_SECTION = "Step-by-step walkthroughs"
+# Two guide pages keep the web addresses that other Econ101 pages link to.
+KEPT_ADDRESS = {
+    "00_Start_Here/Troubleshooting.md": "walkthroughs/troubleshooting.html",
+    "02_RA_Workflows/10_Reporting_AI_Use.md": "walkthroughs/disclosure.html",
+}
+# Old addresses: {old page: page that readers are sent to}
+FORWARDS = json.loads((ROOT / "forwards.json").read_text(encoding="utf-8"))
+WALK_SECTION = "More research uses"
 WALK_DIR = "walkthroughs"
 
 # Walkthroughs: (section, [(slug, menu title)]), built into site/walkthroughs/
 PAGES = [
-    ("", [("index", "Walkthroughs home")]),
-    ("Start here", [
-        ("start", "How to use this site"),
-        ("what-ai-can-do", "What AI can and can't do"),
-        ("ground-rules", "Three ground rules"),
-        ("first-hour", "Your first hour"),
+    ("More research uses", [
+        ("checking", "Check in detail"),
+        ("research-ideas", "Ideas and design"),
+        ("qualitative", "Interviews and surveys"),
+        ("replication", "Replicate a table"),
+        ("teaching", "Teaching"),
     ]),
-    ("Set up", [
-        ("choose-tools", "Choose your tools"),
-        ("chat-project", "Set up a research project"),
-        ("asking-well", "How to ask well"),
-        ("privacy", "Privacy, IRB and data"),
-        ("coding-agent", "Coding agents (optional)"),
-    ]),
-    ("Research tasks", [
-        ("reading-papers", "Read and understand a paper"),
-        ("literature-review", "Literature review"),
-        ("research-ideas", "Ideas and identification"),
-        ("data-and-code", "Data and code, for non-coders"),
-        ("replication", "Replicate a published table"),
-        ("qualitative", "Interviews, text and surveys"),
-        ("writing", "Writing, LaTeX and slides"),
-        ("teaching", "Teaching and TA work"),
-    ]),
-    ("Check and disclose", [
-        ("checking", "Check AI output"),
-        ("disclosure", "Disclosure and ethics"),
-        ("mistakes", "What not to do"),
-    ]),
-    ("Toolkit", [
-        ("worked-example", "A full week, worked example"),
-        ("prompts", "Prompt library"),
-        ("templates", "Templates"),
-        ("troubleshooting", "Troubleshooting"),
-        ("glossary", "Glossary"),
+    ("Resources", [
+        ("worked-example", "Mia's week"),
         ("sources", "Sources and dates"),
     ]),
 ]
@@ -299,16 +265,14 @@ def read_page(slug):
         if ":" in line:
             k, v = line.split(":", 1)
             meta[k.strip()] = v.strip()
-    if "{{mia_check}}" in body:
-        lesson = (REPO / "00_Start_Here/Check_One_Answer.md").read_text(encoding="utf-8")
-        example = lesson.split("\n\n", 1)[1].split("\n\nYou can stop", 1)[0]
-        body = body.replace("{{mia_check}}", example)
     body = re.sub(r"\{\{block:([^}]+)\}\}", lambda m: first_block(m.group(1)), body)
     return meta, body
 
 
 def out_path(src):
     """Repo Markdown path -> site path: README.md files become index.html."""
+    if src in KEPT_ADDRESS:
+        return KEPT_ADDRESS[src]
     path = Path(src)
     if path.name == "README.md":
         return (path.parent / "index.html").as_posix().lstrip("./") or "index.html"
@@ -416,49 +380,28 @@ def first_paragraph(body):
 
 # Words a reader who doesn't code may not know. The first time one appears on a
 # page it links to the glossary and shows its meaning on hover:
-# (pattern, glossary word in bold in 00_Start_Here/Glossary.md)
+# (pattern, heading in 00_Start_Here/Glossary.md)
 TERMS = [
-    (r"large language models?|LLMs?", "Large language model (LLM)"),
-    (r"context window", "Context window"),
-    (r"hallucinat(?:e|es|ion|ions|ed)", "Hallucination"),
-    (r"coding agents?", "Coding agent"),
-    (r"pull requests?", "Pull request (PR)"),
-    (r"branch(?:es)?", "Branch"),
-    (r"deep research", "Deep research"),
-    (r"repositor(?:y|ies)|repos?", "Repository (repo)"),
-    (r"(?-i:Git)", "Git"),
-    (r"terminal", "Terminal"),
-    (r"Markdown", "Markdown"),
-    (r"scripts?", "Script"),
-    (r"replication packages?", "Replication package"),
+    (r"context window", "Context"),
+    (r"agents?", "Agent"),
+    (r"AGENTS\.md", "AGENTS.md"),
     (r"prompts?", "Prompt"),
-    (r"task briefs?", "Task brief"),
-    (r"commits?", "Commit"),
-    (r"diffs?", "Diff"),
+    (r"tokens?", "Token"),
+    (r"skills?", "Skill"),
 ]
 GLOSSARY_SRC = "00_Start_Here/Glossary.md"
-SKIP_TAGS = {"a", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "button", "summary", "label"}
+SKIP_TAGS = {"a", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "button", "summary", "label", "fieldset"}
 
 
 def glossary():
-    """{bold word: (row id, meaning)} from the guide's glossary table."""
-    out = {}
-    for line in (REPO / GLOSSARY_SRC).read_text(encoding="utf-8").splitlines():
-        m = re.match(r"\|\s*\*\*(.+?)\*\*.*?\|\s*(.+?)\s*\|\s*$", line)
-        if m:
-            meaning = re.sub(r"[`*]", "", m.group(2))
-            out[m.group(1)] = (slugify(m.group(1)), meaning)
-    return out
+    """{word: (heading id, short meaning)} from the glossary page: a ### heading
+    followed by a paragraph that starts with the meaning in bold."""
+    text = (REPO / GLOSSARY_SRC).read_text(encoding="utf-8")
+    return {m[1]: (heading_id(m[1], "-"), m[2])
+            for m in re.finditer(r"^### (.+)\n\n\*\*(.+?)\*\*", text, re.M)}
 
 
 GLOSSARY = glossary()
-
-
-def add_glossary_ids(body):
-    def sub(m):
-        word = m.group(1)
-        return f'<tr id="{GLOSSARY[word][0]}"><td><strong>{word}</strong>' if word in GLOSSARY else m.group(0)
-    return re.sub(r"<tr>\s*<td><strong>(.+?)</strong>", sub, body)
 
 
 def link_terms(body, current):
@@ -466,9 +409,13 @@ def link_terms(body, current):
     target = rel(out_path(GLOSSARY_SRC), current)
     pending = [(re.compile(rf"\b(?:{pat})\b", re.I), word) for pat, word in TERMS if word in GLOSSARY]
     parts = re.split(r"(<[^>]+>)", body)
-    depth, in_bar = 0, False
+    depth, in_bar, kit = 0, False, 0   # kit: inside an Econ101 component
     for i, part in enumerate(parts):
         if part.startswith("<"):
+            if part.startswith("<div data-econ-kit") or (kit and part.startswith("<div")):
+                kit += 1
+            elif kit and part == "</div>":
+                kit -= 1
             if part.startswith('<div class="code-bar"'):
                 in_bar = True          # the label over a code block
             elif part == "</span>" and in_bar:
@@ -477,7 +424,7 @@ def link_terms(body, current):
             if m and m.group(2) in SKIP_TAGS and not part.endswith("/>"):
                 depth += -1 if m.group(1) else 1
             continue
-        if depth or in_bar or not part.strip():
+        if depth or in_bar or kit or not part.strip():
             continue
         hits = []
         for pat, word in pending:
@@ -527,21 +474,15 @@ def fill(current, title, doc_title, description, kicker, lede, page_class, body,
         # The short sample stays readable as a blockquote on GitHub.
         intro, sample = body.split("<blockquote>", 1)
         example, rest = sample.split("</blockquote>", 1)
-        intro = intro.replace('<a href="00_Start_Here/Learn.html"',
-                              '<a class="primary" href="00_Start_Here/Learn.html"')
+        intro = intro.replace('<a href="00_Start_Here/What_An_AI_RA_Can_Do.html"',
+                              '<a class="primary" href="00_Start_Here/What_An_AI_RA_Can_Do.html"', 1)
         hero = (f'<section class="hero"><div><p class="eyebrow">Ning Zhang Lab</p>'
                 f'<h1>{title}</h1>{intro}</div><blockquote>{example}</blockquote></section>')
         paths, resources = rest.split('<h2 id="resources">', 1)
         paths = paths.replace('<h2 id="go-deeper">', '</div><div><h2 id="go-deeper">')
         body = hero + '<div class="routes"><div>' + paths + '</div></div><h2 id="resources">' + resources
         prev_link = ""
-        next_link = '<a class="next" href="00_Start_Here/Learn.html"><span>Start</span>Choose a path</a>'
-    if current == "00_Start_Here/Ground_Rules.html":
-        prev_link = '<a class="prev" href="What_An_AI_RA_Can_Do.html#what-can-ai-actually-see"><span>Previous</span>What AI can see</a>'
-    if current == "00_Start_Here/First_Task_In_15_Minutes.html":
-        next_link = '<a class="next" href="First_Conversation.html#keep-your-brief"><span>Next</span>Keep your work</a>'
-    if current == "00_Start_Here/First_Conversation.html":
-        body = body.replace('<h2 id="read-the-request">', '<details class="explain"><summary>First time seeing the word “prompt”?</summary><p>A prompt is the request you give the assistant. Here, you ask for a chart idea.</p></details><h2 id="read-the-request">')
+        next_link = '<a class="next" href="00_Start_Here/What_An_AI_RA_Can_Do.html"><span>Start</span>What is AI?</a>'
     template = TEMPLATE
     if current == "index.html":
         template = re.sub(r'<header class="page-head">.*?</header>', '', template, flags=re.S)
@@ -580,29 +521,6 @@ def write(current, page):
     dest = OUT / current
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(page, encoding="utf-8")
-
-
-SEARCH_PAGE = "03_Templates/Reference.md"
-
-
-def search_panel(current):
-    """Search box plus the full list, which is readable without JavaScript."""
-    items = json.loads(CATALOG.read_text(encoding="utf-8"))["items"]
-    rows = []
-    for x in items:
-        path, _, frag = x["path"].partition("#")
-        href = rel(path, current) + (f"#{frag}" if frag else "")
-        rows.append(f'<li><a href="{href}">{html.escape(x["title"])}</a> '
-                    f'<span>{html.escape(x["summary"])}</span></li>')
-    return (f'<div class="finder" data-root="{root_of(current)}">'
-            '<div class="finder-form" hidden><label for="finder-q">Search this course</label>'
-            '<input id="finder-q" type="search" autocomplete="off" '
-            'placeholder="Try: made up a citation"></div>'
-            '<p class="finder-status" role="status"></p>'
-            '<ol class="finder-results" hidden></ol></div>'
-            f'<details class="finder-all"><summary>All {len(items)} entries</summary>'
-            f'<ul>{"".join(rows)}</ul></details>'
-            f'<script src="{root_of(current)}assets/search-index.js" defer></script>')
 
 
 def page_ids(path, cache={}):
@@ -646,14 +564,11 @@ def check_catalog():
 
 def write_search_index(catalog):
     """Entries first, then each page section for full-text matches."""
-    # Walkthroughs that only show guide text would repeat every match
-    mirrors = {walk_path(f.stem) for f in (ROOT / "pages").glob("*.md")
-               if "{{page:" in f.read_text(encoding="utf-8")}
     pages = []
     for f in sorted(OUT.rglob("*.html")):
         path = f.relative_to(OUT).as_posix()
         text = f.read_text(encoding="utf-8")
-        if path == "404.html" or path in mirrors:
+        if path == "404.html" or path in FORWARDS:
             continue
         title = plain(re.search(r"<h1>(.*?)</h1>", text, re.S).group(1))
         body = text.split('<div class="content">', 1)[1].split('<nav class="pager"', 1)[0]
@@ -671,6 +586,30 @@ def write_search_index(catalog):
                for x in catalog["items"]]
     data = json.dumps({"entries": entries, "sections": pages}, ensure_ascii=False, separators=(",", ":"))
     (OUT / "assets" / "search-index.js").write_text(f"window.AIRRA_SEARCH={data};\n", encoding="utf-8")
+
+
+def write_forward(old, new):
+    """An old address: a plain page that sends the reader on."""
+    if (OUT / old).exists():
+        raise ValueError(f"Old address is still a page: {old}")
+    if new in FORWARDS or not (OUT / new).is_file():
+        raise ValueError(f"{old} points at {new}, which is not a page")
+    href = rel(new, old)
+    title = re.search(r"<h1>(.*?)</h1>", (OUT / new).read_text(encoding="utf-8"), re.S)[1]
+    title = re.sub(r"<[^>]+>", "", title).strip()
+    write(old, f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This page has moved</title>
+<meta http-equiv="refresh" content="0; url={href}">
+</head>
+<body>
+<main><h1>This page has moved</h1><p>Go to <a href="{href}">{title}</a>.</p></main>
+</body>
+</html>
+""")
 
 
 def build():
@@ -692,16 +631,12 @@ def build():
             text = text[m.end():]
         body = fix_guide_links(postprocess(render(text)), src, current, known)
         title = plain_title(title)
-        if src == GLOSSARY_SRC:
-            body = add_glossary_ids(body)
-        else:
+        if src != GLOSSARY_SRC:
             body = link_terms(body, current)
         body = key_checkboxes(body, current)
-        if src == SEARCH_PAGE:
-            body = body.replace('<h2 id="look-it-up">', search_panel(current) + '<h2 id="look-it-up">')
         prev_link, next_link = pager(gpages, n, current, out_path)
         if n == len(gpages) - 1:
-            next_link = (f'<a class="next" href="{rel(walk_path("index"), current)}">'
+            next_link = (f'<a class="next" href="{rel(walk_path(PAGES[0][1][0][0]), current)}">'
                          f'<span>Next</span>{WALK_SECTION}</a>')
         write(current, fill(current, inline(title), title if src == "README.md" else f"{title} | {SITE_NAME}",
                             first_paragraph(body), sec or "Guide", "",
@@ -717,7 +652,7 @@ def build():
         def include(m):
             return guide_body(m.group(1), current, known)
         body = re.sub(r"<p>\{\{page:([^}]+)\}\}</p>", include, body)
-        body = add_glossary_ids(body) if slug == "glossary" else link_terms(body, current)
+        body = link_terms(body, current)
         body = key_checkboxes(body, current)
         prev_link, next_link = pager(wpages, n, current, walk_path)
         info = [WALK_SECTION] + ([sec] if sec else [])
@@ -726,7 +661,7 @@ def build():
         
         write(current, fill(current, html.escape(meta["title"]), f'{meta["title"]} | {SITE_NAME}',
                             meta.get("description", ""), " · ".join(info), inline(meta.get("lede", "")),
-                            "home" if slug == "index" else "doc", body, prev_link, next_link))
+                            "doc", body, prev_link, next_link))
 
     # 3. Not-found page, served at any depth, so it uses root-relative links
     page = fill("404.html", "Page not found", f"Page not found | {SITE_NAME}", "", "",
@@ -734,7 +669,10 @@ def build():
                 '<a class="next" href="/index.html"><span>Go to</span>Home</a>')
     page = re.sub(r'(href|src)="(?!https?:|/|#)([^"]+)"', r'\1="/\2"', page)
     write("404.html", page)
-    # 4. Starting files, the catalog and the search index
+    # 4. Old addresses
+    for old, new in FORWARDS.items():
+        write_forward(old, new)
+    # 5. Starting files, the catalog and the search index
     for folder in GUIDE_DIRS:
         for f in sorted((REPO / folder).rglob("*")):
             if f.suffix in STARTERS:

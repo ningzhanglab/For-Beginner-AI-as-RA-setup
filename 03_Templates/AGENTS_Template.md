@@ -1,6 +1,6 @@
-# AGENTS.md (template)
+# AGENTS.md template
 
-These instructions guide behavior. Set access separately, use an approved practice folder and [review each edit](../01_Setup_Guides/Set_Up_A_Coding_Agent.md#where-did-the-edit-go).
+These instructions guide behavior. Set access separately, use an approved practice folder and [review each edit](../01_Setup_Guides/Set_Up_A_Coding_Agent.md#check-the-result).
 
 > **Optional page.** You only need this if you use a coding agent. If you use a chat app, use the [RA project instructions](RA_Project_Instructions.md) template instead.
 

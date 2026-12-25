@@ -1,88 +1,139 @@
-# 01 Literature Review
+# Read and find papers
 
-**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
+**How do I read and find papers with AI, without made-up references?**
 
-**Mia's goal:** a short, organized map of the literature on minimum wages and teen employment, with every reference real and checked.
+*Mia, the paper and the replies on this page are made up for teaching.*
 
-## Hand over / keep
+**Before this page:** [Ask and check](../00_Start_Here/Check_One_Answer.md) You can do the exercises without an account.
 
-| Hand over to the AI | Keep for yourself |
-|---|---|
-| Turning your question into search terms and synonyms | Choosing which databases to search, and running the searches |
-| Sorting a list of real papers by method, data or finding | Deciding which papers matter most |
-| Summarizing papers you upload, with page numbers | Reading the key papers yourself |
-| Drafting a comparison table from your notes | Checking every row against the paper |
-| Spotting gaps or tensions across papers | Deciding what your contribution is |
+**The short answer:** you find the papers in a database. The AI helps you with search words, with reading and with sorting. It never supplies a reference from memory.
 
-**The one rule:** the AI never supplies a reference from memory. References come from a database; the AI works on that list.
+## You will learn
 
-## Step 1: Sharpen the question and search terms
+- Use AI for search words, not for references.
+- Ask questions about a paper that you can check.
+- Compare papers in a table without losing the source.
 
-```text
-My research question: do state minimum wage increases reduce teen employment?
-1. Suggest 3 narrower versions of this question I could answer with county data.
-2. For the broad question, list search terms and synonyms (e.g. "teen", "youth",
-   "16-19") and JEL codes I should use in Google Scholar and RePEc.
-Do not list any papers.
-```
+**Meet Mia.** Mia is a made-up PhD student in economics. Mia wants to know what happens to teenage employment when the minimum wage goes up. We use this example on all four research pages.
 
-## Step 2: Search real databases
+## Who does what?
 
-Run the searches yourself in Google Scholar, RePEc/IDEAS, Semantic Scholar or OpenAlex ([Choose your tools](../01_Setup_Guides/Choose_Your_Tools.md)). Save results in Zotero. Export a list (titles, authors, year, journal, abstract) as a CSV or `.bib`.
+| Step | You | AI |
+| --- | --- | --- |
+| **Find** | Search in a database, choose | Suggests search words |
+| **Read** | Read the important parts | Explains, helps you find a passage |
+| **Compare** | Check each cell | Fills a first table from your papers |
+| **Judge** | Decide what it means | Asks questions, names other views |
 
-If you use a "deep research" mode instead, treat its report as a list of leads and check each citation in a database before it enters Zotero.
-
-## Step 3: Sort the real list
-
-Upload your exported list to the project.
+## Get search words
 
 ```text
-Attached is my list of 40 papers (title, authors, year, abstract).
-Using ONLY this list:
-1. Group them by identification strategy (e.g. border-county pairs, synthetic
-   control, bunching, state panel with TWFE).
-2. Within each group, order by year.
-3. Flag papers whose abstract suggests they are not about teen or low-wage
-   employment.
-Do not add any paper that is not in the list.
+My question: What happens to teenage employment when the minimum wage rises?
+Give me ten search words or short phrases that economists use.
+Then combine them into three searches for a database.
+Do not name any papers.
 ```
 
-## Step 4: Read the core papers with the AI beside you
+**You should see** words such as "youth employment", "low-wage workers" and "minimum wage", but no titles. If it names papers anyway, leave them out for now.
 
-Upload the 5 to 10 most important PDFs.
+## Search in a real database
+
+Use Google Scholar, [RePEc/IDEAS](https://ideas.repec.org/) or your library. Three moves help more than any AI:
+
+1. Look for a recent **survey article**. It gives you the map.
+2. Open **"Cited by"** to find newer papers.
+3. Look at the **list of references** to find older ones.
+
+Save each paper with its details from the database, for example in [Zotero](https://www.zotero.org/).
+
+<details><summary>More: what about AI that searches the web and writes a report?</summary>
+<p>Some apps offer this as "research" or "deep research". The report has links, and that is useful. Treat it as a list of tips. Open each paper, compare the details and find the claim. A link to a real paper does not prove that the paper says what the report claims. The search can also miss important work without telling you.</p>
+</details>
+
+## Read one paper
+
+First read the abstract, the introduction and the main table yourself. Then ask. Here is a short made-up paper:
+
+> **Teenage Employment after a Wage Increase** (made-up paper, p. 1). We compare 40 counties where the minimum wage rose in 2015 with 40 similar counties where it did not. We use yearly data for 2012 to 2018. In our main estimate, teenage employment falls by 1.2 percent (standard error 0.9). The estimate is not statistically different from zero. We cannot see changes in hours worked.
+
+And a request that makes checking easy:
 
 ```text
-For the attached paper, fill in this table. Give a page number for every cell.
-| Question | Data and years | Unit | Treatment definition | Identification |
-| Main estimate (as printed, with units) | Table/page | Stated limitations |
-If something is not in the paper, write "not stated".
+Use only the text below.
+Answer in a table with three columns: question, answer, exact words from the text.
+1. Who is compared with whom?
+2. Which years?
+3. What is the main result, with its uncertainty?
+4. What can the authors not see?
+5. What does the text not say about the data?
+If something is missing, write "not stated".
 ```
 
-Then read the introduction and main results table yourself. The AI's summary helps you read faster; it does not replace reading.
+Suppose the reply says this about question 3:
 
-## Step 5: Build the map
+> **AI · Simulated reply** · The minimum wage reduced teenage employment by 1.2 percentage points.
+
+**Two things are wrong.** The text says *percent*, not *percentage points*. And it leaves out that the estimate is not statistically different from zero. A better sentence is: "The main estimate is a fall of 1.2 percent, with a standard error of 0.9, so the paper cannot rule out no change."
+
+<details><summary>More: percent and percentage points</summary>
+<p>Suppose 30 out of 100 teenagers have a job. A fall of 1.2 <strong>percent</strong> takes the share from 30% to about 29.6%. A fall of 1.2 <strong>percentage points</strong> takes it to 28.8%. These are very different results. Always look at the words in the paper.</p>
+</details>
+
+## Compare several papers
+
+Make the table from papers that **you** found and opened.
 
 ```text
-Using the tables we filled in for these 8 papers, draft a one-page literature
-map: where findings agree, where they disagree, and which design choices seem
-to explain the disagreement. Cite only these 8 papers, by author and year.
-Mark anything that is your inference rather than the papers' claim.
+Fill in one row for each attached paper. Use only these papers.
+Columns: authors and year, place and years, who is compared,
+main result with unit, page or table.
+Write "not stated" if you cannot find it.
+Do not say which paper is right.
 ```
 
-**Example row** · [Mia’s fictional paper](../00_Start_Here/Check_One_Answer.md) → Table 3, column 4 → −0.031 in log units → check page 19. This row illustrates the format. Keep it out of your real bibliography.
+Then open each paper at the page it names. Correct the table before you write a single sentence from it.
 
-## Check
+**When papers disagree,** do not ask the AI for the winner. First ask why: other places, years, groups of workers, or methods? Two results can differ and both be right.
 
-- [ ] Every paper in your notes is in Zotero, found through a database, not from the AI
-- [ ] For each key paper: estimate, table and page checked against the PDF
-- [ ] Claims about "the literature finds" are supported by the papers named
-- [ ] The `.bib` file was exported from Zotero, not written by the AI
-- [ ] Inferences are marked as yours
+<div data-econ-kit>
+<fieldset class="quiz"><legend>The table says "Table 3, p. 14". You open page 14 and find no Table 3. What do you do?</legend>
+<div><label><input type="radio" name="tab3"> Keep the number. The page is a detail</label><p><b>No.</b> If the place is wrong, the number may be wrong too.</p></div>
+<div><label><input type="radio" name="tab3"> Search the paper for the number, and delete it if it is not there</label><p class="ok"><b>Yes.</b> The page in a PDF can also differ from the printed page. Look at both.</p></div>
+<div><label><input type="radio" name="tab3"> Ask the AI to confirm the page</label><p><b>Not enough.</b> The paper decides, not a second answer.</p></div></fieldset>
+</div>
 
-## Watch out
+## Write it in your own words
 
-- **Plausible fakes.** An invented reference often has real author names and a believable journal. Search for the exact title.
-- **Wrong version.** Working paper and published versions can report different numbers. Note which one you read.
-- **Old training.** The AI's background knowledge stops at some date and may miss recent work. Your database search won't.
+Close the chat. Write two or three sentences about each paper from your own notes. If you cannot, read the paper again. Take the reference from your database, never from the chat.
 
-For a ready-made literature assistant that checks every reference against a database, see the `econ-research` skill in [Econ Agent Skills](https://github.com/ningzhanglab/Econ-Agent-Skills).
+## Practice
+
+**1. Repair the request.** "Give me the ten most important papers on minimum wages, with links." What would you ask instead?
+
+<details><summary>Solution 1</summary>
+<p>For example: "Give me search words for a recent survey article on minimum wages and employment. Do not name papers." Then search yourself. The survey names the important papers, and you can open them.</p>
+</details>
+
+**2. Is this sentence right?** "The made-up paper proves that a higher minimum wage has no effect on teenage employment."
+
+<details><summary>Solution 2</summary>
+<p>No. The estimate is a fall of 1.2 percent, and it is uncertain. "We cannot rule out zero" is not the same as "there is no effect". The paper also cannot see changes in hours.</p>
+</details>
+
+## Common problems
+
+**The PDF is behind a paywall.** You may read it through your library. That does not always mean that you may upload it. Check the terms of the library or publisher.
+
+**The summary could fit any paper.** Ask for exact words and pages. If they do not come, it may not have read the text.
+
+**It misreads a table.** Copy the few lines you need as text, or type them. Then compare the numbers.
+
+**I have 60 papers.** Start with the abstracts and sort out what does not fit. Do not upload everything at once. Check a sample of the papers it wants to leave out.
+
+## Remember
+
+- You find it, AI helps you read it.
+- Every claim has a page that you have opened.
+- "Not significant" is not "no effect".
+
+**Next:** [Edit my text](05_Writing_And_LaTeX.md)

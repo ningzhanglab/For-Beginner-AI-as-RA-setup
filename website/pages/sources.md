@@ -1,51 +1,35 @@
 title: Sources and dates
-description: The official pages this site's product facts and policy examples come from, and when each was checked.
-lede: AI products and policies change quickly. These are the official pages behind every product fact and policy example on this site, and the date we checked them.
+description: The official pages behind the product facts and policy examples in this course, and when each was checked.
+lede: AI apps and rules change quickly. These are the official pages behind the facts in this course.
 minutes: 3
 ---
 
-Product transitions and project features rechecked **21 December 2026** against [Gemini](https://support.google.com/gemini/answer/18560919), [OpenAI retirement](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Claude Projects](https://support.claude.com/en/articles/9517075-what-are-projects). Editing and review documentation was last rechecked **18 December 2026**. The original policy and product inventory below dates to **15 December 2026** unless noted. Account-specific menus were not tested.
+Checked on **December 24, 2026**, unless a line says otherwise. We read the official pages. We did not test every step with a real account.
 
-| Rechecked topic | Official documentation |
+| Topic | Official pages |
 |---|---|
-| Projects and files | [ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) and [Claude](https://support.claude.com/en/articles/9517075-what-are-projects) |
-| Product transitions | [OpenAI account exceptions](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), [Google skills](https://support.google.com/gemini/answer/18560919), [Notebook naming](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) |
-| Project instructions | [Claude Code](https://code.claude.com/docs/en/memory) and [Codex](https://developers.openai.com/codex/guides/agents-md/) |
-| Reviewing edits | [Desktop history](https://docs.github.com/en/desktop/making-changes-in-a-branch/viewing-the-branch-history-in-github-desktop) and [review a proposal](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) |
-| Copy editing | [Springer Nature](https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities) |
+| Start and accounts | [getting started with Claude](https://support.claude.com/en/articles/8114491-getting-started-with-claude), [how ChatGPT keeps chats](https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt), [how Claude keeps chats](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data) |
+| Sharing and privacy | ChatGPT [data controls](https://help.openai.com/en/articles/7730893-data-controls-faq) and [temporary chat](https://help.openai.com/en/articles/8914046-temporary-chat-faq); Claude [training](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) and [incognito chats](https://support.claude.com/en/articles/12260368-using-incognito-chats) |
+| Models and prices | [ChatGPT models](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), [Claude models](https://support.claude.com/en/articles/8664678), [OpenAI prices](https://developers.openai.com/api/docs/pricing), [Claude prices](https://platform.claude.com/docs/en/about-claude/pricing) |
+| Usage limits | [ChatGPT paid plans](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits), [ChatGPT Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq), [Claude](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work), [Claude Free](https://support.claude.com/en/articles/8114491-getting-started-with-claude) |
+| Projects | [projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), [projects in Claude](https://support.claude.com/en/articles/9517075-what-are-projects), [memory in Claude](https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context) |
+| Google Drive and Dropbox | [Drive in ChatGPT](https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt), [Google in Claude](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), [Dropbox in ChatGPT](https://help.dropbox.com/integrations/chatGPT-app), [Dropbox in Claude](https://help.dropbox.com/integrations/connect-dropbox-to-claude) |
+| Web, desktop, phone | [the ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app), [Claude Desktop](https://support.claude.com/en/articles/10065433-installing-claude-desktop), [Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) |
+| GitHub | [GitHub in ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt), [GitHub in Claude](https://support.claude.com/en/articles/10167454-use-the-github-integration) |
+| AI on your computer | [Codex and your ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan), [permissions in Codex](https://learn.chatgpt.com/docs/agent-approvals-security), [Claude Code in the desktop app](https://code.claude.com/docs/en/desktop-quickstart), [using Cowork safely](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely) |
+| Lasting rules and skills | [custom instructions](https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions) and [memory](https://help.openai.com/en/articles/8590148-memory-faq) in ChatGPT, [personalization](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features) in Claude |
+| Words | [tokens](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens), [context](https://platform.claude.com/docs/en/build-with-claude/context-windows), [AGENTS.md](https://agents.md/), [AGENTS.md in Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md), [CLAUDE.md and AGENTS.md in Claude Code](https://code.claude.com/docs/en/memory), skills in [Claude](https://support.claude.com/en/articles/12512176-what-are-skills) and [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), [MCP](https://modelcontextprotocol.io/docs/getting-started/intro) |
 
-Rows marked *companion guide* come from the Markdown guide's own check in December 2026. We don't state prices, plan limits or model names, because they change too often; follow the links for current details.
+## Rules for papers and reviews
 
-## AI products
-
-| Fact on this site | Source |
+| Rule | Official page |
 |---|---|
-| ChatGPT Projects: instructions, files, project-only memory option | [OpenAI Academy: Projects](https://openai.com/academy/projects); [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) (on 15 December the Academy page was used. The help page loaded on 18 December) |
-| Standard custom GPT retirement was 11 December 2026; approved Enterprise and FedRAMP exceptions run to 28 February 2027; plugins or projects replace them (rechecked 21 December) | [OpenAI Help: custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) |
-| Claude Projects: instructions and project knowledge | [Claude Help Center: What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects) |
-| Claude model-improvement privacy settings | [Claude Privacy Center](https://privacy.claude.com/en/articles/12109829-what-are-the-model-improvement-privacy-settings) (*companion guide*) |
-| Gemini Gems become skills: removed from personal accounts 17 December 2026; Workspace business March 2027, education June 2027; how to create a skill (rechecked 21 December) | [Gemini Apps Help](https://support.google.com/gemini/answer/18560919) |
-| NotebookLM renamed Gemini Notebook on 16 July 2026 | [Google: NotebookLM is now Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) |
-| Creating a notebook and adding sources | [Create a notebook](https://support.google.com/notebooklm/answer/16206563) |
-| Claude Code surfaces; reads CLAUDE.md, or AGENTS.md in its place | [Claude Code overview](https://code.claude.com/docs/en/overview) |
-| AGENTS.md format | [agents.md](https://agents.md/) |
-| Codex, Copilot coding agent and Cursor descriptions | Vendors' own documentation (*companion guide*) |
+| American Economic Association journals | [Editorial policy](https://www.aeaweb.org/journals/jep/editorial-policy) |
+| Elsevier journals | [Policy on AI](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) |
+| National Institutes of Health, peer review | [NOT-OD-23-149](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html) |
+| AEA data and code (checked December 15, 2026) | [Data and code policy](https://www.aeaweb.org/journals/data/data-code-policy) |
+| README for replication packages (checked December 15, 2026) | [Social Science Data Editors](https://social-science-data-editors.github.io/template_README) |
 
-## Policies
+## Did something change?
 
-| Policy example | Source |
-|---|---|
-| AEA journals: AI not an author; describe AI use at submission; authors accountable | [AEA editorial policy](https://www.aeaweb.org/journals/jep/editorial-policy) |
-| AEA replication packages and Data Editor checks | [AEA Data and Code Availability Policy](https://www.aeaweb.org/journals/data/data-code-policy) |
-| Template README for replication packages | [Social Science Data Editors](https://social-science-data-editors.github.io/template_README) |
-| Elsevier: AI declaration, authorship, images, reviewers and editors | [Elsevier generative AI policies for journals](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) |
-| Springer Nature: LLMs not authors, Methods disclosure, copy editing, images, reviewers | [Springer Nature AI guidance](https://group.springernature.com/gp/group/ai/ai-guidance-for-our-researchers-and-communities) |
-| NIH: generative AI prohibited in peer review (23 June 2023) | [NOT-OD-23-149](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html) |
-
-## Spotted something out of date?
-
-Menus move and policies change. If something here doesn't match the official page, the official page is right. Please let the maintainer know so it can be fixed.
-
-## About this site
-
-This site is the long-form, step-by-step companion to *AI as Your RA: A Setup Guide for Beginners*, a set of Markdown guides and templates by Ning Zhang. Related collections: [Python for Beginners](https://github.com/ningzhanglab/Python-for-Beginners), [Markdown for Beginners](https://github.com/ningzhanglab/Markdown-for-Beginners), [LaTeX for Beginners](https://github.com/ningzhanglab/LaTeX-for-Beginners), [GitHub for Beginners](https://github.com/ningzhanglab/Github-for-Beginners) and [Econ Agent Skills](https://github.com/ningzhanglab/Econ-Agent-Skills).
+If a page here and the official page say different things, the official page is right.

@@ -1,4 +1,4 @@
-# 08 Screen Many Items and Check a Sample
+# Screen many items
 
 **Before you share** · Check that you are allowed to share the material with this service. [May I share this?](../01_Setup_Guides/Privacy_And_Data.md)
 
@@ -64,4 +64,4 @@ There is no universal pass mark. State your sample size and disagreements when y
 - **Rule drift.** A new chat may apply the rule differently. Record when you ran each batch.
 - **Tuning on the test set.** Improving the rule on the same sample overstates agreement.
 
-Next: [recover a task that drifted](09_Recovering_A_Task.md).
+If something goes wrong, see [What went wrong?](../00_Start_Here/Troubleshooting.md)

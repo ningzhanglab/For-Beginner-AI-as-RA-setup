@@ -1,53 +1,71 @@
-# Cheat Sheet
+# Cheat sheet
 
-Print this page from your browser. Each line links to the full answer.
+**Print this page from your browser.** Each part links to the full answer.
 
-## Task brief
+## Before you send
+
+**May I give this to this company?** If you do not know, do not send it. No passwords, no names with private details. Make up an example instead. [More](../01_Setup_Guides/Privacy_And_Data.md)
+
+## Ask
 
 ```text
-Question: what I want to know or do
-Materials: the only text or files to use
-Limits: what must not change or be guessed
-Output: the shape of the answer and how I will check it
+Goal:     what I want
+Material: use only this text
+Limits:   do not guess. If it is missing, write "not stated"
+Form:     length, and the words that support each point
 ```
 
-Fuller version: [task brief](Task_Brief.md).
+[More](../00_Start_Here/Check_One_Answer.md)
 
-## Words that make answers checkable
+## Check
 
-| Say | You get |
-|---|---|
-| “Use only the attached files.” | Fewer outside guesses |
-| “Quote the words that support each claim.” | Something to search for |
-| “Give the table, column and page.” | A place to look |
-| “If it is not there, write not reported.” | Gaps shown, not filled |
-| “Change only this. List every line you changed.” | A list to compare |
-| “Ask me before you assume.” | A question instead of a guess |
+| You got | Do this |
+| --- | --- |
+| A number | Find it in the source: unit, year, who was counted |
+| A reference | Search the full title, open it, find the claim |
+| A quotation | Search the exact words |
+| A changed text | Compare with your copy |
 
-## Before you share
+"Are you sure?" is not a check.
 
-1. Am I allowed to give this to this company, under these settings?
-2. Did I remove names, ids, passwords and keys?
-3. If unsure: use an invented example. [Privacy and data](../01_Setup_Guides/Privacy_And_Data.md)
+## Choose a model
 
-## Before you keep a citation
+| Task | Start with |
+| --- | --- |
+| Grammar, lists, short questions | The fast level |
+| Explain, summarize a file | The default |
+| A proof, code, comparing texts | The default with more thinking, or a stronger model |
 
-1. Search the exact title in a database.
-2. Open it. Check authors, year and journal.
-3. Find the claim inside it and note the page.
+First improve the material. Then change the model. [More](../01_Setup_Guides/Choose_Your_Tools.md)
 
-## Before you keep an edit
+## Save your allowance
 
-1. Compare with your saved copy, line by line.
-2. Check numbers, years, units, causal words and citations.
-3. Reopen the finished file.
+New task, new chat. Only the pages you need. Questions together in one message. Files you need often go into a project. Look in **Settings**, then **Usage**. [More](../01_Setup_Guides/Usage_Limits.md)
 
-## First move when something goes wrong
+## Where does it belong?
 
-| Problem | First step |
-|---|---|
-| [It says it cannot see my file](../00_Start_Here/Troubleshooting.md#it-says-it-cant-see-my-file) | Ask it to quote a sentence you can check |
-| [It made up a citation](../00_Start_Here/Troubleshooting.md#it-gave-me-a-reference-that-doesnt-exist) | Search a database yourself |
-| [It changed extra things](../00_Start_Here/Troubleshooting.md#it-changed-things-i-didnt-ask-it-to-change) | Stop and compare with your copy |
-| [It forgot a decision](../00_Start_Here/Troubleshooting.md#it-forgot-what-we-agreed-earlier) | Paste your decision log into a new chat |
-| [A number is wrong](../00_Start_Here/Troubleshooting.md#the-number-is-wrong-or-the-number-changed-between-answers) | Go to the table or run the code |
+| It holds for | Put it in |
+| --- | --- |
+| This message | The prompt |
+| One course or paper | A project |
+| Everything | Custom instructions |
+| One folder on my computer | AGENTS.md |
+
+[More](../01_Setup_Guides/Stop_Repeating_Yourself.md)
+
+## Before you click "Allow"
+
+**What will it do? To which file? Can I undo it?** Copy first. Open one folder only. Allow once. If you do not understand it, do not allow it yet. [More](../01_Setup_Guides/Set_Up_A_Coding_Agent.md)
+
+## Something is wrong
+
+Stop. Keep your copy. Look it up under [What went wrong?](../00_Start_Here/Troubleshooting.md)
+
+## For research
+
+| Task | Remember |
+| --- | --- |
+| [Papers](../02_RA_Workflows/01_Literature_Review.md) | You find them in a database. AI gives search words and helps you read |
+| [Writing](../02_RA_Workflows/05_Writing_And_LaTeX.md) | Compare numbers, cause words, doubt, limits and references |
+| [Data](../02_RA_Workflows/02_Data_Cleaning.md) | Ask for code, not for a cleaned file. Count the rows |
+| [Reporting](../02_RA_Workflows/10_Reporting_AI_Use.md) | Look up the rule first. Write one line per task |

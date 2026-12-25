@@ -1,4 +1,4 @@
-# AI Use Log (template)
+# AI use log
 
 Example for a first chat, if you actually tried it. “Asked for a chart plan. Kept one dot per country. Compared with my question and removed an unsupported number.” Reading a teaching simulation alone does not mean you used an AI service.
 
@@ -31,3 +31,18 @@ Adjust to the wording your course, journal or program asks for, and leave out no
 | Code, text, tables or figures that went into your work | A quick definition you looked up |
 | Summaries you relied on | Spell-checking |
 | Ideas or framings you adopted | Chats you threw away entirely |
+
+## Also useful: a list of decisions
+
+Write down what you decided and why. Then a coauthor, a new chat or you in three months can follow it. Save it as `decisions.md`.
+
+```markdown
+# Decisions: [project name]
+
+- [YYYY-MM-DD]: [decision]. Reason: [why].
+
+## Open questions
+- [question], to ask [person] by [date]
+```
+
+When a decision changes, add a new line. Do not erase the old one.

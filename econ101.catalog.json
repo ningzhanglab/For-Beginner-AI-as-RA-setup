@@ -17,18 +17,16 @@
    "legacy": []
   },
   {
-   "id": "ai.what-it-can-see",
-   "path": "00_Start_Here/What_An_AI_RA_Can_Do.html#what-can-ai-actually-see",
-   "title": "What did the assistant actually see?",
-   "kind": "topic",
+   "id": "ai.learn",
+   "path": "00_Start_Here/index.html",
+   "title": "Learning path",
+   "kind": "overview",
    "level": "all",
-   "summary": "Text in a chat, an upload and folder access differ.",
-   "topics": [
-    "context",
-    "attachments"
-   ],
+   "summary": "All pages in reading order.",
+   "topics": [],
    "aliases": [
-    "what can AI see"
+    "start learning",
+    "learning path"
    ],
    "literals": [],
    "requires": [],
@@ -36,18 +34,19 @@
    "legacy": []
   },
   {
-   "id": "ai.quick-start",
-   "path": "00_Start_Here/Quick_Start.html",
-   "title": "Did the assistant see that, or guess it?",
+   "id": "ai.what-is-ai",
+   "path": "00_Start_Here/What_An_AI_RA_Can_Do.html",
+   "title": "What is AI?",
    "kind": "lesson",
    "level": "beginner",
-   "summary": "Check one claim against a passage and keep a four-line brief.",
-   "topics": [
-    "evidence",
-    "verification"
-   ],
+   "summary": "What ChatGPT and Claude do, and why they can be wrong.",
+   "topics": [],
    "aliases": [
-    "quick start"
+    "LLM",
+    "large language model",
+    "how models work",
+    "what can AI see",
+    "hallucination"
    ],
    "literals": [],
    "requires": [],
@@ -57,38 +56,18 @@
   {
    "id": "ai.first-conversation",
    "path": "00_Start_Here/First_Conversation.html",
-   "title": "Read a first conversation",
+   "title": "How do I start?",
    "kind": "lesson",
    "level": "beginner",
-   "summary": "Ask what you can study before you have data.",
+   "summary": "Choose one app, ask a first question and find the chat again.",
    "topics": [
     "context"
    ],
    "aliases": [
-    "first chat"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [
-    "ai.ask-clearly"
-   ],
-   "legacy": []
-  },
-  {
-   "id": "ai.paste-or-attach",
-   "path": "00_Start_Here/What_An_AI_RA_Can_Do.html#paste-upload-or-give-access",
-   "title": "Paste, upload or give access?",
-   "kind": "topic",
-   "level": "beginner",
-   "summary": "What each way of sharing lets the assistant use.",
-   "topics": [
-    "attachments",
-    "privacy",
-    "context"
-   ],
-   "aliases": [
-    "upload vs paste",
-    "file access"
+    "first chat",
+    "sign up",
+    "first task",
+    "quick start"
    ],
    "literals": [],
    "requires": [],
@@ -98,10 +77,10 @@
   {
    "id": "ai.privacy",
    "path": "01_Setup_Guides/Privacy_And_Data.html",
-   "title": "Privacy and data: may I share this?",
-   "kind": "topic",
-   "level": "all",
-   "summary": "Check permission before you give material to a service.",
+   "title": "What may I share?",
+   "kind": "lesson",
+   "level": "beginner",
+   "summary": "Decide what you may paste or upload before you send it.",
    "topics": [
     "privacy"
    ],
@@ -110,7 +89,10 @@
     "data use agreement",
     "DUA",
     "restricted data",
-    "confidential"
+    "confidential",
+    "training",
+    "temporary chat",
+    "ground rules"
    ],
    "literals": [],
    "requires": [],
@@ -120,40 +102,21 @@
    "legacy": []
   },
   {
-   "id": "ai.ask-clearly",
-   "path": "00_Start_Here/Ground_Rules.html#ask-one-clear-question",
-   "title": "Ask one clear question",
-   "kind": "lesson",
-   "level": "beginner",
-   "summary": "State the goal, the materials and the limits.",
-   "topics": [
-    "instructions"
-   ],
-   "aliases": [
-    "prompt",
-    "how to ask"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [
-    "ai.task-brief"
-   ],
-   "legacy": []
-  },
-  {
    "id": "ai.check-evidence",
    "path": "00_Start_Here/Check_One_Answer.html",
-   "title": "Check one sentence",
+   "title": "Ask and check",
    "kind": "lesson",
    "level": "beginner",
-   "summary": "Compare a claim with the table or words behind it.",
+   "summary": "Write a clear request and check numbers, references and quotations.",
    "topics": [
     "evidence",
     "verification"
    ],
    "aliases": [
     "fact check",
-    "hallucination"
+    "hallucination",
+    "prompt",
+    "how to ask"
    ],
    "literals": [],
    "requires": [],
@@ -163,42 +126,25 @@
    "legacy": []
   },
   {
-   "id": "ai.scope",
-   "path": "00_Start_Here/Limit_What_Changes.html",
-   "title": "Only change what I asked",
+   "id": "ai.choose-tools",
+   "path": "01_Setup_Guides/Choose_Your_Tools.html",
+   "title": "Which model?",
    "kind": "lesson",
    "level": "beginner",
-   "summary": "Say what may change, then compare line by line.",
+   "summary": "Pick a model for the task, with a dated table of prices.",
    "topics": [
-    "instructions",
-    "agent permissions"
+    "privacy"
    ],
    "aliases": [
-    "scope",
-    "diff"
-   ],
-   "literals": [
-    "only edit one file",
-    "only change one thing"
-   ],
-   "requires": [
-    "ai.check-evidence"
-   ],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.save-record",
-   "path": "00_Start_Here/First_Conversation.html#keep-your-brief",
-   "title": "Keep your brief",
-   "kind": "lesson",
-   "level": "beginner",
-   "summary": "Save the question, data needs and next step.",
-   "topics": [
-    "reproducibility"
-   ],
-   "aliases": [
-    "save my work"
+    "which AI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Copilot",
+    "model",
+    "price",
+    "token",
+    "thinking"
    ],
    "literals": [],
    "requires": [],
@@ -206,42 +152,22 @@
    "legacy": []
   },
   {
-   "id": "ai.independent-practice",
-   "path": "00_Start_Here/Try_A_New_Passage.html",
-   "title": "Try a new passage on your own",
+   "id": "ai.usage-limits",
+   "path": "01_Setup_Guides/Usage_Limits.html",
+   "title": "The five-hour limit",
    "kind": "lesson",
    "level": "beginner",
-   "summary": "Brief, check, revise and save without a worked answer.",
-   "topics": [
-    "evidence",
-    "verification"
-   ],
+   "summary": "How five-hour and weekly limits work, and how to use less.",
+   "topics": [],
    "aliases": [
-    "practice"
+    "five-hour limit",
+    "5-hour limit",
+    "weekly limit",
+    "quota"
    ],
-   "literals": [],
-   "requires": [
-    "ai.check-evidence",
-    "ai.scope"
+   "literals": [
+    "limit reached"
    ],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.first-paper",
-   "path": "00_Start_Here/First_Task_In_15_Minutes.html",
-   "title": "Check a summary of a paper you know",
-   "kind": "lesson",
-   "level": "beginner",
-   "summary": "An optional first task with a real paper you may share.",
-   "topics": [
-    "evidence",
-    "attachments"
-   ],
-   "aliases": [
-    "first task"
-   ],
-   "literals": [],
    "requires": [],
    "related": [],
    "legacy": []
@@ -249,10 +175,10 @@
   {
    "id": "ai.project-instructions",
    "path": "01_Setup_Guides/Set_Up_A_Chat_Project.html",
-   "title": "Keep standing instructions for a project",
+   "title": "Projects",
    "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Saved instructions and files for one study.",
+   "level": "beginner",
+   "summary": "Keep files, chats and rules for one subject together.",
    "topics": [
     "instructions",
     "context"
@@ -265,44 +191,23 @@
    ],
    "literals": [],
    "requires": [],
-   "related": [],
+   "related": [
+    "ai.project-template"
+   ],
    "legacy": []
   },
   {
-   "id": "ai.multiple-files",
-   "path": "02_RA_Workflows/06_Multiple_Files.html",
-   "title": "Work with several files",
+   "id": "ai.cloud-files",
+   "path": "01_Setup_Guides/Drive_And_Dropbox.html",
+   "title": "Drive and Dropbox",
    "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Keep track of which file each claim came from.",
-   "topics": [
-    "context",
-    "attachments",
-    "evidence"
-   ],
+   "level": "beginner",
+   "summary": "Use a file from the cloud, and know what the app can reach.",
+   "topics": [],
    "aliases": [
-    "several documents"
-   ],
-   "literals": [],
-   "requires": [
-    "ai.check-evidence"
-   ],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.reading-papers",
-   "path": "walkthroughs/reading-papers.html",
-   "title": "Read and understand a paper",
-   "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Summaries and methods with page checks.",
-   "topics": [
-    "evidence",
-    "citations"
-   ],
-   "aliases": [
-    "summarize a paper"
+    "Google Drive",
+    "Dropbox",
+    "connector"
    ],
    "literals": [],
    "requires": [],
@@ -310,19 +215,17 @@
    "legacy": []
   },
   {
-   "id": "ai.literature-review",
-   "path": "02_RA_Workflows/01_Literature_Review.html",
-   "title": "Literature review",
+   "id": "ai.web-desktop-phone",
+   "path": "01_Setup_Guides/Web_Desktop_Or_Phone.html",
+   "title": "Web, desktop or phone?",
    "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Map real papers you found in a database.",
-   "topics": [
-    "citations",
-    "verification"
-   ],
+   "level": "beginner",
+   "summary": "What the apps can do that the website cannot.",
+   "topics": [],
    "aliases": [
-    "references",
-    "related work"
+    "desktop app",
+    "browser",
+    "phone"
    ],
    "literals": [],
    "requires": [],
@@ -330,179 +233,16 @@
    "legacy": []
   },
   {
-   "id": "ai.data-cleaning",
-   "path": "02_RA_Workflows/02_Data_Cleaning.html",
-   "title": "Clean and merge data",
+   "id": "ai.github",
+   "path": "01_Setup_Guides/AI_With_GitHub.html",
+   "title": "AI with GitHub",
    "kind": "lesson",
    "level": "intermediate",
-   "summary": "Ask for a script and check row counts.",
-   "topics": [
-    "reproducibility"
-   ],
+   "summary": "Read files from GitHub with AI and review a proposed change.",
+   "topics": [],
    "aliases": [
-    "merge",
-    "FIPS",
-    "dataset"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.survey-wording",
-   "path": "walkthroughs/qualitative.html#survey-design",
-   "title": "Check survey questions",
-   "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Find leading and double-barreled items.",
-   "topics": [
-    "qualitative coding"
-   ],
-   "aliases": [
-    "questionnaire",
-    "survey design"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.qualitative-coding",
-   "path": "walkthroughs/qualitative.html",
-   "title": "Code interviews and text",
-   "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Codebooks, evidence lines and your own checks.",
-   "topics": [
-    "qualitative coding",
-    "privacy"
-   ],
-   "aliases": [
-    "qualitative",
-    "thematic analysis",
-    "transcripts"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.writing",
-   "path": "02_RA_Workflows/05_Writing_And_LaTeX.html",
-   "title": "Edit without changing the claim",
-   "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Writing, tables and LaTeX with a meaning check.",
-   "topics": [
-    "verification"
-   ],
-   "aliases": [
-    "editing",
-    "LaTeX",
-    "proofread"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.review-changes",
-   "path": "01_Setup_Guides/Set_Up_A_Coding_Agent.html#where-did-the-edit-go",
-   "title": "Where did the edit go?",
-   "kind": "lesson",
-   "level": "intermediate",
-   "summary": "Chat, local edits and remote proposals.",
-   "topics": [
-    "agent permissions"
-   ],
-   "aliases": [
-    "review changes",
+    "repository",
     "pull request"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.why-errors",
-   "path": "walkthroughs/what-ai-can-do.html#how-it-works-in-three-sentences",
-   "title": "Why does it sound sure when it is wrong?",
-   "kind": "topic",
-   "level": "advanced",
-   "summary": "A mechanism behind confident mistakes.",
-   "topics": [
-    "verification",
-    "context"
-   ],
-   "aliases": [
-    "context window",
-    "hallucination",
-    "how models work"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.conflicting-sources",
-   "path": "02_RA_Workflows/07_Conflicting_Sources.html",
-   "title": "Two passages disagree",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Report a conflict without inventing a reason.",
-   "topics": [
-    "evidence",
-    "verification"
-   ],
-   "aliases": [
-    "inconsistent numbers",
-    "sample size differs",
-    "contradiction"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.screening",
-   "path": "02_RA_Workflows/08_Screening_And_Batch_Checks.html",
-   "title": "Screen many items and check a sample",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Batch classification with your own comparison set.",
-   "topics": [
-    "verification",
-    "reproducibility"
-   ],
-   "aliases": [
-    "abstract screening",
-    "systematic review",
-    "batch"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.replication",
-   "path": "02_RA_Workflows/03_Replication.html",
-   "title": "Replicate a published table",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Run the package and report differences honestly.",
-   "topics": [
-    "reproducibility"
-   ],
-   "aliases": [
-    "replication package"
    ],
    "literals": [],
    "requires": [],
@@ -512,17 +252,43 @@
   {
    "id": "ai.agent-permissions",
    "path": "01_Setup_Guides/Set_Up_A_Coding_Agent.html",
-   "title": "Coding agents and permissions",
+   "title": "Let AI change files",
    "kind": "lesson",
-   "level": "advanced",
-   "summary": "What an agent may read, change and run.",
+   "level": "intermediate",
+   "summary": "Use a practice folder, answer the permission question and check the change.",
    "topics": [
     "agent permissions",
     "reproducibility"
    ],
    "aliases": [
     "coding agent",
-    "access"
+    "access",
+    "Codex",
+    "Claude Code",
+    "Cowork",
+    "local permission",
+    "review changes"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [
+    "ai.agents-template"
+   ],
+   "legacy": []
+  },
+  {
+   "id": "ai.stop-repeating",
+   "path": "01_Setup_Guides/Stop_Repeating_Yourself.html",
+   "title": "Stop repeating myself",
+   "kind": "lesson",
+   "level": "intermediate",
+   "summary": "Choose between memory, project instructions, AGENTS.md and a skill.",
+   "topics": [],
+   "aliases": [
+    "memory",
+    "custom instructions",
+    "skill",
+    "AGENTS.md"
    ],
    "literals": [],
    "requires": [],
@@ -530,80 +296,68 @@
    "legacy": []
   },
   {
-   "id": "ai.code",
-   "path": "02_RA_Workflows/04_Coding_Stata_R_Python.html",
-   "title": "Draft and debug Stata, R and Python",
+   "id": "ai.literature-review",
+   "path": "02_RA_Workflows/01_Literature_Review.html",
+   "title": "Read and find papers",
    "kind": "lesson",
-   "level": "advanced",
-   "summary": "Draft, translate and test code.",
+   "level": "intermediate",
+   "summary": "Find papers in a database and check each claim against the page.",
    "topics": [
-    "reproducibility",
+    "citations",
     "verification"
    ],
    "aliases": [
+    "references",
+    "related work",
+    "summarize a paper",
+    "deep research",
+    "conflicting papers"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.writing",
+   "path": "02_RA_Workflows/05_Writing_And_LaTeX.html",
+   "title": "Edit my text",
+   "kind": "lesson",
+   "level": "intermediate",
+   "summary": "Get feedback or an edit without changing the meaning.",
+   "topics": [
+    "verification"
+   ],
+   "aliases": [
+    "editing",
+    "LaTeX",
+    "proofread",
+    "only change what I asked"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.data-cleaning",
+   "path": "02_RA_Workflows/02_Data_Cleaning.html",
+   "title": "Data and code",
+   "kind": "lesson",
+   "level": "intermediate",
+   "summary": "Ask for code, run it yourself and test the result.",
+   "topics": [
+    "reproducibility"
+   ],
+   "aliases": [
+    "merge",
+    "FIPS",
+    "dataset",
     "debug",
-    "translate code"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.failure-recovery",
-   "path": "02_RA_Workflows/09_Recovering_A_Task.html",
-   "title": "Recover a task that drifted",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Get back to a known state.",
-   "topics": [
-    "context",
-    "instructions"
-   ],
-   "aliases": [
-    "scope drift",
-    "lost context",
-    "undo"
-   ],
-   "literals": [
-    "start over"
-   ],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.research-ideas",
-   "path": "walkthroughs/research-ideas.html",
-   "title": "Ideas and identification",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Stress-test a research design.",
-   "topics": [
-    "verification"
-   ],
-   "aliases": [
-    "research design",
-    "identification"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.teaching",
-   "path": "walkthroughs/teaching.html",
-   "title": "Teaching and TA work",
-   "kind": "lesson",
-   "level": "advanced",
-   "summary": "Problem sets, rubrics and student data limits.",
-   "topics": [
-    "privacy"
-   ],
-   "aliases": [
-    "TA",
-    "grading"
+    "missing values",
+    "Stata",
+    "R",
+    "Python"
    ],
    "literals": [],
    "requires": [],
@@ -613,10 +367,10 @@
   {
    "id": "ai.disclosure",
    "path": "walkthroughs/disclosure.html",
-   "title": "Say how you used AI",
-   "kind": "topic",
-   "level": "all",
-   "summary": "Course and journal rules, statements and peer review.",
+   "title": "Say that I used AI",
+   "kind": "lesson",
+   "level": "intermediate",
+   "summary": "Find the rule, keep a note and write an honest statement.",
    "topics": [
     "disclosure"
    ],
@@ -634,18 +388,36 @@
    "legacy": []
   },
   {
-   "id": "ai.cheat-sheet",
-   "path": "03_Templates/Cheat_Sheet.html",
-   "title": "Cheat sheet",
-   "kind": "reference",
-   "level": "all",
-   "summary": "One printable page of briefs, checks and first moves.",
+   "id": "ai.checking-in-detail",
+   "path": "walkthroughs/checking.html",
+   "title": "Check in detail",
+   "kind": "lesson",
+   "level": "advanced",
+   "summary": "Longer routines for references, numbers, code and summaries.",
+   "topics": [],
+   "aliases": [
+    "fact check"
+   ],
+   "literals": [],
+   "requires": [
+    "ai.check-evidence"
+   ],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.research-ideas",
+   "path": "walkthroughs/research-ideas.html",
+   "title": "Ideas and design",
+   "kind": "lesson",
+   "level": "advanced",
+   "summary": "Use AI to find weak points in a research design.",
    "topics": [
-    "task brief",
     "verification"
    ],
    "aliases": [
-    "quick reference"
+    "research design",
+    "identification"
    ],
    "literals": [],
    "requires": [],
@@ -653,78 +425,20 @@
    "legacy": []
   },
   {
-   "id": "ai.task-brief",
-   "path": "03_Templates/Task_Brief.html",
-   "title": "Task brief",
-   "kind": "reference",
-   "level": "all",
-   "summary": "Blank template with what each field is for.",
-   "topics": [
-    "task brief",
-    "instructions"
-   ],
-   "aliases": [
-    "prompt template",
-    "brief"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [
-    "ai.example-task-brief"
-   ],
-   "legacy": []
-  },
-  {
-   "id": "ai.prompt-library",
-   "path": "03_Templates/Prompt_Library.html",
-   "title": "Prompt library",
-   "kind": "reference",
-   "level": "all",
-   "summary": "Short prompts by task.",
-   "topics": [
-    "instructions"
-   ],
-   "aliases": [
-    "prompts",
-    "reusable phrases"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.project-template",
-   "path": "03_Templates/RA_Project_Instructions.html",
-   "title": "RA project instructions",
-   "kind": "reference",
-   "level": "intermediate",
-   "summary": "Blank standing instructions.",
-   "topics": [
-    "instructions"
-   ],
-   "aliases": [
-    "system prompt"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.agents-template",
-   "path": "03_Templates/AGENTS_Template.html",
-   "title": "AGENTS.md template",
-   "kind": "reference",
+   "id": "ai.qualitative-coding",
+   "path": "walkthroughs/qualitative.html",
+   "title": "Interviews and surveys",
+   "kind": "lesson",
    "level": "advanced",
-   "summary": "Rules file for coding agents.",
+   "summary": "Sort interview answers with AI and check a sample.",
    "topics": [
-    "agent permissions",
-    "instructions"
+    "qualitative coding",
+    "privacy"
    ],
    "aliases": [
-    "AGENTS.md",
-    "CLAUDE.md"
+    "qualitative",
+    "thematic analysis",
+    "transcripts"
    ],
    "literals": [],
    "requires": [],
@@ -732,38 +446,39 @@
    "legacy": []
   },
   {
-   "id": "ai.verification-checklist",
-   "path": "03_Templates/Verification_Checklist.html",
-   "title": "Verification checklist",
-   "kind": "reference",
-   "level": "all",
-   "summary": "Checks before work goes into a paper.",
+   "id": "ai.survey-wording",
+   "path": "walkthroughs/qualitative.html#survey-design",
+   "title": "Check survey questions",
+   "kind": "topic",
+   "level": "advanced",
+   "summary": "Find leading or unclear survey questions.",
+   "topics": [
+    "qualitative coding"
+   ],
+   "aliases": [
+    "questionnaire",
+    "survey design"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.screening",
+   "path": "02_RA_Workflows/08_Screening_And_Batch_Checks.html",
+   "title": "Screen many items",
+   "kind": "lesson",
+   "level": "advanced",
+   "summary": "Label many items with a rule and measure the mistakes.",
    "topics": [
     "verification",
-    "citations"
-   ],
-   "aliases": [
-    "citation check",
-    "checklist"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.use-log",
-   "path": "03_Templates/AI_Use_Log.html",
-   "title": "AI use log",
-   "kind": "reference",
-   "level": "all",
-   "summary": "Record what you used and how you checked it.",
-   "topics": [
-    "disclosure",
     "reproducibility"
    ],
    "aliases": [
-    "log"
+    "abstract screening",
+    "systematic review",
+    "batch"
    ],
    "literals": [],
    "requires": [],
@@ -771,19 +486,17 @@
    "legacy": []
   },
   {
-   "id": "ai.decision-log",
-   "path": "03_Templates/Decision_Log.html",
-   "title": "Decision log",
-   "kind": "reference",
-   "level": "intermediate",
-   "summary": "Record choices and reasons.",
+   "id": "ai.replication",
+   "path": "walkthroughs/replication.html",
+   "title": "Replicate a table",
+   "kind": "lesson",
+   "level": "advanced",
+   "summary": "Run a published package and compare the numbers.",
    "topics": [
-    "reproducibility",
-    "context"
+    "reproducibility"
    ],
    "aliases": [
-    "decisions file",
-    "research record"
+    "replication package"
    ],
    "literals": [],
    "requires": [],
@@ -791,21 +504,52 @@
    "legacy": []
   },
   {
-   "id": "ai.choose-tools",
-   "path": "01_Setup_Guides/Choose_Your_Tools.html",
-   "title": "Choose your tools",
-   "kind": "reference",
-   "level": "all",
-   "summary": "Kinds of tools and where to check product facts.",
+   "id": "ai.teaching",
+   "path": "walkthroughs/teaching.html",
+   "title": "Teaching",
+   "kind": "lesson",
+   "level": "advanced",
+   "summary": "Prepare explanations and exercises, and protect student work.",
    "topics": [
     "privacy"
    ],
    "aliases": [
-    "which AI",
-    "ChatGPT",
-    "Claude",
-    "Gemini",
-    "Copilot"
+    "TA",
+    "grading"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.examples",
+   "path": "03_Templates/Examples.html",
+   "title": "Examples",
+   "kind": "overview",
+   "level": "all",
+   "summary": "Finished work and practice files.",
+   "topics": [],
+   "aliases": [
+    "samples"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.worked-week",
+   "path": "walkthroughs/worked-example.html",
+   "title": "Mia's week",
+   "kind": "example",
+   "level": "intermediate",
+   "summary": "One made-up week of research with AI.",
+   "topics": [
+    "reproducibility"
+   ],
+   "aliases": [
+    "worked example"
    ],
    "literals": [],
    "requires": [],
@@ -814,11 +558,11 @@
   },
   {
    "id": "ai.troubleshooting",
-   "path": "00_Start_Here/Troubleshooting.html",
-   "title": "Troubleshooting",
+   "path": "walkthroughs/troubleshooting.html",
+   "title": "What went wrong?",
    "kind": "reference",
    "level": "all",
-   "summary": "Find the problem by the words you see.",
+   "summary": "Look up what you see and what to do first.",
    "topics": [
     "verification"
    ],
@@ -833,11 +577,11 @@
   },
   {
    "id": "ai.troubleshoot-attachment",
-   "path": "00_Start_Here/Troubleshooting.html#it-says-it-cant-see-my-file",
+   "path": "walkthroughs/troubleshooting.html#it-says-it-cant-see-my-file",
    "title": "It says it cannot see my file",
    "kind": "error",
    "level": "all",
-   "summary": "Check the file is attached and readable.",
+   "summary": "Attach the file again and ask for its first sentence.",
    "topics": [
     "attachments"
    ],
@@ -852,18 +596,16 @@
     "can't read my PDF"
    ],
    "requires": [],
-   "related": [
-    "ai.paste-or-attach"
-   ],
+   "related": [],
    "legacy": []
   },
   {
    "id": "ai.troubleshoot-citation",
-   "path": "00_Start_Here/Troubleshooting.html#it-gave-me-a-reference-that-doesnt-exist",
-   "title": "It made up a citation",
+   "path": "walkthroughs/troubleshooting.html#it-gave-me-a-reference-that-doesnt-exist",
+   "title": "It gave me a reference that does not exist",
    "kind": "error",
    "level": "all",
-   "summary": "Search the title yourself before you use it.",
+   "summary": "Search the title yourself and leave it out if it is not there.",
    "topics": [
     "citations"
    ],
@@ -883,11 +625,11 @@
   },
   {
    "id": "ai.troubleshoot-extra-files",
-   "path": "00_Start_Here/Troubleshooting.html#it-changed-things-i-didnt-ask-it-to-change",
+   "path": "walkthroughs/troubleshooting.html#it-changed-things-i-didnt-ask-it-to-change",
    "title": "It changed things I did not ask for",
    "kind": "error",
    "level": "all",
-   "summary": "Stop, compare and restore.",
+   "summary": "Stop, compare with your copy and go back.",
    "topics": [
     "agent permissions",
     "instructions"
@@ -901,18 +643,16 @@
     "changed things I did not ask"
    ],
    "requires": [],
-   "related": [
-    "ai.scope"
-   ],
+   "related": [],
    "legacy": []
   },
   {
    "id": "ai.troubleshoot-context",
-   "path": "00_Start_Here/Troubleshooting.html#it-forgot-what-we-agreed-earlier",
+   "path": "walkthroughs/troubleshooting.html#it-forgot-what-we-agreed-earlier",
    "title": "It forgot what we agreed",
    "kind": "error",
    "level": "all",
-   "summary": "Paste your decision log into a new chat.",
+   "summary": "Start a new chat with the facts it needs.",
    "topics": [
     "context"
    ],
@@ -925,18 +665,16 @@
     "forgot what we agreed"
    ],
    "requires": [],
-   "related": [
-    "ai.failure-recovery"
-   ],
+   "related": [],
    "legacy": []
   },
   {
    "id": "ai.troubleshoot-number",
-   "path": "00_Start_Here/Troubleshooting.html#the-number-is-wrong-or-the-number-changed-between-answers",
-   "title": "A number is wrong or changed",
+   "path": "walkthroughs/troubleshooting.html#the-number-is-wrong-or-it-changed-between-answers",
+   "title": "A number is wrong or changes",
    "kind": "error",
    "level": "all",
-   "summary": "Go back to the table or run the code.",
+   "summary": "Find the number in the source.",
    "topics": [
     "verification",
     "evidence"
@@ -953,18 +691,15 @@
    "legacy": []
   },
   {
-   "id": "ai.glossary",
-   "path": "00_Start_Here/Glossary.html",
-   "title": "Glossary",
-   "kind": "glossary",
+   "id": "ai.compare",
+   "path": "03_Templates/Reference.html",
+   "title": "ChatGPT and Claude",
+   "kind": "reference",
    "level": "all",
-   "summary": "Plain meanings of the words used here.",
-   "topics": [
-    "context"
-   ],
+   "summary": "The main differences in one table, with dates.",
+   "topics": [],
    "aliases": [
-    "definitions",
-    "terms"
+    "ChatGPT vs Claude"
    ],
    "literals": [],
    "requires": [],
@@ -972,16 +707,170 @@
    "legacy": []
   },
   {
-   "id": "ai.topics",
-   "path": "00_Start_Here/Topics.html",
-   "title": "Topics A to Z",
+   "id": "ai.cheat-sheet",
+   "path": "03_Templates/Cheat_Sheet.html",
+   "title": "Cheat sheet",
    "kind": "reference",
    "level": "all",
-   "summary": "Concepts by name and other names.",
-   "topics": [],
+   "summary": "The essentials to print.",
+   "topics": [
+    "task brief",
+    "verification"
+   ],
    "aliases": [
-    "browse topics",
-    "index"
+    "quick reference"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.glossary",
+   "path": "00_Start_Here/Glossary.html",
+   "title": "Words explained",
+   "kind": "glossary",
+   "level": "all",
+   "summary": "Prompt, context, token, permission, AGENTS.md, skill and more.",
+   "topics": [
+    "context"
+   ],
+   "aliases": [
+    "definitions",
+    "terms",
+    "token",
+    "context",
+    "permission"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.templates",
+   "path": "03_Templates/index.html",
+   "title": "Templates",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Requests and forms to copy.",
+   "topics": [],
+   "aliases": [],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.prompt-library",
+   "path": "03_Templates/Prompt_Library.html",
+   "title": "Prompt library",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Ready requests to copy.",
+   "topics": [
+    "instructions"
+   ],
+   "aliases": [
+    "prompts",
+    "reusable phrases"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.task-brief",
+   "path": "03_Templates/Task_Brief.html",
+   "title": "Task brief",
+   "kind": "reference",
+   "level": "all",
+   "summary": "A form for a task with several files or steps.",
+   "topics": [
+    "task brief",
+    "instructions"
+   ],
+   "aliases": [
+    "prompt template",
+    "brief"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.project-template",
+   "path": "03_Templates/RA_Project_Instructions.html",
+   "title": "Project instructions",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Lasting rules for one project.",
+   "topics": [
+    "instructions"
+   ],
+   "aliases": [
+    "system prompt"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.agents-template",
+   "path": "03_Templates/AGENTS_Template.html",
+   "title": "AGENTS.md template",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Rules for an AI that changes files.",
+   "topics": [
+    "agent permissions",
+    "instructions"
+   ],
+   "aliases": [
+    "AGENTS.md",
+    "CLAUDE.md"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.verification-checklist",
+   "path": "03_Templates/Verification_Checklist.html",
+   "title": "Checklist",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Check before you hand something in.",
+   "topics": [
+    "verification",
+    "citations"
+   ],
+   "aliases": [
+    "citation check",
+    "checklist"
+   ],
+   "literals": [],
+   "requires": [],
+   "related": [],
+   "legacy": []
+  },
+  {
+   "id": "ai.use-log",
+   "path": "03_Templates/AI_Use_Log.html",
+   "title": "AI use log",
+   "kind": "reference",
+   "level": "all",
+   "summary": "Note how you used AI and what you decided.",
+   "topics": [
+    "disclosure",
+    "reproducibility"
+   ],
+   "aliases": [
+    "log"
    ],
    "literals": [],
    "requires": [],
@@ -994,153 +883,10 @@
    "title": "Sources and dates",
    "kind": "reference",
    "level": "all",
-   "summary": "Where product facts come from and when they were checked.",
+   "summary": "The official pages behind this course.",
    "topics": [],
    "aliases": [
     "last checked"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.learn",
-   "path": "00_Start_Here/Learn.html",
-   "title": "Learn: choose a path",
-   "kind": "overview",
-   "level": "all",
-   "summary": "Quick, beginner, intermediate and advanced routes.",
-   "topics": [],
-   "aliases": [
-    "start learning",
-    "learning path"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.examples",
-   "path": "03_Templates/Examples.html",
-   "title": "Examples",
-   "kind": "overview",
-   "level": "all",
-   "summary": "Finished work to start from, with start files.",
-   "topics": [],
-   "aliases": [
-    "samples"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.example-task-brief",
-   "path": "03_Templates/Example_Task_Brief.html",
-   "title": "Example: task brief, filled and blank",
-   "kind": "example",
-   "level": "beginner",
-   "summary": "A finished brief beside a blank one.",
-   "topics": [
-    "task brief"
-   ],
-   "aliases": [
-    "filled template"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.example-evidence-table",
-   "path": "03_Templates/Example_Evidence_Table.html",
-   "title": "Example: evidence table",
-   "kind": "example",
-   "level": "beginner",
-   "summary": "Claims beside the words that support them.",
-   "topics": [
-    "evidence"
-   ],
-   "aliases": [
-    "source table"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.example-research-record",
-   "path": "03_Templates/Example_Research_Record.html",
-   "title": "Example: research record",
-   "kind": "example",
-   "level": "intermediate",
-   "summary": "A decision log and an AI use log.",
-   "topics": [
-    "reproducibility",
-    "disclosure"
-   ],
-   "aliases": [
-    "record"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.example-interview-coding",
-   "path": "03_Templates/Example_Interview_Coding.html",
-   "title": "Example: interview coding",
-   "kind": "example",
-   "level": "intermediate",
-   "summary": "Line numbers, codes and what they do not show.",
-   "topics": [
-    "qualitative coding"
-   ],
-   "aliases": [
-    "coded excerpt",
-    "codebook example"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.example-ra-instructions",
-   "path": "03_Templates/Example_Project_Instructions.html",
-   "title": "Example: project instructions",
-   "kind": "example",
-   "level": "intermediate",
-   "summary": "Filled instructions and why each rule is there.",
-   "topics": [
-    "instructions"
-   ],
-   "aliases": [
-    "filled instructions"
-   ],
-   "literals": [],
-   "requires": [],
-   "related": [],
-   "legacy": []
-  },
-  {
-   "id": "ai.worked-week",
-   "path": "walkthroughs/worked-example.html",
-   "title": "Example: a full week of work",
-   "kind": "example",
-   "level": "intermediate",
-   "summary": "One made-up week from reading to disclosure.",
-   "topics": [
-    "reproducibility"
-   ],
-   "aliases": [
-    "worked example"
    ],
    "literals": [],
    "requires": [],
@@ -1150,39 +896,53 @@
  ],
  "paths": {
   "quick": [
-   "ai.quick-start"
+   "ai.learn",
+   "ai.what-is-ai",
+   "ai.first-conversation"
   ],
   "beginner": [
-   "ai.first-conversation",
-   "ai.what-it-can-see",
-   "ai.ask-clearly",
+   "ai.privacy",
    "ai.check-evidence",
-   "ai.scope",
-   "ai.save-record",
-   "ai.independent-practice"
+   "ai.choose-tools",
+   "ai.usage-limits",
+   "ai.project-instructions",
+   "ai.cloud-files",
+   "ai.web-desktop-phone"
   ],
   "intermediate": [
-   "ai.project-instructions",
-   "ai.multiple-files",
-   "ai.reading-papers",
+   "ai.github",
+   "ai.agent-permissions",
+   "ai.stop-repeating",
    "ai.literature-review",
-   "ai.data-cleaning",
-   "ai.survey-wording",
-   "ai.qualitative-coding",
    "ai.writing",
-   "ai.review-changes"
+   "ai.data-cleaning",
+   "ai.disclosure"
   ],
   "advanced": [
-   "ai.why-errors",
-   "ai.conflicting-sources",
+   "ai.checking-in-detail",
+   "ai.research-ideas",
+   "ai.qualitative-coding",
    "ai.screening",
    "ai.replication",
-   "ai.agent-permissions",
-   "ai.code",
-   "ai.failure-recovery",
-   "ai.research-ideas",
-   "ai.teaching",
-   "ai.disclosure"
+   "ai.teaching"
+  ],
+  "examples": [
+   "ai.examples",
+   "ai.worked-week"
+  ],
+  "reference": [
+   "ai.troubleshooting",
+   "ai.compare",
+   "ai.cheat-sheet",
+   "ai.glossary",
+   "ai.templates",
+   "ai.prompt-library",
+   "ai.task-brief",
+   "ai.project-template",
+   "ai.agents-template",
+   "ai.verification-checklist",
+   "ai.use-log",
+   "ai.sources"
   ]
  }
 }

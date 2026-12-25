@@ -1,4 +1,4 @@
-title: Replicate a published table
+title: Replicate a table
 description: Use AI to map, run and compare a published replication package, without letting it quietly "fix" results to match the paper.
 lede: Replicating a published table is the best way to learn a literature's methods and the best warm-up for your own paper. AI helps you map the package, fix broken paths and compare results. The rules below stop it from quietly bending results to match.
 minutes: 20
@@ -32,7 +32,7 @@ Every good package has a **README** that lists the software needed, where the da
 
 ## Replication rules
 
-Put these in your project instructions (or AGENTS.md, if you use a [coding agent](coding-agent.html)):
+Put these in your project instructions (or AGENTS.md, if you use a [coding agent](../01_Setup_Guides/Set_Up_A_Coding_Agent.html)):
 
 ```markdown
 ## Replication rules
@@ -86,7 +86,7 @@ Install any packages the README lists. In Stata, user-written commands are usual
 :::
 
 ::: step Run one table at a time
-Run only the script for the table you want. If it fails, paste the full error back (see [Data and code](data-and-code.html#steps)) and ask for the smallest fix. **Keep a log** of every change: file, line, what changed, why.
+Run only the script for the table you want. If it fails, paste the full error back (see [Data and code](../02_RA_Workflows/02_Data_Cleaning.html)) and ask for the smallest fix. **Keep a log** of every change: file, line, what changed, why.
 :::
 
 ::: step Compare to the paper

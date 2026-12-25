@@ -1,73 +1,137 @@
-# Set Up a Chat Project
+# Projects
 
-**Before you share** · Check that you are allowed to share the material with this service. [May I share this?](Privacy_And_Data.md)
+**What is a project good for?**
 
-For one question, a chat may be enough. Before adding anything, [check settings and sharing permissions](Privacy_And_Data.md). Keep your own copy of decisions.
+*Checked against the official help pages on December 24, 2026. We have not tried the steps with a real account.*
 
-A project is the AI's desk for one piece of research: standing instructions, the key files, and every chat about it. Set up one project per research question, not one for everything.
+**Before this page:** [How do I ask clearly?](../00_Start_Here/Check_One_Answer.md) To follow the steps you need an account. Free accounts have projects too.
 
-Menu names differ by app (*project*, *workspace*, *skill*). See [Choose your tools](Choose_Your_Tools.md) for each app's help page.
+**The short answer:** a project keeps the instructions, files and chats for one piece of work together. You explain it once, and new chats in the project can use it.
 
-## Step 1: Name it after the question
+## You will learn
 
-Good: `Min wage and teen employment`. Too broad: `Research`. A narrow project keeps the instructions and files relevant, so answers stay focused.
+- Decide when a project is worth it.
+- Write instructions in five lines.
+- Test whether it really uses your files.
 
-## Step 2: Write the instructions
+## When do I need one?
 
-Copy [RA Project Instructions](../03_Templates/RA_Project_Instructions.md), fill in the brackets, and paste it into the project's instructions box. It has four parts:
+| Your work | Use |
+| --- | --- |
+| One question, one email | A normal chat |
+| A course that runs for a semester | A project |
+| A paper you will work on for weeks | A project |
+| Everything in your life | Not one project. Make one for each piece of work |
 
-| Part | What goes in it | Example |
-|---|---|---|
-| **Who you are and the project** | Your level, field, the research question | "Second-year econ PhD. Question: effect of state minimum wage increases on teen employment, county panel 2010 to 2019." |
-| **How to work** | Tools, languages, conventions | "Code in R with `fixest`. Variable names in snake_case. Cluster standard errors by state." |
-| **Rules** | What it must never do | "Never invent references or numbers. Say 'not in the files' when it isn't." |
-| **How to answer** | Format and length | "Short answers first, then detail. Give page numbers for claims from PDFs." |
+A good sign: you have explained the same thing three times.
 
-Keep it under one page. Long instructions get followed less reliably than short ones.
+## Three parts
 
-## Step 3: Add only the files that matter
+| Part | What goes in | Example for a course |
+| --- | --- | --- |
+| **Instructions** | What it is about, and rules that always hold | "I am a first-year student. Explain in simple words" |
+| **Files** | Texts you need again and again | The syllabus, your own notes |
+| **Chats** | One chat for each question | "Week 3, elasticity" |
 
-| Add | Don't add |
-|---|---|
-| The 3 to 10 papers closest to your question | Every PDF you have ever downloaded |
-| Your current draft or research proposal | Old drafts that contradict the current one |
-| A codebook or data dictionary | Restricted or licensed data (see [Privacy and data](Privacy_And_Data.md)) |
-| A `decisions.md` file: choices you have made and why | Files you can't share with this company |
+## Build one
 
-Name files clearly: `Card_Krueger_1994_AER.pdf`, not `download (3).pdf`. The AI uses file names to find things.
+<div data-econ-kit>
+<div class="tabs"><fieldset><legend class="sr">Which app do you use?</legend><label><input type="radio" name="app7" value="a" checked>ChatGPT</label><label><input type="radio" name="app7" value="b">Claude</label></fieldset>
+<p class="pa"><b>1.</b> On the web, move the mouse over <b>Projects</b> in the sidebar and select the plus sign. Give it a name. <b>2.</b> Open the menu with three dots, then <b>Project settings</b>, and write your instructions. <b>3.</b> Add your files. <b>4.</b> Start a chat inside the project.</p><p class="pb"><b>1.</b> Open <b>Projects</b> in the sidebar and make a new project. Give it a name. <b>2.</b> Add your instructions. <b>3.</b> Add your files. <b>4.</b> Start a chat inside the project. Claude is moving some paid accounts to a new kind of project, so your screen may look different.</p></div>
+</div>
 
-## Step 4: Keep a decisions file
+**Instructions you can copy and change:**
 
-Create a short Markdown file and update it when you decide something:
-
-```markdown
-# Decisions: min wage project
-
-- 2026-11-02: Sample is counties with population over 20,000 (small counties have noisy teen counts).
-- 2026-11-09: Treatment = first year a state raises its minimum above the federal level.
-- 2026-11-20: Use Callaway-Sant'Anna estimator as the main spec; TWFE as a comparison.
+```text
+This project is for my introductory statistics course.
+I am a beginner. Explain in simple words and give one small example.
+Use the files in this project first. Name the file you used.
+If the files do not say it, tell me so.
+Do not solve graded homework for me. Ask me a question that helps.
 ```
 
-Re-upload it when it changes. This is the single best fix for "it forgot what we agreed".
+Keep them short. Ten clear lines work better than three pages.
 
-## Step 5: One chat per task
+**Which files?** Start with one to three. Use files you may share, with clear names such as `notes-week-3.pdf`. Take old versions out, or the AI may use the wrong one.
 
-Start a new chat in the project for each task ("summarize Neumark-Wascher", "draft data cleaning code"). Short, focused chats stay accurate. When a chat produces a decision, copy it into `decisions.md`.
+## Does it really use my files?
 
-## Step 6: Improve the instructions every week
+Do not guess. Test it with a question that only your file can answer:
 
-When the AI makes the same mistake twice, add one rule. When a rule is never needed, delete it. Five minutes a week keeps the project sharp.
+```text
+What is the topic of week 3 in my syllabus?
+Copy the line and name the file.
+```
 
-## Memory features
+**You should see** the exact line from your file. Open the file and compare. If the line is not there, the project has not read it, or it has made something up.
 
-Some apps can remember facts about you across all chats. That is convenient, but check what it stored (usually under the app's settings) and turn it off for anything sensitive. Project instructions are more predictable: you wrote them and can see them.
+## One project, many chats
 
-## Checklist
+**Start a new chat for each question.** The instructions and files come along by themselves. Long chats get slow, use more of your [allowance](Usage_Limits.md) and can lose early details.
 
-- [ ] One project per research question
-- [ ] Instructions filled in from the template, under one page
-- [ ] 3 to 10 key files, clearly named, nothing restricted
-- [ ] A `decisions.md` file
-- [ ] Model training and memory settings checked ([Privacy and data](Privacy_And_Data.md))
+When a chat gets too long, take the important part with you:
 
-Next: [Set up a coding agent](Set_Up_A_Coding_Agent.md), or go straight to the [RA workflows](../02_RA_Workflows/).
+```text
+List what we decided in this chat: facts, decisions and open questions.
+Use at most ten lines. Do not add anything new.
+```
+
+Read the list, correct it, and paste it into a new chat. For something that will hold for weeks, add it to the instructions or save it as a file.
+
+<details><summary>More: can one chat see the others?</summary>
+<p>Often in part, but do not rely on it. Apps can use memory inside a project, and the rules differ.</p>
+<ul>
+<li><strong>ChatGPT:</strong> you can choose <em>project-only memory</em> in the project settings. Then its chats do not use memories from outside, and outside chats do not use this project.</li>
+<li><strong>Claude:</strong> each project has its own memory if memory is on. It does not use the memory of other projects.</li>
+</ul>
+<p>If a fact matters, write it in the instructions or a file.</p>
+</details>
+
+<details><summary>More: can other people see my project?</summary>
+<p>Only if you share it. In ChatGPT you can invite people, and members can see its chats and files. In Claude, sharing is for team and enterprise plans. Before you share, look through the files <strong>and</strong> the old chats.</p>
+</details>
+
+<div data-econ-kit>
+<fieldset class="quiz"><legend>You upload a new syllabus. The AI still gives the old exam date. What is the most likely reason?</legend>
+<div><label><input type="radio" name="old"> The old syllabus is still in the project</label><p class="ok"><b>Yes.</b> Remove the old file, start a new chat and ask for the line with the date.</p></div>
+<div><label><input type="radio" name="old"> You need a stronger model</label><p><b>Not first.</b> It may be reading the old file quite correctly.</p></div>
+<div><label><input type="radio" name="old"> Projects cannot read dates</label><p><b>No.</b> Look at which file it used.</p></div></fieldset>
+</div>
+
+## Practice
+
+**1. Normal chat or project?**
+
+- a) Translate one sentence.
+- b) Prepare for an exam in eight weeks.
+- c) Write a term paper with a classmate.
+
+<details><summary>Solution 1</summary>
+<p>a) A normal chat. b) A project. c) A project, if your classmate agrees and the files may be shared with the AI company. Decide who puts in new versions.</p>
+</details>
+
+**2. Repair the instructions.** "You are the best professor in the world. Be perfect and never make mistakes." What is wrong?
+
+<details><summary>Solution 2</summary>
+<p>It does not say what the work is, what to use or what the answer should look like. "Never make mistakes" does not prevent mistakes. Better: "Use my notes. Name the page. If the notes do not say it, tell me."</p>
+</details>
+
+## Common problems
+
+**It ignores my instructions.** Are you in a chat inside the project? Then shorten the instructions and put the most important rule first.
+
+**It cannot read my file.** A scan is only a picture of text. Try a file with text you can select.
+
+**I have reached the number of files or projects.** Remove what you no longer need. The limits depend on your plan. See the [comparison table](../03_Templates/Reference.md).
+
+**The file changed on my computer.** The project still has the old copy. Upload the new one and delete the old one.
+
+## Remember
+
+- One piece of work, one project. One question, one chat.
+- Few files, clear names, no old versions.
+- Test with a question that only your file can answer.
+
+**Next:** [Google Drive and Dropbox](Drive_And_Dropbox.md)
+
+Sources: [projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt), [projects in Claude](https://support.claude.com/en/articles/9517075-what-are-projects), [memory in Claude](https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context).

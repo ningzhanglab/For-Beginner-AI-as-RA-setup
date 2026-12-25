@@ -1,4 +1,4 @@
-title: Check AI output
+title: Check in detail
 description: A practical method for checking AI-generated citations, numbers, code, summaries and derivations quickly, with a worked example and the red flags to look for.
 lede: Checking is the skill that makes AI useful for research. It's faster than it sounds once you have a routine. This page gives you one for each kind of output.
 minutes: 20
@@ -7,10 +7,29 @@ minutes: 20
 ## Check one sentence
 
 ::: mia Mia’s fictional paper
-{{mia_check}}
+**Teaching illustration** · Mia studies minimum wages. The paper and figures here are fictional. There is no real PDF to find or cite.
+
+> **Suggested summary** · “The minimum wage increase reduced teen employment by 6 percent (p. 14).”
+
+**Evidence** · Page 14 describes data. Page 18 calls column 4 the preferred model. Here is the relevant part of the fictional table.
+
+| Page 19 · Table 3 | Column 2 | Column 4 · Preferred |
+|---|---|---|
+| Log teen employment | −0.062 | **−0.031** |
+
+**Decision** · Reject the sentence. It points to the wrong page and rounds the other column into a percentage. Keep the original units.
+
+> **Mia’s note** · The preferred model reports a coefficient of −0.031 on log teen employment (Table 3, column 4, p. 19).
+
+```text
+Report the authors' preferred specification exactly as printed.
+Give the sign, units, table, column and page. Say if you cannot find them.
+```
+
+A revised reply still needs comparison with the table. If the paper is missing, leave the claim unverified.
 :::
 
-[Try a paper summary](../00_Start_Here/First_Task_In_15_Minutes.html) with a permitted PDF or [return to your brief](../00_Start_Here/First_Conversation.html#keep-your-brief).
+New to checking? Start with [Ask and check](../00_Start_Here/Check_One_Answer.html)
 
 ## The principle
 
@@ -25,7 +44,7 @@ How much to check depends on where the output is going:
 | Your own understanding (a quick explanation) | Sanity check; confirm anything surprising |
 | Notes you'll rely on later | Spot-check three claims against the source |
 | Your advisor, a seminar, a coauthor | Check every number and citation |
-| A paper, thesis, grant or problem set | Full [verification checklist](templates.html#verification-checklist) |
+| A paper, thesis, grant or problem set | Full [verification checklist](../03_Templates/Verification_Checklist.html) |
 
 ## Citations
 

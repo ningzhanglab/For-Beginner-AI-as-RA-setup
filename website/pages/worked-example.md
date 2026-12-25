@@ -1,24 +1,24 @@
-title: A full week, worked example
+title: Mia's week
 description: Follow Mia, a made-up economics PhD student, through one week of AI-assisted research, Monday to Friday, with every prompt, check and log entry.
 lede: Mia's week before an advisor meeting, start to finish: what she asked, what came back, what she checked, what went wrong and what she logged. Every name, file and number is made up.
 minutes: 20
 ---
 
 ::: mia The setup
-**Mia** is a second-year economics PhD student. Her question: do state minimum wage increases reduce teen employment? She has a [project](chat-project.html) in her chat assistant with instructions from the template, six papers, the codebook for her county employment data, and a decisions file. Her advisor meeting is Friday at 2 pm. She wants to bring: a short literature map, a first clean dataset with summary statistics, and a one-paragraph research design.
+**Mia** is a second-year economics PhD student. Her question: do state minimum wage increases reduce teen employment? She has a [project](../01_Setup_Guides/Set_Up_A_Chat_Project.html) in her chat assistant with instructions from the template, six papers, the codebook for her county employment data, and a decisions file. Her advisor meeting is Friday at 2 pm. She wants to bring: a short literature map, a first clean dataset with summary statistics, and a one-paragraph research design.
 :::
 
-[Review the five chapters](../02_RA_Workflows/index.html). Read the week in order or jump to the sociology example at the end. All files here are invented and cleared for the simulated tasks.
+Read the week in order or jump to the sociology example at the end. All files here are invented and cleared for the simulated tasks.
 
 ## Monday: literature (2 hours)
 
-**9:00.** Mia asks for search terms, not papers ([Literature review, step 1](literature-review.html#steps)). She gets synonyms and three Google Scholar search strings.
+**9:00.** Mia asks for search terms, not papers ([Read and find papers](../02_RA_Workflows/01_Literature_Review.html)). She gets synonyms and three Google Scholar search strings.
 
 **9:20.** She runs the searches in Google Scholar and RePEc, keeps 34 papers in a Zotero collection, and exports it as a CSV.
 
 **9:50.** She uploads the CSV and asks the AI to group the papers by research design, using only the list. She spot-checks five titles from the answer against her export: all five are there. ✓
 
-**10:15.** She uploads the 6 most relevant PDFs and fills in the comparison table one paper at a time ([Read and understand a paper](reading-papers.html)).
+**10:15.** She uploads the 6 most relevant PDFs and fills in the comparison table one paper at a time ([Read and find papers](../02_RA_Workflows/01_Literature_Review.html)).
 
 **11:00.** Checking the table, she finds one wrong column (again) and one page number off by the journal's page offset. She fixes both in her notes.
 
@@ -30,7 +30,7 @@ minutes: 20
 
 ## Tuesday: data (3 hours)
 
-**9:00.** She uploads the first 20 rows of each of her three public files and asks the AI to describe them **before** writing code ([Data and code, step 1](data-and-code.html#steps)). It asks whether population is from the same year as employment. She decides yes, and adds it to her decisions file.
+**9:00.** She uploads the first 20 rows of each of her three public files and asks the AI to describe them **before** writing code ([Data and code](../02_RA_Workflows/02_Data_Cleaning.html)). It asks whether population is from the same year as employment. She decides yes, and adds it to her decisions file.
 
 **9:30.** She asks for `01_clean.do` with comments and row counts after every step.
 
@@ -42,15 +42,15 @@ minutes: 20
 
 ## Wednesday: design (1.5 hours)
 
-**10:00.** She writes three sentences describing her design, then asks the AI to play a skeptical referee ([Ideas and identification](research-ideas.html)). It lists five threats; two she had thought of, one she hadn't (states that raise minimum wages may also be in stronger labor markets at the time), and two she judges unimportant for her setting.
+**10:00.** She writes three sentences describing her design, then asks the AI to play a skeptical referee ([Ideas and design](research-ideas.html)). It lists five threats; two she had thought of, one she hadn't (states that raise minimum wages may also be in stronger labor markets at the time), and two she judges unimportant for her setting.
 
 **10:40.** She asks for a plain-English explanation of why her two-way fixed effects estimate could be biased with staggered timing, and for the names of estimators designed for this. She confirms the explanation in the methods paper her advisor recommended.
 
-**11:15.** She writes her one-paragraph design **herself**, then asks for feedback without rewriting ([Writing](writing.html#feedback-without-rewriting)). The AI's one-sentence summary of her contribution matches what she meant. ✓
+**11:15.** She writes her one-paragraph design **herself**, then asks for feedback without rewriting ([Writing](../02_RA_Workflows/05_Writing_And_LaTeX.html)). The AI's one-sentence summary of her contribution matches what she meant. ✓
 
 ## Thursday: analysis and table (2 hours)
 
-**9:00.** She asks for `02_analysis.do`, then a simulation check: fake data with a known effect of −0.05 ([Check AI output](checking.html#code)). Her code recovers −0.049. ✓
+**9:00.** She asks for `02_analysis.do`, then a simulation check: fake data with a known effect of −0.05 ([Check in detail](checking.html#code)). Her code recovers −0.049. ✓
 
 **10:00.** On the real data, it runs. She checks N and the number of clusters against her expectations, and exports the table to LaTeX **from Stata**, so no number passes through a chat.
 
@@ -58,7 +58,7 @@ minutes: 20
 
 ## Friday: prepare and meet (1 hour)
 
-**10:00.** She asks the AI to quiz her on her own design, one hard question at a time ([Ideas, step 6](research-ideas.html#steps)). Two questions stump her; she prepares answers.
+**10:00.** She asks the AI to quiz her on her own design, one hard question at a time ([Ideas and design](research-ideas.html#steps)). Two questions stump her; she prepares answers.
 
 **11:00.** She updates the decisions file and the AI use log, and adds two rules to her project instructions:
 

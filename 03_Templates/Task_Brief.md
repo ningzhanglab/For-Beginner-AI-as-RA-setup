@@ -1,6 +1,6 @@
-# Task Brief (template)
+# Task brief
 
-New to this? [Start with the four-line brief](../00_Start_Here/First_Conversation.md#keep-your-brief). Put the question under Task, materials under Inputs and limits under Don't. For Done when, write “Each dot is a country and the answer gives no finding.”
+**You do not need this form for a small task.** Start with the [short request](Cheat_Sheet.md). Use this form when a task has several files or steps.
 
 A good brief is what you would give a human RA: what to do, with what, what "done" looks like, and what not to touch. Copy the box, fill it in, and paste it at the start of a chat or an agent task.
 
@@ -47,7 +47,7 @@ Output:
 | Done when | How will I check it? |
 | Don't | What must not change or be guessed? |
 
-A quick question needs only the task. A task whose answer you will use needs all six. [See a filled and blank brief side by side](Example_Task_Brief.md).
+A quick question needs only the task. A task whose answer you will use needs all six.
 
 ## Example
 
